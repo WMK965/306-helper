@@ -7,7 +7,7 @@
     "groupCount": 19,
     "stemCount": 57,
     "correctionGroupCount": 1,
-    "generatedBy": "scripts/build_biochemistry_lecture17.py",
+    "generatedBy": "tools/build_biochemistry_lecture17.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "完整收录《转录及调控》8 组 52 题；选项已重新打散，答案以精编版讲义为主完成核对。",

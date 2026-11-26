@@ -6,7 +6,7 @@
     "chapterCount": 11,
     "groupCount": 160,
     "stemCount": 505,
-    "generatedBy": "scripts/extract_physiology_questions.py",
+    "generatedBy": "tools/extract_physiology_questions.py",
     "siteIntegrated": false,
     "lectureLinked": false,
     "answerNote": "答案按原题【答案】栏原样拆分；排序题同时保留 answerRaw。本轮不关联讲义、不导入网站。"

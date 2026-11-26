@@ -8,7 +8,7 @@
     "groupCount": 160,
     "stemCount": 505,
     "correctionGroupCount": 23,
-    "generatedBy": "scripts/build_physiology_content.py",
+    "generatedBy": "tools/build_physiology_content.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "去年学成选择题已逐组映射至 2027 考研生理讲义；发现的答案、选项字母和文字问题均以可追溯勘误形式同步修正。",

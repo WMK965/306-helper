@@ -7,7 +7,7 @@
     "groupCount": 21,
     "stemCount": 53,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_lecture12.py",
+    "generatedBy": "tools/build_biochemistry_lecture12.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "仅收录第 12 讲《酶》范围内题目；新增酶与一般催化剂共同点/不同点汇总题，选项均已打散，答案已按讲义复核。",

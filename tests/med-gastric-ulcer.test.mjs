@@ -15,7 +15,7 @@ test('gastric ulcer includes impaired mucosal defense per lecture 16 page 1', ()
 })
 
 test('answer-repair override preserves gastric ulcer option I', () => {
-  const repair = readFileSync(new URL('../scripts/repair_med_answers.py', import.meta.url), 'utf8')
+  const repair = readFileSync(new URL('../tools/repair_med_answers.py', import.meta.url), 'utf8')
   assert.match(repair, /"p23-g1:0": list\("ACEI"\)/)
 })
 

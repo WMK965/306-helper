@@ -20,6 +20,12 @@ ipconfig getifaddr en0
 pnpm run dev --host 0.0.0.0 --port 4173
 ```
 
+## 目录与工具
+
+- 内容生产、审计、媒体和构建工具统一位于 `tools/`，入口见 `tools/README.md`。
+- 历史审计与修复报告归档在 `docs/reports/`。
+- 运行时前端仍位于 `src/`，静态资源位于 `public/`，Sites 外壳位于 `app/` 与 `worker/`。
+
 ## 五科口诀库
 
 顶栏入口现为“速记”，内含“口诀”和“数字”两个分类；旧的口诀链接与收藏继续有效。
@@ -50,9 +56,9 @@ pnpm run dev --host 0.0.0.0 --port 4173
 不能据此声称已人工穷尽所有图表考点。原讲义围术期第 2 页的“1.4 天、2.7 天”表述含义不明，
 已明确标注并排除出答案。
 
-重新导入：`python3 scripts/build_numeric_memory.py --source <306目录> --render`。
+重新导入：`python3 tools/build_numeric_memory.py --source <306目录> --render`。
 需要 pypdf、pdfplumber、Pillow 和 Poppler；`--render` 会补齐缺失的原页图片。
-导入自动调用 `scripts/layout_numeric_tables.py`；也可单独运行该脚本更新已有知识点的表格布局。
+导入自动调用 `tools/layout_numeric_tables.py`；也可单独运行该脚本更新已有知识点的表格布局。
 校验：`node --test tests/numeric-memory.test.mjs`。
 
 ### 原有口诀库说明
@@ -60,6 +66,6 @@ pnpm run dev --host 0.0.0.0 --port 4173
 在顶栏选择“速记 → 口诀”，使用共用搜索框查找口诀、疾病或知识点；首页按科目、系统／章节展示目录。搜索区分口诀名称与知识点，名称直接命中优先；卡片仅展示经过精简的对应关系及必要条件，支持当前浏览器收藏。
 直接入口：`/?view=mnemonics`。可附加 `q` 和 `mnemonicSubject` 参数。
 
-数据来自五科现有 Notion 口诀文档，原始 2557 条，经明确重复合并及无效边注清理后为 2363 条；跨科重复保留多个分类入口，搜索只呈现一条。来源标识、合并记录和各科条数保存在 `src/data/mnemonics-data.json`。更新时将五页正文导出为 `mnemonic-source-{subject}.md`，再运行 `python3 scripts/import_mnemonics.py <导出目录>`；去重及排除清单保存在 `src/data/mnemonic-consolidation.json`；逐条修订保存在 `src/data/mnemonic-curation.json`，导入会调用 `scripts/curate_mnemonics.py`。搜索和导入完整性校验：`node --test tests/mnemonics.test.mjs`。
+数据来自五科现有 Notion 口诀文档，原始 2557 条，经明确重复合并及无效边注清理后为 2363 条；跨科重复保留多个分类入口，搜索只呈现一条。来源标识、合并记录和各科条数保存在 `src/data/mnemonics-data.json`。更新时将五页正文导出为 `mnemonic-source-{subject}.md`，再运行 `python3 tools/import_mnemonics.py <导出目录>`；去重及排除清单保存在 `src/data/mnemonic-consolidation.json`；逐条修订保存在 `src/data/mnemonic-curation.json`，导入会调用 `tools/curate_mnemonics.py`。搜索和导入完整性校验：`node --test tests/mnemonics.test.mjs`。
 
 如需在本地调试，仍可使用上面的局域网方式；本地服务必须保持电脑运行。

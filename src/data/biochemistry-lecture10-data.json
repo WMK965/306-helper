@@ -7,7 +7,7 @@
     "groupCount": 6,
     "stemCount": 28,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_lecture10_11.py",
+    "generatedBy": "tools/build_biochemistry_lecture10_11.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "仅收录第 10 讲《生化 胆色素代谢》范围内题目；选项已逐组打散，答案按讲义与思维导图复核。",

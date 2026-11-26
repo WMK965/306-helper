@@ -5,7 +5,7 @@
     "sourcePages": 35,
     "sourcePdfPages": 37,
     "lectureCount": 26,
-    "generatedBy": "scripts/build_pathology_content.py + scripts/finalize_pathology_content.py",
+    "generatedBy": "tools/build_pathology_content.py + tools/finalize_pathology_content.py",
     "siteIntegrated": true,
     "answerNote": "题册答案按原图保留，并对连续表格、OCR 字母混淆和缺失题组进行了人工修复。",
     "groups": 77,

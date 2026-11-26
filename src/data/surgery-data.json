@@ -5,7 +5,7 @@
     "sourcePages": 29,
     "sourcePdfPages": 29,
     "lectureCount": 38,
-    "generatedBy": "scripts/build_surgery_content.py",
+    "generatedBy": "tools/build_surgery_content.py",
     "siteIntegrated": true,
     "answerNote": "甲状腺疾病9个题组已按题库原页和第1讲讲义逐项人工复核；TNM下标、升降箭头、罗马数字、选项字母及乱码均已校正。其余题组沿用既有复核状态。"
   },

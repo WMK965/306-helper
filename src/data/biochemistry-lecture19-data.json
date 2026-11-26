@@ -7,7 +7,7 @@
     "groupCount": 13,
     "stemCount": 42,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_lecture19.py",
+    "generatedBy": "tools/build_biochemistry_lecture19.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "按讲义和提供的Word复核；2026-10-17修正歧义、错误机制及重复题，题目数量以当前题组为准。",

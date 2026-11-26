@@ -1,5 +1,6 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { pythonCommand, pythonEnv } from './python-command.mjs'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { applyReviewedEvidence, lectureForStem } from '../src/med-lecture-evidence.js'
@@ -53,9 +54,9 @@ test('only this group receives a fresh answer-storage revision, keeping stable f
 })
 
 test('manual reconstruction and finalization both preserve the RAS fix on repeated builds', () => {
-  const result = spawnSync('python3', ['-c', `
+  const result = spawnSync(pythonCommand, ['-c', `
 import sys, json, copy
-sys.path.insert(0, 'scripts')
+sys.path.insert(0, 'tools')
 from pathology_manual_pages import manual_groups_for_page, repair_ras_tumors
 from finalize_pathology_content import repair_and_restore
 with open('src/data/pathology-data.json') as f:
@@ -72,6 +73,6 @@ repair_ras_tumors(actual)
 assert before == actual
 restored = repair_and_restore(copy.deepcopy(bank['groups']))
 assert next(g for g in restored if g['id'] == 'p36-g1') == actual
-`], {cwd:root,encoding:'utf8'})
+`], {cwd:root,encoding:'utf8',env:pythonEnv})
   assert.equal(result.status, 0, result.stderr || result.stdout)
 })

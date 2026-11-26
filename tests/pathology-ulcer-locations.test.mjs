@@ -1,5 +1,6 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { pythonCommand, pythonEnv } from './python-command.mjs'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 
@@ -41,9 +42,9 @@ test('only the repaired group gets a new answer revision; neighboring group stay
 })
 
 test('manual rebuild and finalizer preserve the same repair and are repeatable', () => {
-  const result = spawnSync('python3', ['-c', `
+  const result = spawnSync(pythonCommand, ['-c', `
 import sys, json, copy
-sys.path.insert(0, 'scripts')
+sys.path.insert(0, 'tools')
 from pathology_manual_pages import manual_groups_for_page, repair_ulcer_locations
 from finalize_pathology_content import repair_and_restore
 with open('src/data/pathology-data.json') as f:
@@ -61,6 +62,6 @@ assert actual == before
 restored = repair_and_restore(copy.deepcopy(bank['groups']))
 assert next(g for g in restored if g['id'] == 'p23-g1') == before
 print('manual rebuild, finalizer, and repeated repair passed')
-`], { cwd: root, encoding: 'utf8' })
+`], { cwd: root, encoding: 'utf8', env: pythonEnv })
   assert.equal(result.status, 0, result.stderr || result.stdout)
 })

@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
+import { pythonCommand, pythonEnv } from './python-command.mjs'
 import { blockText, highlightParts, indexMnemonics, mnemonicDirectory, normalizeMnemonicText, previewBlocks, searchMnemonics } from '../src/mnemonic-search.js'
 
 const data = JSON.parse(readFileSync(new URL('../src/data/mnemonics-data.json', import.meta.url)))
@@ -278,10 +279,10 @@ test('surgery corrections retain decimals, exact anatomy and conditional treatme
 
 test('lecture import distinguishes leading decimal thresholds from numbered list markers', () => {
   const script = `import json,sys
-sys.path.insert(0,'scripts')
+sys.path.insert(0,'tools')
 from curate_mnemonics import polish
 print(json.dumps([polish(s) for s in ['0.1～0.5 mmol/L','0.6–2cm','13.4 mmol K⁺','1.8','1. 低钾血症','1、低钾血症']],ensure_ascii=False))`
-  const result = execFileSync('python3', ['-c', script], { cwd: new URL('../', import.meta.url), encoding: 'utf8' })
+  const result = execFileSync(pythonCommand, ['-c', script], { cwd: new URL('../', import.meta.url), encoding: 'utf8', env: pythonEnv })
   assert.deepEqual(JSON.parse(result), ['0.1～0.5 mmol/L', '0.6–2cm', '13.4 mmol K⁺', '1.8', '低钾血症', '低钾血症'])
 })
 

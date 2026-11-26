@@ -16,7 +16,7 @@
     "optionShuffleVersion": 1,
     "shuffleMode": "按题组固定打乱，选项重新编号，答案同步重映射",
     "answerNote": "依据2027讲义自编；用户确认的11组70问精简合并版，非原学成资料或阶段考试原题。",
-    "generatedBy": "scripts/import_physiology_endocrine_summary.py",
+    "generatedBy": "tools/import_physiology_endocrine_summary.py",
     "lectureImageSourceFile": "27跟课生理合集【带导图】.pdf",
     "lectureImageSourceSha256": "75a46acc1fb42694caf34c6d3ad6e19a8402b53fcfb5dc6bfd001cdc0ad83519",
     "lectureImageUpdatedAt": "2026-10-30"

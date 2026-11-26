@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 
 const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url)))
-const audit = read('reports/biochemistry-answer-audit-2026-10-29.json')
+const audit = read('docs/reports/biochemistry-answer-audit-2026-10-29.json')
 const banks = audit.scope.map(({ file }) => read(file))
 const groups = banks.flatMap(b => b.groups)
 const get = id => { const g = groups.find(g => g.id === id); assert.ok(g, id); return g }

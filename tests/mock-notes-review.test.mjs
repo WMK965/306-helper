@@ -25,7 +25,7 @@ test('both papers retain every original question, option, answer and study-recor
 
 test('every question has reviewed, specific notes instead of OCR paragraph templates', () => {
   const records = Object.assign({}, ...['med', 'phys_bio', 'path_surg'].map(name =>
-    JSON.parse(readFileSync(new URL(`../scripts/reviewed_mock_${name}.json`, import.meta.url)))))
+    JSON.parse(readFileSync(new URL(`../tools/reviewed_mock_${name}.json`, import.meta.url)))))
   assert.deepEqual(Object.keys(records).sort(), groups.map(group => group.id).sort())
   const debris = /关键线索是：|讲义依据：|先抓题干的决定性线索|不能因为某项表述熟悉|每日计划|精选答疑|讲义定位：|必会项：|易混对照：/
   for (const group of groups) {

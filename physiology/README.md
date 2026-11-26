@@ -17,7 +17,7 @@
 ## 重新提取
 
 ```bash
-python3 scripts/extract_physiology_questions.py \
+python3 tools/extract_physiology_questions.py \
   --source "physiology/source/天天学成选择题（生理学）.pdf" \
   --out physiology/extracted-questions.json \
   --markdown physiology/extracted-questions.md \
@@ -29,14 +29,14 @@ python3 scripts/extract_physiology_questions.py \
 ## 重新核对并生成网站数据
 
 ```bash
-python3 scripts/build_physiology_content.py \
+python3 tools/build_physiology_content.py \
   --questions physiology/extracted-questions.json \
   --lecture-dir "/Users/ray/Desktop/306/生理学/讲义" \
   --out src/data/physiology-data.json \
   --audit-out physiology/lecture-reconciliation.json \
   --report-out physiology/lecture-reconciliation.md
 
-python3 scripts/audit_physiology_content.py
+python3 tools/audit_physiology_content.py
 ```
 
 ## 合集讲义图片
@@ -48,7 +48,7 @@ python3 scripts/audit_physiology_content.py
 重新渲染已核对的合集页（包含高亮、手写批注与配图）：
 
 ```bash
-python3 scripts/render_physiology_collection_pages.py /path/to/27跟课生理合集【带导图】.pdf
+python3 tools/render_physiology_collection_pages.py /path/to/27跟课生理合集【带导图】.pdf
 ```
 
 若重新生成题库数据，应保留当前 `lectureEvidence.image`、`sourceFile`、
@@ -62,8 +62,8 @@ python3 scripts/render_physiology_collection_pages.py /path/to/27跟课生理合
 题干关联与选项关联分别保存；未在该合集展开的考点显式留空并保留审核备注。
 
 ```bash
-python3 scripts/build_physiology_reviewed_evidence.py
-python3 scripts/render_physiology_collection_pages.py /path/to/27跟课生理合集【带导图】.pdf \
+python3 tools/build_physiology_reviewed_evidence.py
+python3 tools/render_physiology_collection_pages.py /path/to/27跟课生理合集【带导图】.pdf \
   --manifest src/data/physiology-reviewed-lecture-evidence.json --only-missing
 ```
 

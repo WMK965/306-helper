@@ -65,7 +65,7 @@ writes, local `main` may be released first to the user-owned Sites source
 repository. Preserve the same history: local `main` must descend from both
 the last fetched `origin/main` and the fetched Sites source head. Validate the
 clean release worktree against that local `main` with
-`CANONICAL_REF=main bash scripts/check-deployment-history.sh`, then use only a
+`CANONICAL_REF=main bash tools/check-deployment-history.sh`, then use only a
 normal fast-forward Sites push and publish its exact commit and built archive.
 Record GitHub synchronization as pending; later push the same commits normally.
 This does not authorize a GitHub write through another account or any force push.

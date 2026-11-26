@@ -24,6 +24,6 @@ test('IBS has only its original A-Q drug options, with no spurious short-term op
   assert.deepEqual(group.stems.slice(0, 13).map(s => s.answer.join('')), [
     'BDFHI', 'CEKL', 'GNO', 'GJP', 'AMQ', 'A', 'BDFH', 'CK', 'EL', 'N', 'GO', 'JP', 'MQ',
   ])
-  const repair = readFileSync(new URL('../scripts/repair_med_answers.py', import.meta.url), 'utf8')
+  const repair = readFileSync(new URL('../tools/repair_med_answers.py', import.meta.url), 'utf8')
   assert.doesNotMatch(repair, /"p30-g1": \[option\("T"/)
 })

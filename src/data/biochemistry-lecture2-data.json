@@ -7,7 +7,7 @@
     "groupCount": 17,
     "stemCount": 53,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_lecture2.py",
+    "generatedBy": "tools/build_biochemistry_lecture2.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "仅收录第 02 讲《氧化磷酸化》范围内题目；选项与答案已按讲义复核。",

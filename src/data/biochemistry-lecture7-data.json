@@ -7,7 +7,7 @@
     "groupCount": 19,
     "stemCount": 81,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_lecture7_8.py",
+    "generatedBy": "tools/build_biochemistry_lecture7_8.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "仅收录第 07 讲《生化 氨基酸代谢与氨基酸》范围内题目；选项已逐组打散，答案已按讲义复核。",

@@ -1,5 +1,6 @@
 import { readFileSync, existsSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { pythonCommand, pythonEnv } from './python-command.mjs'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { applyReviewedEvidence, lectureForStem } from '../src/med-lecture-evidence.js'
@@ -47,9 +48,9 @@ test('all six stems retain lecture PDF page 199 and its existing image', () => {
 })
 
 test('manual generation and finalization retain the repair idempotently', () => {
-  const result = spawnSync('python3',['-c',`
+  const result = spawnSync(pythonCommand,['-c',`
 import sys, json, copy
-sys.path.insert(0, 'scripts')
+sys.path.insert(0, 'tools')
 from pathology_manual_pages import manual_groups_for_page, repair_inflammation_chemotaxis
 from finalize_pathology_content import repair_and_restore
 with open('src/data/pathology-data.json') as f:
@@ -66,6 +67,6 @@ repair_inflammation_chemotaxis(actual)
 assert before == actual
 restored = repair_and_restore(copy.deepcopy(bank['groups']))
 assert next(g for g in restored if g['id'] == 'p32-g2') == actual
-`],{cwd:root,encoding:'utf8'})
+`],{cwd:root,encoding:'utf8',env:pythonEnv})
   assert.equal(result.status,0,result.stderr || result.stdout)
 })

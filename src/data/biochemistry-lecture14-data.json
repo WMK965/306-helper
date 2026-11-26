@@ -7,7 +7,7 @@
     "groupCount": 21,
     "stemCount": 81,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_lecture14.py",
+    "generatedBy": "tools/build_biochemistry_lecture14.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "完整收录第 14 讲《小基因》选择题与填空题；选择题选项已打散，填空题按 DOCX 原编号与原答案导入。",

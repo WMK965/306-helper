@@ -4,7 +4,7 @@
     "sourcePdf": "西综-学成选择题(内科汇总去胶带版).pdf",
     "sourcePages": 97,
     "lectureCount": 57,
-    "generatedBy": "scripts/build_med_content.py",
+    "generatedBy": "tools/build_med_content.py",
     "answerNote": "source answers are preserved from the scanned workbook and should be checked against the linked lectures before relying on them."
   },
   "topics": [

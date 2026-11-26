@@ -1,20 +1,51 @@
-/node_modules
+# Dependencies
+node_modules/
 .pnpm-store/
+
+# Build Outputs
 dist/
 dist-pages/
 .next/
-.wrangler/
 .vercel/
+.wrangler/
+
+# Caches
+.cache/
+.eslintcache
+.npm
+.stylelintcache
+*.tsbuildinfo
+.vite/
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Test Outputs
 coverage/
+*.lcov
+.nyc_output/
 playwright-report/
 test-results/
-.cache/
-__pycache__/
-*.py[cod]
+
+# Logs
 *.log
-surgery/source/
-physiology/source/
-.DS_Store
+logs/
+
+# Environment
 .env
 .env.*
+
+# Environment Exceptions
 !.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+
+# Project-Specific
+/physiology/source/
+/refactor/
+/surgery/source/
+/tmp/

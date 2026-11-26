@@ -7,7 +7,7 @@
     "groupCount": 14,
     "stemCount": 33,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_lecture7_8.py",
+    "generatedBy": "tools/build_biochemistry_lecture7_8.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "仅收录第 08 讲《生化 蛋白质》范围内题目；选项已逐组打散，答案已按讲义复核。",

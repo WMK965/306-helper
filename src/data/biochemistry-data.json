@@ -7,7 +7,7 @@
     "groupCount": 9,
     "stemCount": 26,
     "correctionGroupCount": 0,
-    "generatedBy": "scripts/build_biochemistry_chapter1.py",
+    "generatedBy": "tools/build_biochemistry_chapter1.py",
     "siteIntegrated": true,
     "lectureLinked": true,
     "answerNote": "仅收录第 01 讲《糖无氧氧化、糖有氧氧化、红细胞代谢、高能化合物》范围内题目；每题组均已关联对应讲义页。",
