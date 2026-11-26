@@ -14,7 +14,7 @@ import pypdfium2 as pdfium
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "physiology/collection-lecture-pages.json"
+MANIFEST = ROOT / "tools/assets/collection-lecture-pages.json"
 
 
 def main():

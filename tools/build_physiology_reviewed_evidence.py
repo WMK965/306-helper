@@ -10,7 +10,7 @@ SOURCES = ["physiology-data", "physiology-teacher-supplement", "physiology-stage
 
 
 def main():
-    review = json.loads((ROOT / "physiology/lecture-evidence-review.json").read_text())
+    review = json.loads((ROOT / "tools/assets/lecture-evidence-review.json").read_text())
     datasets = [json.loads((ROOT / f"src/data/{name}.json").read_text()) for name in SOURCES]
     source_groups = {g["id"]: g for data in datasets for g in data["groups"]}
     assert set(review["groups"]) == set(source_groups)

@@ -45,7 +45,5 @@ __pycache__/
 .DS_Store
 
 # Project-Specific
-/physiology/source/
 /refactor/
-/surgery/source/
 /tmp/

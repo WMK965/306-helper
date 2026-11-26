@@ -19,7 +19,7 @@ EXPECTED_CORRECTIONS = {
 def main() -> None:
     root = Path(__file__).resolve().parents[1]
     payload = json.loads((root / "src/data/physiology-data.json").read_text(encoding="utf-8"))
-    reconciliation = json.loads((root / "physiology/lecture-reconciliation.json").read_text(encoding="utf-8"))
+    reconciliation = json.loads((root / "tools/assets/lecture-reconciliation.json").read_text(encoding="utf-8"))
 
     assert payload["meta"]["siteIntegrated"] is True
     assert payload["meta"]["lectureLinked"] is True

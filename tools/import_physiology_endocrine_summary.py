@@ -16,7 +16,7 @@ from PIL import Image
 
 
 ROOT = Path(__file__).resolve().parents[1]
-REVIEW = ROOT / "physiology/endocrine-summary-reviewed.json"
+REVIEW = ROOT / "tools/assets/endocrine-summary-reviewed.json"
 OUTPUT = ROOT / "src/data/physiology-endocrine-summary-data.json"
 IMAGE_DIR = ROOT / "public/physiology/lecture-pages"
 SOURCE_KEY = "physiology-endocrine-summary-2026-10"

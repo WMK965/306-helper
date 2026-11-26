@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 
 const load = path => JSON.parse(readFileSync(new URL(path, import.meta.url)))
 const data = load('../src/data/physiology-endocrine-summary-data.json')
-const approved = load('../physiology/endocrine-summary-reviewed.json')
+const approved = load('../tools/assets/endocrine-summary-reviewed.json')
 const base = load('../src/data/physiology-data.json')
 const homework = load('../src/data/physiology-teacher-supplement.json')
 const exam = load('../src/data/physiology-stage-exam-data.json')
