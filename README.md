@@ -1,73 +1,235 @@
-# 内科题库
+# 306 Helper / 西综题库
 
-## 手机访问
+一个以静态内容为主的医学复习题库，覆盖政治、内科、病理、外科、生理、生化六类内容，包含题库练习、补充测试、口诀/数字速记、数字填空、讲义原页与逐题证据、浏览器本地作答记录。
 
-优先使用已部署的个人网页（手机和电脑都可打开）：
+基于[rray1228/neike-306-tiku](https://github.com/rray1228/neike-306-tiku)，由 965 重构自用。
 
-<https://neike-306-tiku.phamkhanhs87501.chatgpt.site>
+> [!IMPORTANT]
+> 项目包含大量讲义和题页图片：`public/` 约 209 MiB，`resources/` 约 118 MiB。仅做本地运行或部署时，请使用 `--depth 1` 浅克隆，避免下载完整历史图片。
 
-这是私有站点，需要在浏览器中登录与当前 Codex 相同的 ChatGPT/OpenAI 账号；登录后可在任意网络访问。
+## 快速开始（本地）
 
-电脑需要保持运行题库服务。若电脑 IP 变化，用下面命令查看新地址：
+### 1. 环境要求
+
+| 工具 | 建议版本 | 用途 |
+| --- | --- | --- |
+| Git | 任意近期版本 | 克隆仓库 |
+| Node.js | 22.13.0 或兼容的 22+ | 开发、构建、测试 |
+| pnpm | 11.9.0 | 安装依赖与运行脚本 |
+| Python | 3.10+ | 可选，内容/图片审计工具 |
+| FFmpeg + ffprobe | 近期版本 | 可选，AVIF 图片审计与转换 |
+
+安装 pnpm：
 
 ```bash
-ipconfig getifaddr en0
+corepack enable
+corepack prepare pnpm@11.9.0 --activate
 ```
 
-## 启动
+如果当前 Node.js 不带 Corepack，也可以使用：
 
 ```bash
-pnpm run dev --host 0.0.0.0 --port 4173
+npm install -g pnpm@11.9.0
 ```
 
-## 目录与工具
+### 2. 浅克隆仓库
 
-- 内容生产、审计、媒体和构建工具统一位于 `tools/`，入口见 `tools/README.md`。
-- 历史审计与修复报告归档在 `docs/reports/`。
-- 运行时前端仍位于 `src/`；`public/` 只放站点实际引用且统一为 AVIF 的图片；未引用、工具专用和历史格式图片归档在根目录 `resources/`；Sites 外壳位于 `app/` 与 `worker/`。
-- 图片按 `biochemistry`、`pathology`、`physiology`、`med`、`surgery`、`politics`、`tests` 分类。专科测试位于 `public/tests/`，测试类未引用文件位于 `resources/tests/`。
-- 同源打包与外部 CDN 由 `src/data/asset-delivery.json` 的 `bundledPrefixes` 统一声明，前端和 Sites 构建共用该清单。
+```bash
+git clone --depth 1 --single-branch --branch main https://github.com/WMK965/306-helper.git
+cd 306-helper
+```
 
-## 五科口诀库
+只在需要查看或提交完整历史、合并旧分支时才使用普通克隆：
 
-顶栏入口现为“速记”，内含“口诀”和“数字”两个分类；旧的口诀链接与收藏继续有效。
+```bash
+git clone https://github.com/WMK965/306-helper.git
+```
 
-## 内外科数字填空与速记
+### 3. 安装依赖
 
-顶栏“数字填空”用于作答，“速记 → 数字”用于集中查阅。两个入口共用
-`src/data/numeric-memory-data.json`，支持科目、章节、类别、多关键词搜索，
-以及收藏、错题重练和未作答筛选。作答、收藏和错题保存在当前浏览器，暂不跨设备同步。
-可在一条知识点的完整展示与对应填空之间跳转。
-口诀、数字速记和数字填空共用顶部搜索框，切换入口保留搜索词；命中的标题、正文、数字与表格内容统一标红。
-数字范围支持 `6-8`、`6–8`、`6～8` 等写法，搜索范围时不会将其误合并为 `68`。
+```bash
+pnpm install --frozen-lockfile
+```
 
-直接入口：`/?view=numbers`、`/?view=mnemonics&memory=numbers`。
-范围接受 `-`、`～`、`至` 等写法；单位和比较符号保留在题干中。
-每条知识点均附讲义文件名、PDF 页码及可展开、放大的原页图片。
-含表格条目按 PDF 单元格位置恢复行列与表头（当前 164 条、189 处表格），电脑端显示对照表，
-手机端按疾病或对照项目分组并显示字段名称。原始知识点 ID、数字答案和空格编号保留，原有作答记录继续有效。
+### 4. 启动本地开发服务器
 
-数字填空沿用题库快捷键：A/D 上一空或下一空，W/E 上一行或下一行（保留空格列），
-↑/↓ 切换作答行，←/→ 上一条或下一条，Enter 提交或重新作答，
-单按 Shift 打开或关闭讲义原页弹窗（Esc 也可关闭），单按 Option/Alt 收藏，⌘/Ctrl+K 搜索。
-方向键在输入框内保留光标编辑功能；搜索、筛选、输入法和修饰键组合不会触发练习操作。
+推荐使用跨平台 Node 命令，Windows PowerShell、macOS 和 Linux 均可用：
 
-当前来源为桌面 2027 内科 57 份、外科 38 份分章讲义，共 545 条知识点、1588 个数字空。
-提取范围是核心精讲、专题串联、易错小结与考点补充的文字层，保留完整编号段落和适用条件；
-真题选项、仅存在于图片中的数字不自动转成答案。范围、剂量、时间、比值和阈值自动生成填空，
-不能据此声称已人工穷尽所有图表考点。原讲义围术期第 2 页的“1.4 天、2.7 天”表述含义不明，
-已明确标注并排除出答案。
+```powershell
+node node_modules/vinext/dist/cli.js dev --hostname 127.0.0.1 --port 4173
+```
 
-重新导入：`python3 tools/build_numeric_memory.py --source <306目录> --render`。
-需要 pypdf、pdfplumber、Pillow 和 Poppler；`--render` 会补齐缺失的原页图片。
-导入自动调用 `tools/layout_numeric_tables.py`；也可单独运行该脚本更新已有知识点的表格布局。
-校验：`node --test tests/numeric-memory.test.mjs`。
+打开：
 
-### 原有口诀库说明
+```text
+http://127.0.0.1:4173/
+```
 
-在顶栏选择“速记 → 口诀”，使用共用搜索框查找口诀、疾病或知识点；首页按科目、系统／章节展示目录。搜索区分口诀名称与知识点，名称直接命中优先；卡片仅展示经过精简的对应关系及必要条件，支持当前浏览器收藏。
-直接入口：`/?view=mnemonics`。可附加 `q` 和 `mnemonicSubject` 参数。
+需要从手机或同一局域网的其他设备访问时：
 
-数据来自五科现有 Notion 口诀文档，原始 2557 条，经明确重复合并及无效边注清理后为 2363 条；跨科重复保留多个分类入口，搜索只呈现一条。来源标识、合并记录和各科条数保存在 `src/data/mnemonics-data.json`。更新时将五页正文导出为 `mnemonic-source-{subject}.md`，再运行 `python3 tools/import_mnemonics.py <导出目录>`；去重及排除清单保存在 `src/data/mnemonic-consolidation.json`；逐条修订保存在 `src/data/mnemonic-curation.json`，导入会调用 `tools/curate_mnemonics.py`。搜索和导入完整性校验：`node --test tests/mnemonics.test.mjs`。
+```powershell
+node node_modules/vinext/dist/cli.js dev --hostname 0.0.0.0 --port 4173
+```
 
-如需在本地调试，仍可使用上面的局域网方式；本地服务必须保持电脑运行。
+然后使用本机局域网 IP 访问，例如 `http://192.168.1.10:4173/`。
+
+本地开发会直接读取 `public/`，所有图片都从本机服务加载，不依赖外部 CDN。
+
+## 项目目录
+
+```text
+.
+├── index.html                    # Vite 浏览器入口，挂载 src/main.jsx
+├── app/                          # vinext / OpenAI Sites 外壳
+│   ├── layout.tsx
+│   └── page.tsx
+├── src/                          # React 前端
+│   ├── main.jsx                  # 浏览器启动入口
+│   ├── App.jsx                   # 题库主界面
+│   ├── NumericMemory.jsx         # 数字填空界面
+│   ├── asset-path.js             # bundled/CDN 图片地址解析
+│   ├── data/                     # 运行时题目、讲义、证据和目录 JSON
+│   └── data/asset-delivery.json  # Sites 同源打包前缀清单
+├── public/                       # 站点实际引用的图片
+│   ├── biochemistry/
+│   ├── med/
+│   ├── pathology/
+│   ├── physiology/
+│   ├── politics/
+│   ├── surgery/
+│   └── tests/
+├── resources/                    # 未引用/工具专用图片归档，不参与发布
+├── tools/                        # 内容生成、审计、图片与部署工具
+├── tests/                        # Node.js 测试
+├── docs/                         # 部署、维护和历史报告
+├── drizzle/                      # D1 数据库迁移
+├── worker/                       # Cloudflare Worker 与访客统计接口
+├── .openai/hosting.json          # OpenAI Sites 托管配置
+├── .github/workflows/            # GitHub Pages 自动部署
+├── vite.pages.config.ts          # GitHub Pages 静态构建配置
+├── vite.config.ts                # vinext / Sites 构建配置
+└── package.json
+```
+
+构建产物 `dist/`、`dist-pages/`，依赖目录 `node_modules/`，以及本地日志 `.wrangler/`、`tmp/` 都不应提交。
+
+### 图片资源规则
+
+`public/` 只保存运行时实际引用的图片，并统一使用 AVIF：
+
+```text
+public/
+├── <subject>/lecture-pages/       # 普通讲义页
+├── <subject>/lecture-collections/ # 已审核的合集页
+├── med/numeric-memory/            # 数字填空讲义页
+├── surgery/numeric-memory/
+├── med/figures/ecg/               # 题干配图
+├── politics/reference-pages/      # 政治参考资料
+└── tests/
+    ├── easy-review-2027/
+    ├── stage-exams/
+    ├── mock-exams/
+    └── practitioner/
+```
+
+`resources/` 保存未引用、仅工具使用或历史格式的图片，不进入 Sites 或 GitHub Pages 发布产物。`public/` 与 `resources/` 均按学科/测试大类组织。
+
+`src/data/asset-delivery.json` 声明哪些图片随 Sites 同源发布；其余 `public/` 图片通过 GitHub Pages 外部资产基址加载。前端和 Sites 构建插件共用这一份清单。
+
+## 构建与本地部署
+
+### GitHub Pages 静态构建
+
+本地根路径预览：
+
+```powershell
+node node_modules/vite/bin/vite.js build --config vite.pages.config.ts
+Copy-Item dist-pages/index.html dist-pages/404.html
+node node_modules/vite/bin/vite.js preview --config vite.pages.config.ts --outDir dist-pages --host 127.0.0.1 --port 4173
+```
+
+打开 `http://127.0.0.1:4173/`。
+
+按仓库实际的 GitHub Pages 子路径构建时：
+
+```powershell
+$env:BASE_PATH='/neike-306-tiku/'
+node node_modules/vite/bin/vite.js build --config vite.pages.config.ts
+Copy-Item dist-pages/index.html dist-pages/404.html
+node node_modules/vite/bin/vite.js preview --config vite.pages.config.ts --outDir dist-pages --host 127.0.0.1 --port 4173
+```
+
+此时访问 `http://127.0.0.1:4173/neike-306-tiku/`。
+
+macOS/Linux 可直接运行仓库脚本：
+
+```bash
+BASE_PATH=/neike-306-tiku/ pnpm build:pages
+```
+
+`dist-pages/` 是纯静态产物，可交给 Nginx、Caddy、Cloudflare Pages、GitHub Pages 或任意静态文件服务器。
+
+### OpenAI Sites 构建
+
+Sites 构建需要 `VITE_ASSET_BASE` 指向 GitHub Pages 资产基址：
+
+```powershell
+$env:VITE_ASSET_BASE='https://rray1228.github.io/neike-306-tiku/'
+$env:WRANGLER_LOG_PATH='.wrangler/wrangler.log'
+node node_modules/vinext/dist/cli.js build
+node tools/check_sites_artifact_size.mjs
+```
+
+输出位于 `dist/`。Sites 构建只复制 `asset-delivery.json` 中声明的 bundled 图片，其余图片继续使用外部基址。
+
+macOS/Linux：
+
+```bash
+VITE_ASSET_BASE=https://rray1228.github.io/neike-306-tiku/ WRANGLER_LOG_PATH=.wrangler/wrangler.log pnpm build
+node tools/check_sites_artifact_size.mjs
+```
+
+部署前请阅读 [`docs/sites-deployment.md`](docs/sites-deployment.md)。
+
+## 验证
+
+运行全部 Node.js 测试：
+
+```bash
+node --test "tests/*.test.mjs"
+```
+
+检查图片格式、路径与新目录布局：
+
+```bash
+python tools/audit_site_images.py --summary-only
+```
+
+图片审计需要 Python 和 ffprobe。内容生成、讲义证据和导入工具的说明见 [`tools/README.md`](tools/README.md)。
+
+## 常见问题
+
+### 克隆非常慢或磁盘占用很大
+
+请使用浅克隆：
+
+```bash
+git clone --depth 1 --single-branch --branch main https://github.com/WMK965/306-helper.git
+```
+
+完整历史包含大量图片版本，不适合只用于本地运行。
+
+### Windows 下 `pnpm dev` 或 `pnpm build` 失败
+
+这两个脚本包含 POSIX 风格的环境变量写法。Windows 建议直接使用本文档中的 Node 命令，或使用 Git Bash / WSL。
+
+### 本地页面能打开，但图片缺失
+
+先运行：
+
+```bash
+node --test "tests/*.test.mjs"
+python tools/audit_site_images.py --summary-only
+```
+
+确认运行时数据中的图片路径位于 `public/`，没有被误放到 `resources/`；同时检查 `src/data/asset-delivery.json` 是否覆盖了需要同源发布的目录。
