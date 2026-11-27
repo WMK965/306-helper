@@ -545,7 +545,7 @@ def finalize_group(source_group: dict, lectures: list[dict], page_vectors: dict)
             "method": "按今年讲义原文人工复核并定位",
         })
     evidence.update({
-        "image": f"physiology/lecture-pages/{evidence['lectureId']}-page-{evidence['page']:02d}.webp",
+        "image": f"physiology/lecture-pages/{evidence['lectureId']}-page-{evidence['page']:02d}.avif",
         "title": f"第{evidence['lectureNumber']}讲第{evidence['page']}页：{evidence['lectureTitle']}",
         "description": f"本题组已按第{evidence['lectureNumber']}讲第{evidence['page']}页逐项核对题目、选项与答案。",
     })

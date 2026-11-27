@@ -1,0 +1,13 @@
+{
+  "bundledPrefixes": [
+    "biochemistry/lecture-collections/",
+    "med/lecture-collections/",
+    "med/numeric-memory/",
+    "pathology/lecture-collections/",
+    "physiology/lecture-collections/",
+    "surgery/lecture-collections/",
+    "surgery/numeric-memory/",
+    "tests/easy-review-2027/"
+  ],
+  "notes": "Paths under these public/ prefixes are copied into the Sites artifact and resolved against the current site origin."
+}

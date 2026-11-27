@@ -12,7 +12,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
-from PIL import Image
+
+from site_image_utils import copy_or_convert_to_avif, public_path
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
@@ -45,23 +46,18 @@ with tempfile.TemporaryDirectory() as directory:
             writer.add_page(reader.pages[page['page'] - 1])
             writer.write(temp / f"{page['page']}.pdf")
     def convert(page):
-        target = ROOT / 'public' / page['image']
-        target.parent.mkdir(parents=True, exist_ok=True)
+        target = public_path(page['image']).with_suffix('.avif')
         if page['sourceFile'] != pdf.name:
             if page['sourceSubject'] != 'surgery' or page['lectureNumber'] != 14 or page['page'] != 2:
                 raise ValueError(f"Pass the matching source PDF for {page['sourceFile']}")
-            source = ROOT / 'public/surgery/lecture-pages/lecture-14-page-02.webp'
+            source = ROOT / 'public/surgery/lecture-pages/lecture-14-page-02.avif'
         elif rendered:
             source = rendered / f"page-{page['page']:03}.png"
         else:
             prefix = temp / f"page-{page['page']:03}"
             subprocess.run([os.environ.get('PDFTOPPM', 'pdftoppm'), '-f', '1', '-l', '1', '-r', '150', '-singlefile', '-png', str(temp / f"{page['page']}.pdf"), str(prefix)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
             source = prefix.with_suffix('.png')
-        with Image.open(source) as image:
-            if target.suffix == '.avif':
-                image.convert('RGB').save(target, 'AVIF', quality=48, subsampling='4:4:4', speed=5, max_threads=2)
-            else:
-                image.convert('RGB').save(target, 'WEBP', quality=78, method=6)
+        copy_or_convert_to_avif(source, target)
         return target.stat().st_size
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         sizes = list(pool.map(convert, pages))

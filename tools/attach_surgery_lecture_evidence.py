@@ -3,7 +3,7 @@
 
 Existing hand-reviewed evidence is preserved. Missing evidence is matched
 against the text of the surgery lecture PDFs, rendered through Poppler, and
-stored as real WebP files so the site never serves a PNG with a WebP suffix.
+stored as validated AVIF files so the site never serves a mislabeled image.
 """
 
 from __future__ import annotations
@@ -15,8 +15,9 @@ import subprocess
 import unicodedata
 from pathlib import Path
 
-from PIL import Image
 from pypdf import PdfReader
+
+from site_image_utils import convert_to_avif
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,14 +120,14 @@ def choose_page(group: dict, pages: dict[str, list[str]]) -> tuple[float, str, i
     return max(ranked)
 
 
-def render_webp(
+def render_avif(
     pdf_path: Path,
     output_path: Path,
     page_number: int,
     *,
     pdftoppm: str,
     dpi: int,
-    quality: int,
+    crf: int,
     max_width: int,
     temp_dir: Path,
 ) -> None:
@@ -150,12 +151,7 @@ def render_webp(
         stderr=subprocess.PIPE,
         text=True,
     )
-    with Image.open(png_path) as opened:
-        image = opened.convert("RGB")
-        if image.width > max_width:
-            height = round(image.height * max_width / image.width)
-            image = image.resize((max_width, height), Image.Resampling.LANCZOS)
-        image.save(output_path, "WEBP", quality=quality, method=6, exact=True)
+    convert_to_avif(png_path, output_path, crf=crf, max_width=max_width)
     png_path.unlink()
 
 
@@ -166,7 +162,7 @@ def attach_evidence(
     *,
     pdftoppm: str,
     dpi: int,
-    quality: int,
+    crf: int,
     max_width: int,
     dry_run: bool,
 ) -> tuple[int, set[tuple[str, int]], list[tuple[str, float]]]:
@@ -186,7 +182,7 @@ def attach_evidence(
         group["lectureEvidence"] = {
             "lectureId": lecture_id,
             "page": page_number,
-            "image": f"surgery/lecture-pages/{lecture_id}-page-{page_number:02d}.webp",
+            "image": f"surgery/lecture-pages/{lecture_id}-page-{page_number:02d}.avif",
             "title": f"第{lecture['number']}讲第{page_number}页：{lecture['title']}",
             "description": "本题组已对应至相关讲义原页；点击可查看并核对。",
             "method": "按题干和选项匹配讲义页，并保留原页供人工复核。",
@@ -200,16 +196,16 @@ def attach_evidence(
     if not dry_run:
         temp_dir = ROOT / "tmp/pdfs/surgery-lecture-pages"
         for lecture_id, page_number in sorted(selected):
-            output_path = output_dir / f"{lecture_id}-page-{page_number:02d}.webp"
+            output_path = output_dir / f"{lecture_id}-page-{page_number:02d}.avif"
             if output_path.exists():
                 continue
-            render_webp(
+            render_avif(
                 lecture_dir / lecture_by_id[lecture_id]["file"],
                 output_path,
                 page_number,
                 pdftoppm=pdftoppm,
                 dpi=dpi,
-                quality=quality,
+                crf=crf,
                 max_width=max_width,
                 temp_dir=temp_dir,
             )
@@ -225,7 +221,7 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--pdftoppm", default=DEFAULT_PDFTOPPM)
     parser.add_argument("--dpi", type=int, default=150)
-    parser.add_argument("--quality", type=int, default=88)
+    parser.add_argument("--crf", type=int, default=30)
     parser.add_argument("--max-width", type=int, default=1600)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
@@ -237,7 +233,7 @@ def main() -> None:
         args.output_dir,
         pdftoppm=args.pdftoppm,
         dpi=args.dpi,
-        quality=args.quality,
+        crf=args.crf,
         max_width=args.max_width,
         dry_run=args.dry_run,
     )

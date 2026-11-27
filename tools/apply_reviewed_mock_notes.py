@@ -12,6 +12,8 @@ import hashlib
 from copy import deepcopy
 from pathlib import Path
 
+from site_image_utils import mock_exam_reference, public_path, render_pdf_page_avif
+
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW_FILES = ['reviewed_mock_med.json', 'reviewed_mock_phys_bio.json', 'reviewed_mock_path_surg.json']
 INDEX = Path('/Users/ray/Documents/考研西综/output/27冲刺押题错题本-20261021/讲义索引/全部讲义逐页文本.json')
@@ -81,19 +83,19 @@ def image_for(reference: dict, index: dict, images: dict, render_missing: bool =
     # reviewed PDF again, keyed by its content hash, rather than trust their
     # deceptively similar lecture/page filenames.
     fingerprint = SOURCE_HASHES[source][:10]
-    image = f'exams/reviewed-mocks-20261104/{subject}-{fingerprint}-p{page:03d}.webp'
-    target = ROOT / 'public' / image
+    image = mock_exam_reference('reviewed-mocks-20261104', f'{subject}-{fingerprint}-p{page:03d}.avif')
+    target = public_path(image)
     if not target.exists():
         if not render_missing:
             raise FileNotFoundError(f'Unrendered reviewed source: {name} / {page}')
-        from pypdfium2 import PdfDocument
-        target.parent.mkdir(parents=True, exist_ok=True)
-        document = PdfDocument(entry['path'])
-        if page > len(document):
-            raise ValueError(f'Page beyond physical PDF: {name} / {page}')
-        bitmap = document[page - 1].render(scale=1.8).to_pil().convert('RGB')
-        bitmap.save(target, quality=85, method=4)
-        document.close()
+        render_pdf_page_avif(
+            entry['path'],
+            page,
+            target,
+            dpi=150,
+            scale_to=1600,
+            max_width=1600,
+        )
     images[(name, page)] = image
     return image
 

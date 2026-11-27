@@ -9,13 +9,14 @@ import re
 from pathlib import Path
 
 from docx import Document
-from PIL import Image
+
+from site_image_utils import convert_to_avif
 
 
 SOURCE_DOCX = Path("/Users/ray/Downloads/生化_翻译_学成选择题.docx")
 MIND_MAP = Path("/Users/ray/Downloads/生物化学思维导图 10.jpg")
 OUTPUT = Path("src/data/biochemistry-lecture18-data.json")
-IMAGE_OUTPUT = Path("public/biochemistry/lecture-pages/lecture-18-page-01.webp")
+IMAGE_OUTPUT = Path("public/biochemistry/lecture-pages/lecture-18-page-01.avif")
 LECTURE_NUMBER = 18
 TITLE = "生化 翻译"
 TOPIC = "氨基酸与蛋白质"
@@ -152,13 +153,7 @@ def merge_eighth_and_ninth_groups(groups: list[dict]) -> list[dict]:
 def save_mind_map() -> None:
     if not MIND_MAP.is_file():
         raise FileNotFoundError(f"Missing supplied mind map: {MIND_MAP}")
-    with Image.open(MIND_MAP) as image:
-        image = image.convert("RGB")
-        if image.width > 2200:
-            height = round(image.height * 2200 / image.width)
-            image = image.resize((2200, height), Image.Resampling.LANCZOS)
-        IMAGE_OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-        image.save(IMAGE_OUTPUT, "WEBP", quality=88, method=6, exact=True)
+    convert_to_avif(MIND_MAP, IMAGE_OUTPUT, max_width=2200)
 
 
 def build_group(spec: dict, index: int) -> dict:
@@ -207,7 +202,7 @@ def build_group(spec: dict, index: int) -> dict:
             "lectureNumber": LECTURE_NUMBER,
             "lectureTitle": TITLE,
             "page": 1,
-            "image": "biochemistry/lecture-pages/lecture-18-page-01.webp",
+            "image": "biochemistry/lecture-pages/lecture-18-page-01.avif",
             "title": "第 18 讲《生化 翻译》· 思维导图第 275 页",
             "description": "翻译体系、能量、起始延长终止、翻译后加工及翻译干扰。点击可查看对应思维导图。",
             "method": "以用户提供的 Word 为分组、题干、选项和答案依据，结合精编版讲义与思维导图复核知识点。",

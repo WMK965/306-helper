@@ -14,6 +14,8 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
+from site_image_utils import convert_to_avif, public_path, stage_exam_reference
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_NAME = '【生化】阶段考试 天天师兄27考研 再相逢！.pdf'
 SOURCE = Path('/Users/ray/Downloads') / SOURCE_NAME
@@ -184,7 +186,7 @@ def build():
                  'draftAnswerQuestions': list(range(1, 26)), 'reviewQuestionNumbers': REVIEW_QUESTIONS,
                  'answerNote': '原卷无官方答案；经用户授权按讲义与补充资料逐题拟答并启用判分。第4、11题暂兼容两种有依据的口径，第10题保留原卷X型但拟答仅A；均可后续校正。'},
         'groups': groups,
-        'pages': [{'page': n, 'sourceKey': KEY, 'image': f'biochemistry/{KEY}/page-{n:02d}.webp'}
+        'pages': [{'page': n, 'sourceKey': KEY, 'image': stage_exam_reference('biochemistry', KEY, f'page-{n:02d}.avif')}
                   for n in range(1, 6)],
     }
 
@@ -196,13 +198,10 @@ def main():
     args = parser.parse_args()
     data = build()
     if args.images:
-        from PIL import Image
-        dest = ROOT / 'public/biochemistry' / KEY
-        dest.mkdir(parents=True, exist_ok=True)
         for n in range(1, 6):
-            with Image.open(args.images / f'page-{n}.png') as im:
-                im.convert('RGB').save(dest / f'page-{n:02d}.webp', quality=92)
-        print('5 original PDF pages converted.')
+            target = public_path(stage_exam_reference('biochemistry', KEY, f'page-{n:02d}.avif'))
+            convert_to_avif(args.images / f'page-{n}.png', target)
+        print('5 original PDF pages converted to AVIF.')
     elif args.check:
         assert json.loads(TARGET.read_text()) == data
         print('25 questions, 100 options, 9 source X-type questions, 25 attributed draft answers: PASS')

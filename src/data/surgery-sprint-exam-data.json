@@ -78,7 +78,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 31,
               "title": "外科 体液失衡 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-3bbf54e4d4-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3bbf54e4d4-p003.avif",
               "questionNumbers": [
                 57
               ],
@@ -98,7 +98,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 31,
         "title": "外科 体液失衡 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-3bbf54e4d4-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3bbf54e4d4-p003.avif",
         "questionNumbers": [
           57
         ],
@@ -116,7 +116,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 31,
           "title": "外科 体液失衡 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-3bbf54e4d4-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3bbf54e4d4-p003.avif",
           "questionNumbers": [
             57
           ],
@@ -204,7 +204,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 34,
               "title": "外科 感染 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/surgery-254d4d0364-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-254d4d0364-p005.avif",
               "questionNumbers": [
                 58
               ],
@@ -224,7 +224,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 34,
         "title": "外科 感染 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/surgery-254d4d0364-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-254d4d0364-p005.avif",
         "questionNumbers": [
           58
         ],
@@ -242,7 +242,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 34,
           "title": "外科 感染 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/surgery-254d4d0364-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-254d4d0364-p005.avif",
           "questionNumbers": [
             58
           ],
@@ -330,7 +330,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 3,
               "title": "外科 乳房疾病 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-fd0dd59816-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fd0dd59816-p001.avif",
               "questionNumbers": [
                 59
               ],
@@ -347,7 +347,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 3,
               "title": "外科 乳房疾病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-fd0dd59816-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fd0dd59816-p002.avif",
               "questionNumbers": [
                 59
               ],
@@ -367,7 +367,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 3,
         "title": "外科 乳房疾病 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-fd0dd59816-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fd0dd59816-p001.avif",
         "questionNumbers": [
           59
         ],
@@ -385,7 +385,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 3,
           "title": "外科 乳房疾病 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-fd0dd59816-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fd0dd59816-p001.avif",
           "questionNumbers": [
             59
           ],
@@ -402,7 +402,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 3,
           "title": "外科 乳房疾病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-fd0dd59816-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fd0dd59816-p002.avif",
           "questionNumbers": [
             59
           ],
@@ -490,7 +490,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 16,
               "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.avif",
               "questionNumbers": [
                 60
               ],
@@ -510,7 +510,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 16,
         "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.avif",
         "questionNumbers": [
           60
         ],
@@ -528,7 +528,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 16,
           "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.avif",
           "questionNumbers": [
             60
           ],
@@ -616,7 +616,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 12,
               "title": "外科 腹外疝 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-3e3cd49e34-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3e3cd49e34-p001.avif",
               "questionNumbers": [
                 61
               ],
@@ -636,7 +636,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 12,
         "title": "外科 腹外疝 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-3e3cd49e34-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3e3cd49e34-p001.avif",
         "questionNumbers": [
           61
         ],
@@ -654,7 +654,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 12,
           "title": "外科 腹外疝 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-3e3cd49e34-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3e3cd49e34-p001.avif",
           "questionNumbers": [
             61
           ],
@@ -742,7 +742,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 8,
               "title": "外科 肠梗阻 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-e6bb6a2d1f-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-e6bb6a2d1f-p003.avif",
               "questionNumbers": [
                 62
               ],
@@ -762,7 +762,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 8,
         "title": "外科 肠梗阻 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-e6bb6a2d1f-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-e6bb6a2d1f-p003.avif",
         "questionNumbers": [
           62
         ],
@@ -780,7 +780,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 8,
           "title": "外科 肠梗阻 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-e6bb6a2d1f-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-e6bb6a2d1f-p003.avif",
           "questionNumbers": [
             62
           ],
@@ -868,7 +868,7 @@
               "pageLabel": "PDF第165页",
               "lectureNumber": 27,
               "title": "27跟课版内科合集【带导图】 · 第165页",
-              "image": "exams/reviewed-mocks-20261104/med-0827b558e5-p165.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-0827b558e5-p165.avif",
               "questionNumbers": [
                 63
               ],
@@ -888,7 +888,7 @@
         "pageLabel": "PDF第165页",
         "lectureNumber": 27,
         "title": "27跟课版内科合集【带导图】 · 第165页",
-        "image": "exams/reviewed-mocks-20261104/med-0827b558e5-p165.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-0827b558e5-p165.avif",
         "questionNumbers": [
           63
         ],
@@ -906,7 +906,7 @@
           "pageLabel": "PDF第165页",
           "lectureNumber": 27,
           "title": "27跟课版内科合集【带导图】 · 第165页",
-          "image": "exams/reviewed-mocks-20261104/med-0827b558e5-p165.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-0827b558e5-p165.avif",
           "questionNumbers": [
             63
           ],
@@ -994,7 +994,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 16,
               "title": "外科 胆系疾病 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p001.avif",
               "questionNumbers": [
                 64
               ],
@@ -1011,7 +1011,7 @@
               "pageLabel": "PDF第7页",
               "lectureNumber": 16,
               "title": "外科 胆系疾病 · 第7页",
-              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p007.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p007.avif",
               "questionNumbers": [
                 64
               ],
@@ -1028,7 +1028,7 @@
               "pageLabel": "PDF第8页",
               "lectureNumber": 16,
               "title": "外科 胆系疾病 · 第8页",
-              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.avif",
               "questionNumbers": [
                 64
               ],
@@ -1048,7 +1048,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 16,
         "title": "外科 胆系疾病 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p001.avif",
         "questionNumbers": [
           64
         ],
@@ -1066,7 +1066,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 16,
           "title": "外科 胆系疾病 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p001.avif",
           "questionNumbers": [
             64
           ],
@@ -1083,7 +1083,7 @@
           "pageLabel": "PDF第7页",
           "lectureNumber": 16,
           "title": "外科 胆系疾病 · 第7页",
-          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p007.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p007.avif",
           "questionNumbers": [
             64
           ],
@@ -1100,7 +1100,7 @@
           "pageLabel": "PDF第8页",
           "lectureNumber": 16,
           "title": "外科 胆系疾病 · 第8页",
-          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p008.avif",
           "questionNumbers": [
             64
           ],
@@ -1188,7 +1188,7 @@
               "pageLabel": "PDF第8页",
               "lectureNumber": 28,
               "title": "外科 四肢骨折和脱位 · 第8页",
-              "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p008.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-0261644a4f-p008.avif",
               "questionNumbers": [
                 65
               ],
@@ -1208,7 +1208,7 @@
         "pageLabel": "PDF第8页",
         "lectureNumber": 28,
         "title": "外科 四肢骨折和脱位 · 第8页",
-        "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p008.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-0261644a4f-p008.avif",
         "questionNumbers": [
           65
         ],
@@ -1226,7 +1226,7 @@
           "pageLabel": "PDF第8页",
           "lectureNumber": 28,
           "title": "外科 四肢骨折和脱位 · 第8页",
-          "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p008.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-0261644a4f-p008.avif",
           "questionNumbers": [
             65
           ],
@@ -1314,7 +1314,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 27,
               "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fa4c707671-p002.avif",
               "questionNumbers": [
                 66
               ],
@@ -1335,7 +1335,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 27,
         "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fa4c707671-p002.avif",
         "questionNumbers": [
           66
         ],
@@ -1354,7 +1354,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 27,
           "title": "外科 颈腰椎退行性病（含损伤平面判断） · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-fa4c707671-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-fa4c707671-p002.avif",
           "questionNumbers": [
             66
           ],
@@ -1443,7 +1443,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 22,
               "title": "外科 手外伤、股骨头坏死、膝关节损伤、神经损伤 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-512b86ec8d-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-512b86ec8d-p001.avif",
               "questionNumbers": [
                 67
               ],
@@ -1460,7 +1460,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 22,
               "title": "外科 手外伤、股骨头坏死、膝关节损伤、神经损伤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-512b86ec8d-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-512b86ec8d-p002.avif",
               "questionNumbers": [
                 67
               ],
@@ -1480,7 +1480,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 22,
         "title": "外科 手外伤、股骨头坏死、膝关节损伤、神经损伤 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-512b86ec8d-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-512b86ec8d-p001.avif",
         "questionNumbers": [
           67
         ],
@@ -1498,7 +1498,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 22,
           "title": "外科 手外伤、股骨头坏死、膝关节损伤、神经损伤 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-512b86ec8d-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-512b86ec8d-p001.avif",
           "questionNumbers": [
             67
           ],
@@ -1515,7 +1515,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 22,
           "title": "外科 手外伤、股骨头坏死、膝关节损伤、神经损伤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-512b86ec8d-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-512b86ec8d-p002.avif",
           "questionNumbers": [
             67
           ],
@@ -1603,7 +1603,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 1,
               "title": "外科 颈部疾病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.avif",
               "questionNumbers": [
                 93
               ],
@@ -1624,7 +1624,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 1,
         "title": "外科 颈部疾病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.avif",
         "questionNumbers": [
           93
         ],
@@ -1643,7 +1643,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 1,
           "title": "外科 颈部疾病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p002.avif",
           "questionNumbers": [
             93
           ],
@@ -1733,7 +1733,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 36,
               "title": "外科 麻醉 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-91640f5113-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-91640f5113-p003.avif",
               "questionNumbers": [
                 94
               ],
@@ -1753,7 +1753,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 36,
         "title": "外科 麻醉 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-91640f5113-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-91640f5113-p003.avif",
         "questionNumbers": [
           94
         ],
@@ -1771,7 +1771,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 36,
           "title": "外科 麻醉 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-91640f5113-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-91640f5113-p003.avif",
           "questionNumbers": [
             94
           ],
@@ -1860,7 +1860,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 1,
               "title": "外科 颈部疾病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p004.avif",
               "questionNumbers": [
                 95
               ],
@@ -1877,7 +1877,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 1,
               "title": "外科 颈部疾病 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p005.avif",
               "questionNumbers": [
                 95
               ],
@@ -1897,7 +1897,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 1,
         "title": "外科 颈部疾病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p004.avif",
         "questionNumbers": [
           95
         ],
@@ -1915,7 +1915,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 1,
           "title": "外科 颈部疾病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p004.avif",
           "questionNumbers": [
             95
           ],
@@ -1932,7 +1932,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 1,
           "title": "外科 颈部疾病 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p005.avif",
           "questionNumbers": [
             95
           ],
@@ -2021,7 +2021,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 13,
               "title": "内科含诊断+外科 胸膜疾病 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p005.avif",
               "questionNumbers": [
                 96
               ],
@@ -2041,7 +2041,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 13,
         "title": "内科含诊断+外科 胸膜疾病 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p005.avif",
         "questionNumbers": [
           96
         ],
@@ -2059,7 +2059,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 13,
           "title": "内科含诊断+外科 胸膜疾病 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p005.avif",
           "questionNumbers": [
             96
           ],
@@ -2148,7 +2148,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 4,
               "title": "外科 其它颈胸部疾病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-19a2b83601-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-19a2b83601-p002.avif",
               "questionNumbers": [
                 97
               ],
@@ -2168,7 +2168,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 4,
         "title": "外科 其它颈胸部疾病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-19a2b83601-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-19a2b83601-p002.avif",
         "questionNumbers": [
           97
         ],
@@ -2186,7 +2186,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 4,
           "title": "外科 其它颈胸部疾病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-19a2b83601-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-19a2b83601-p002.avif",
           "questionNumbers": [
             97
           ],
@@ -2275,7 +2275,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 2,
               "title": "外科 食管疾病 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-9c8adb1349-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9c8adb1349-p001.avif",
               "questionNumbers": [
                 98
               ],
@@ -2295,7 +2295,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 2,
         "title": "外科 食管疾病 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-9c8adb1349-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9c8adb1349-p001.avif",
         "questionNumbers": [
           98
         ],
@@ -2313,7 +2313,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 2,
           "title": "外科 食管疾病 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-9c8adb1349-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9c8adb1349-p001.avif",
           "questionNumbers": [
             98
           ],
@@ -2402,7 +2402,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 2,
               "title": "外科 食管疾病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-9c8adb1349-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9c8adb1349-p002.avif",
               "questionNumbers": [
                 99
               ],
@@ -2422,7 +2422,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 2,
         "title": "外科 食管疾病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-9c8adb1349-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9c8adb1349-p002.avif",
         "questionNumbers": [
           99
         ],
@@ -2440,7 +2440,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 2,
           "title": "外科 食管疾病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-9c8adb1349-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9c8adb1349-p002.avif",
           "questionNumbers": [
             99
           ],
@@ -2529,7 +2529,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 14,
               "title": "外科 门脉高压症 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p001.avif",
               "questionNumbers": [
                 100
               ],
@@ -2546,7 +2546,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 14,
               "title": "外科 门脉高压症 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
               "questionNumbers": [
                 100
               ],
@@ -2566,7 +2566,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 14,
         "title": "外科 门脉高压症 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p001.avif",
         "questionNumbers": [
           100
         ],
@@ -2584,7 +2584,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 14,
           "title": "外科 门脉高压症 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p001.avif",
           "questionNumbers": [
             100
           ],
@@ -2601,7 +2601,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 14,
           "title": "外科 门脉高压症 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
           "questionNumbers": [
             100
           ],
@@ -2690,7 +2690,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 14,
               "title": "外科 门脉高压症 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
               "questionNumbers": [
                 101
               ],
@@ -2710,7 +2710,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 14,
         "title": "外科 门脉高压症 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
         "questionNumbers": [
           101
         ],
@@ -2728,7 +2728,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 14,
           "title": "外科 门脉高压症 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
           "questionNumbers": [
             101
           ],
@@ -2817,7 +2817,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 14,
               "title": "外科 门脉高压症 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
               "questionNumbers": [
                 102
               ],
@@ -2834,7 +2834,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 14,
               "title": "外科 门脉高压症 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p003.avif",
               "questionNumbers": [
                 102
               ],
@@ -2854,7 +2854,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 14,
         "title": "外科 门脉高压症 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
         "questionNumbers": [
           102
         ],
@@ -2872,7 +2872,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 14,
           "title": "外科 门脉高压症 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p002.avif",
           "questionNumbers": [
             102
           ],
@@ -2889,7 +2889,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 14,
           "title": "外科 门脉高压症 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-3c764bf75b-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-3c764bf75b-p003.avif",
           "questionNumbers": [
             102
           ],
@@ -2978,7 +2978,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 25,
               "title": "外科 骨肿瘤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
               "questionNumbers": [
                 103
               ],
@@ -2998,7 +2998,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 25,
         "title": "外科 骨肿瘤 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
         "questionNumbers": [
           103
         ],
@@ -3016,7 +3016,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 25,
           "title": "外科 骨肿瘤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
           "questionNumbers": [
             103
           ],
@@ -3105,7 +3105,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 25,
               "title": "外科 骨肿瘤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
               "questionNumbers": [
                 104
               ],
@@ -3125,7 +3125,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 25,
         "title": "外科 骨肿瘤 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
         "questionNumbers": [
           104
         ],
@@ -3143,7 +3143,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 25,
           "title": "外科 骨肿瘤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
           "questionNumbers": [
             104
           ],
@@ -3232,7 +3232,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 25,
               "title": "外科 骨肿瘤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
               "questionNumbers": [
                 105
               ],
@@ -3252,7 +3252,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 25,
         "title": "外科 骨肿瘤 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
         "questionNumbers": [
           105
         ],
@@ -3270,7 +3270,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 25,
           "title": "外科 骨肿瘤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-522211892e-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-522211892e-p002.avif",
           "questionNumbers": [
             105
           ],
@@ -3359,7 +3359,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 23,
               "title": "外科 骨与关节感染 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.avif",
               "questionNumbers": [
                 106
               ],
@@ -3377,7 +3377,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 23,
               "title": "外科 骨与关节感染 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.avif",
               "questionNumbers": [
                 106
               ],
@@ -3397,7 +3397,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 23,
         "title": "外科 骨与关节感染 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.avif",
         "questionNumbers": [
           106
         ],
@@ -3416,7 +3416,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 23,
           "title": "外科 骨与关节感染 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.avif",
           "questionNumbers": [
             106
           ],
@@ -3434,7 +3434,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 23,
           "title": "外科 骨与关节感染 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.avif",
           "questionNumbers": [
             106
           ],
@@ -3523,7 +3523,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 23,
               "title": "外科 骨与关节感染 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.avif",
               "questionNumbers": [
                 107
               ],
@@ -3541,7 +3541,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 23,
               "title": "外科 骨与关节感染 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.avif",
               "questionNumbers": [
                 107
               ],
@@ -3561,7 +3561,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 23,
         "title": "外科 骨与关节感染 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.avif",
         "questionNumbers": [
           107
         ],
@@ -3580,7 +3580,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 23,
           "title": "外科 骨与关节感染 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p003.avif",
           "questionNumbers": [
             107
           ],
@@ -3598,7 +3598,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 23,
           "title": "外科 骨与关节感染 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-ac60c65a40-p004.avif",
           "questionNumbers": [
             107
           ],
@@ -3695,7 +3695,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 32,
               "title": "外科 营养代谢 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-331060801f-p001.avif",
               "questionNumbers": [
                 160
               ],
@@ -3712,7 +3712,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 32,
               "title": "外科 营养代谢 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-331060801f-p002.avif",
               "questionNumbers": [
                 160
               ],
@@ -3733,7 +3733,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 32,
         "title": "外科 营养代谢 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-331060801f-p001.avif",
         "questionNumbers": [
           160
         ],
@@ -3751,7 +3751,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 32,
           "title": "外科 营养代谢 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-331060801f-p001.avif",
           "questionNumbers": [
             160
           ],
@@ -3768,7 +3768,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 32,
           "title": "外科 营养代谢 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-331060801f-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-331060801f-p002.avif",
           "questionNumbers": [
             160
           ],
@@ -3860,7 +3860,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 12,
               "title": "内科+外科 肺癌 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-4371a81683-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-4371a81683-p001.avif",
               "questionNumbers": [
                 161
               ],
@@ -3877,7 +3877,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 12,
               "title": "内科+外科 肺癌 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-4371a81683-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-4371a81683-p002.avif",
               "questionNumbers": [
                 161
               ],
@@ -3897,7 +3897,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 12,
         "title": "内科+外科 肺癌 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-4371a81683-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-4371a81683-p001.avif",
         "questionNumbers": [
           161
         ],
@@ -3915,7 +3915,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 12,
           "title": "内科+外科 肺癌 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-4371a81683-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-4371a81683-p001.avif",
           "questionNumbers": [
             161
           ],
@@ -3932,7 +3932,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 12,
           "title": "内科+外科 肺癌 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-4371a81683-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-4371a81683-p002.avif",
           "questionNumbers": [
             161
           ],
@@ -4022,7 +4022,7 @@
               "pageLabel": "PDF第6页",
               "lectureNumber": 16,
               "title": "外科 胆系疾病 · 第6页",
-              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p006.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p006.avif",
               "questionNumbers": [
                 162
               ],
@@ -4042,7 +4042,7 @@
         "pageLabel": "PDF第6页",
         "lectureNumber": 16,
         "title": "外科 胆系疾病 · 第6页",
-        "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p006.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p006.avif",
         "questionNumbers": [
           162
         ],
@@ -4060,7 +4060,7 @@
           "pageLabel": "PDF第6页",
           "lectureNumber": 16,
           "title": "外科 胆系疾病 · 第6页",
-          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p006.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p006.avif",
           "questionNumbers": [
             162
           ],
@@ -4149,7 +4149,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 19,
               "title": "外科 泌外梗阻和外伤 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-bb85346e1b-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-bb85346e1b-p001.avif",
               "questionNumbers": [
                 163
               ],
@@ -4166,7 +4166,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 19,
               "title": "外科 泌外梗阻和外伤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-bb85346e1b-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-bb85346e1b-p002.avif",
               "questionNumbers": [
                 163
               ],
@@ -4186,7 +4186,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 19,
         "title": "外科 泌外梗阻和外伤 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-bb85346e1b-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-bb85346e1b-p001.avif",
         "questionNumbers": [
           163
         ],
@@ -4204,7 +4204,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 19,
           "title": "外科 泌外梗阻和外伤 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-bb85346e1b-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-bb85346e1b-p001.avif",
           "questionNumbers": [
             163
           ],
@@ -4221,7 +4221,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 19,
           "title": "外科 泌外梗阻和外伤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-bb85346e1b-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-bb85346e1b-p002.avif",
           "questionNumbers": [
             163
           ],
@@ -4310,7 +4310,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 20,
               "title": "外科 运动系统畸形 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.avif",
               "questionNumbers": [
                 164
               ],
@@ -4330,7 +4330,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 20,
         "title": "外科 运动系统畸形 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.avif",
         "questionNumbers": [
           164
         ],
@@ -4348,7 +4348,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 20,
           "title": "外科 运动系统畸形 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-6b8713d4b4-p001.avif",
           "questionNumbers": [
             164
           ],
@@ -4438,7 +4438,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 29,
               "title": "外科 骨折概论 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-d82f28563b-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-d82f28563b-p003.avif",
               "questionNumbers": [
                 165
               ],
@@ -4455,7 +4455,7 @@
               "pageLabel": "PDF第12页",
               "lectureNumber": 28,
               "title": "外科 四肢骨折和脱位 · 第12页",
-              "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p012.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-0261644a4f-p012.avif",
               "questionNumbers": [
                 165
               ],
@@ -4475,7 +4475,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 29,
         "title": "外科 骨折概论 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-d82f28563b-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-d82f28563b-p003.avif",
         "questionNumbers": [
           165
         ],
@@ -4493,7 +4493,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 29,
           "title": "外科 骨折概论 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-d82f28563b-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-d82f28563b-p003.avif",
           "questionNumbers": [
             165
           ],
@@ -4510,7 +4510,7 @@
           "pageLabel": "PDF第12页",
           "lectureNumber": 28,
           "title": "外科 四肢骨折和脱位 · 第12页",
-          "image": "exams/reviewed-mocks-20261104/surgery-0261644a4f-p012.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-0261644a4f-p012.avif",
           "questionNumbers": [
             165
           ],
@@ -4598,7 +4598,7 @@
               "pageLabel": "PDF第84页",
               "lectureNumber": 27,
               "title": "27 外科跟课合集【带导图】 · 第84页",
-              "image": "exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.avif",
               "questionNumbers": [
                 132
               ],
@@ -4618,7 +4618,7 @@
         "pageLabel": "PDF第84页",
         "lectureNumber": 27,
         "title": "27 外科跟课合集【带导图】 · 第84页",
-        "image": "exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.avif",
         "questionNumbers": [
           132
         ],
@@ -4636,7 +4636,7 @@
           "pageLabel": "PDF第84页",
           "lectureNumber": 27,
           "title": "27 外科跟课合集【带导图】 · 第84页",
-          "image": "exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.avif",
           "questionNumbers": [
             132
           ],
@@ -4724,7 +4724,7 @@
               "pageLabel": "PDF第84页",
               "lectureNumber": 27,
               "title": "27 外科跟课合集【带导图】 · 第84页",
-              "image": "exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.avif",
               "questionNumbers": [
                 133
               ],
@@ -4744,7 +4744,7 @@
         "pageLabel": "PDF第84页",
         "lectureNumber": 27,
         "title": "27 外科跟课合集【带导图】 · 第84页",
-        "image": "exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.avif",
         "questionNumbers": [
           133
         ],
@@ -4762,7 +4762,7 @@
           "pageLabel": "PDF第84页",
           "lectureNumber": 27,
           "title": "27 外科跟课合集【带导图】 · 第84页",
-          "image": "exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-2d34fa26ad-p084.avif",
           "questionNumbers": [
             133
           ],
@@ -4850,7 +4850,7 @@
               "pageLabel": "PDF第10页",
               "lectureNumber": 16,
               "title": "外科 胆系疾病 · 第10页",
-              "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p010.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p010.avif",
               "questionNumbers": [
                 134
               ],
@@ -4870,7 +4870,7 @@
         "pageLabel": "PDF第10页",
         "lectureNumber": 16,
         "title": "外科 胆系疾病 · 第10页",
-        "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p010.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p010.avif",
         "questionNumbers": [
           134
         ],
@@ -4888,7 +4888,7 @@
           "pageLabel": "PDF第10页",
           "lectureNumber": 16,
           "title": "外科 胆系疾病 · 第10页",
-          "image": "exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p010.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-dbd9d8fd46-p010.avif",
           "questionNumbers": [
             134
           ],
@@ -4976,7 +4976,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 15,
               "title": "外科 胰腺肿瘤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.avif",
               "questionNumbers": [
                 135
               ],
@@ -4996,7 +4996,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 15,
         "title": "外科 胰腺肿瘤 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.avif",
         "questionNumbers": [
           135
         ],
@@ -5014,7 +5014,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 15,
           "title": "外科 胰腺肿瘤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-9af3b7f0fa-p002.avif",
           "questionNumbers": [
             135
           ],
@@ -5037,47 +5037,47 @@
     {
       "page": 11,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-11.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-11.avif"
     },
     {
       "page": 12,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-12.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-12.avif"
     },
     {
       "page": 13,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-13.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-13.avif"
     },
     {
       "page": 18,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-18.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-18.avif"
     },
     {
       "page": 19,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-19.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-19.avif"
     },
     {
       "page": 20,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-20.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-20.avif"
     },
     {
       "page": 24,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-24.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-24.avif"
     },
     {
       "page": 28,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-28.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-28.avif"
     },
     {
       "page": 29,
       "sourceKey": "surgery-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-29.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-29.avif"
     }
   ],
   "lectures": [],

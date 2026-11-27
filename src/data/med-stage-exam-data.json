@@ -1992,7 +1992,7 @@
           "answerMode": "单选",
           "answerState": "按提供的答案图录入",
           "lectureId": "lecture-56",
-          "image": "med/med-stage-exam-2026-09/q030-ecg.webp",
+          "image": "tests/stage-exams/med-stage-exam-2026-09/q030-ecg.avif",
           "imageAlt": "阶段考试第30题原始心电图",
           "explanation": "图中看不到规则窦性P波，基线有不规则细颤动且R-R明显不等，符合房颤。房扑通常有规则锯齿F波，典型室上速多规则，室速通常宽QRS且需结合房室分离等证据。",
           "knowledgeConnections": [
@@ -7553,107 +7553,107 @@
     {
       "page": 1,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-01.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-01.avif"
     },
     {
       "page": 2,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-02.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-02.avif"
     },
     {
       "page": 3,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-03.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-03.avif"
     },
     {
       "page": 4,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-04.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-04.avif"
     },
     {
       "page": 5,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-05.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-05.avif"
     },
     {
       "page": 6,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-06.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-06.avif"
     },
     {
       "page": 7,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-07.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-07.avif"
     },
     {
       "page": 8,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-08.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-08.avif"
     },
     {
       "page": 9,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-09.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-09.avif"
     },
     {
       "page": 10,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-10.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-10.avif"
     },
     {
       "page": 11,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-11.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-11.avif"
     },
     {
       "page": 12,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-12.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-12.avif"
     },
     {
       "page": 13,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-13.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-13.avif"
     },
     {
       "page": 14,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-14.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-14.avif"
     },
     {
       "page": 15,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-15.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-15.avif"
     },
     {
       "page": 16,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-16.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-16.avif"
     },
     {
       "page": 17,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-17.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-17.avif"
     },
     {
       "page": 18,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-18.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-18.avif"
     },
     {
       "page": 19,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-19.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-19.avif"
     },
     {
       "page": 20,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-20.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-20.avif"
     },
     {
       "page": 21,
       "sourceKey": "med-stage-exam-2026-09",
-      "image": "med/med-stage-exam-2026-09/page-21.webp"
+      "image": "tests/stage-exams/med-stage-exam-2026-09/page-21.avif"
     }
   ]
 }

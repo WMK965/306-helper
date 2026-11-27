@@ -49,7 +49,7 @@
         "pageLabel": "合集 PDF 第 135 页",
         "title": "病理合集 · PDF 第 135 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-135.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-135.avif"
       },
       "lectureEvidencePages": [
         {
@@ -58,7 +58,7 @@
           "pageLabel": "合集 PDF 第 135 页",
           "title": "病理合集 · PDF 第 135 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-135.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-135.avif"
         },
         {
           "lectureId": "lecture-23",
@@ -66,7 +66,7 @@
           "pageLabel": "合集 PDF 第 150 页",
           "title": "病理合集 · PDF 第 150 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-150.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-150.avif"
         }
       ],
       "showOptionText": true,
@@ -126,7 +126,7 @@
         "pageLabel": "合集 PDF 第 135 页",
         "title": "病理合集 · PDF 第 135 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-135.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-135.avif"
       },
       "lectureEvidencePages": [
         {
@@ -135,7 +135,7 @@
           "pageLabel": "合集 PDF 第 135 页",
           "title": "病理合集 · PDF 第 135 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-135.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-135.avif"
         },
         {
           "lectureId": "lecture-23",
@@ -143,7 +143,7 @@
           "pageLabel": "合集 PDF 第 136 页",
           "title": "病理合集 · PDF 第 136 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-136.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-136.avif"
         }
       ],
       "showOptionText": true,
@@ -203,7 +203,7 @@
         "pageLabel": "合集 PDF 第 137 页",
         "title": "病理合集 · PDF 第 137 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-137.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-137.avif"
       },
       "lectureEvidencePages": [
         {
@@ -212,7 +212,7 @@
           "pageLabel": "合集 PDF 第 137 页",
           "title": "病理合集 · PDF 第 137 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-137.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-137.avif"
         }
       ],
       "showOptionText": true,
@@ -275,7 +275,7 @@
         "pageLabel": "合集 PDF 第 139 页",
         "title": "病理合集 · PDF 第 139 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-139.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-139.avif"
       },
       "lectureEvidencePages": [
         {
@@ -284,7 +284,7 @@
           "pageLabel": "合集 PDF 第 139 页",
           "title": "病理合集 · PDF 第 139 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-139.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-139.avif"
         }
       ],
       "showOptionText": true,
@@ -343,7 +343,7 @@
         "pageLabel": "合集 PDF 第 140 页",
         "title": "病理合集 · PDF 第 140 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-140.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-140.avif"
       },
       "lectureEvidencePages": [
         {
@@ -352,7 +352,7 @@
           "pageLabel": "合集 PDF 第 140 页",
           "title": "病理合集 · PDF 第 140 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-140.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-140.avif"
         }
       ],
       "showOptionText": true,
@@ -411,7 +411,7 @@
         "pageLabel": "合集 PDF 第 8 页",
         "title": "病理合集 · PDF 第 8 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-008.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-008.avif"
       },
       "lectureEvidencePages": [
         {
@@ -420,7 +420,7 @@
           "pageLabel": "合集 PDF 第 8 页",
           "title": "病理合集 · PDF 第 8 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-008.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-008.avif"
         },
         {
           "lectureId": "lecture-02",
@@ -428,7 +428,7 @@
           "pageLabel": "合集 PDF 第 144 页",
           "title": "病理合集 · PDF 第 144 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-144.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-144.avif"
         }
       ],
       "showOptionText": true,
@@ -491,7 +491,7 @@
         "pageLabel": "合集 PDF 第 142 页",
         "title": "病理合集 · PDF 第 142 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-142.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-142.avif"
       },
       "lectureEvidencePages": [
         {
@@ -500,7 +500,7 @@
           "pageLabel": "合集 PDF 第 142 页",
           "title": "病理合集 · PDF 第 142 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-142.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-142.avif"
         },
         {
           "lectureId": "lecture-23",
@@ -508,7 +508,7 @@
           "pageLabel": "合集 PDF 第 144 页",
           "title": "病理合集 · PDF 第 144 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-144.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-144.avif"
         }
       ],
       "showOptionText": true,
@@ -567,7 +567,7 @@
         "pageLabel": "合集 PDF 第 126 页",
         "title": "病理合集 · PDF 第 126 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-126.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-126.avif"
       },
       "lectureEvidencePages": [
         {
@@ -576,7 +576,7 @@
           "pageLabel": "合集 PDF 第 126 页",
           "title": "病理合集 · PDF 第 126 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-126.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-126.avif"
         }
       ],
       "showOptionText": true,
@@ -635,7 +635,7 @@
         "pageLabel": "合集 PDF 第 126 页",
         "title": "病理合集 · PDF 第 126 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-126.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-126.avif"
       },
       "lectureEvidencePages": [
         {
@@ -644,7 +644,7 @@
           "pageLabel": "合集 PDF 第 126 页",
           "title": "病理合集 · PDF 第 126 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-126.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-126.avif"
         }
       ],
       "showOptionText": true,
@@ -706,7 +706,7 @@
         "pageLabel": "合集 PDF 第 152 页",
         "title": "病理合集 · PDF 第 152 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-152.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-152.avif"
       },
       "lectureEvidencePages": [
         {
@@ -715,7 +715,7 @@
           "pageLabel": "合集 PDF 第 152 页",
           "title": "病理合集 · PDF 第 152 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-152.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-152.avif"
         }
       ],
       "showOptionText": true,
@@ -776,7 +776,7 @@
         "pageLabel": "合集 PDF 第 153 页",
         "title": "病理合集 · PDF 第 153 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-153.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-153.avif"
       },
       "lectureEvidencePages": [
         {
@@ -785,7 +785,7 @@
           "pageLabel": "合集 PDF 第 153 页",
           "title": "病理合集 · PDF 第 153 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-153.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-153.avif"
         }
       ],
       "showOptionText": true,
@@ -848,7 +848,7 @@
         "pageLabel": "合集 PDF 第 154 页",
         "title": "病理合集 · PDF 第 154 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-154.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-154.avif"
       },
       "lectureEvidencePages": [
         {
@@ -857,7 +857,7 @@
           "pageLabel": "合集 PDF 第 154 页",
           "title": "病理合集 · PDF 第 154 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-154.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-154.avif"
         },
         {
           "lectureId": "lecture-24",
@@ -865,7 +865,7 @@
           "pageLabel": "合集 PDF 第 155 页",
           "title": "病理合集 · PDF 第 155 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-155.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-155.avif"
         }
       ],
       "showOptionText": true,
@@ -926,7 +926,7 @@
         "pageLabel": "合集 PDF 第 157 页",
         "title": "病理合集 · PDF 第 157 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-157.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-157.avif"
       },
       "lectureEvidencePages": [
         {
@@ -935,7 +935,7 @@
           "pageLabel": "合集 PDF 第 157 页",
           "title": "病理合集 · PDF 第 157 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-157.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-157.avif"
         },
         {
           "lectureId": "lecture-24",
@@ -943,7 +943,7 @@
           "pageLabel": "合集 PDF 第 158 页",
           "title": "病理合集 · PDF 第 158 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-158.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-158.avif"
         }
       ],
       "showOptionText": true,
@@ -1003,7 +1003,7 @@
         "pageLabel": "合集 PDF 第 162 页",
         "title": "病理合集 · PDF 第 162 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-162.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-162.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1012,7 +1012,7 @@
           "pageLabel": "合集 PDF 第 162 页",
           "title": "病理合集 · PDF 第 162 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-162.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-162.avif"
         },
         {
           "lectureId": "lecture-25",
@@ -1020,7 +1020,7 @@
           "pageLabel": "合集 PDF 第 169 页",
           "title": "病理合集 · PDF 第 169 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-169.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-169.avif"
         }
       ],
       "showOptionText": true,
@@ -1082,7 +1082,7 @@
         "pageLabel": "合集 PDF 第 164 页",
         "title": "病理合集 · PDF 第 164 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-164.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-164.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1091,7 +1091,7 @@
           "pageLabel": "合集 PDF 第 164 页",
           "title": "病理合集 · PDF 第 164 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-164.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-164.avif"
         },
         {
           "lectureId": "lecture-25",
@@ -1099,7 +1099,7 @@
           "pageLabel": "合集 PDF 第 167 页",
           "title": "病理合集 · PDF 第 167 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-167.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-167.avif"
         }
       ],
       "showOptionText": true,
@@ -1160,7 +1160,7 @@
         "pageLabel": "合集 PDF 第 164 页",
         "title": "病理合集 · PDF 第 164 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-164.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-164.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1169,7 +1169,7 @@
           "pageLabel": "合集 PDF 第 164 页",
           "title": "病理合集 · PDF 第 164 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-164.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-164.avif"
         },
         {
           "lectureId": "lecture-25",
@@ -1177,7 +1177,7 @@
           "pageLabel": "合集 PDF 第 170 页",
           "title": "病理合集 · PDF 第 170 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-170.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-170.avif"
         }
       ],
       "showOptionText": true,
@@ -1240,7 +1240,7 @@
         "pageLabel": "合集 PDF 第 164 页",
         "title": "病理合集 · PDF 第 164 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-164.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-164.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1249,7 +1249,7 @@
           "pageLabel": "合集 PDF 第 164 页",
           "title": "病理合集 · PDF 第 164 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-164.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-164.avif"
         },
         {
           "lectureId": "lecture-25",
@@ -1257,7 +1257,7 @@
           "pageLabel": "合集 PDF 第 167 页",
           "title": "病理合集 · PDF 第 167 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-167.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-167.avif"
         }
       ],
       "showOptionText": true,
@@ -1317,7 +1317,7 @@
         "pageLabel": "合集 PDF 第 165 页",
         "title": "病理合集 · PDF 第 165 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-165.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-165.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1326,7 +1326,7 @@
           "pageLabel": "合集 PDF 第 165 页",
           "title": "病理合集 · PDF 第 165 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-165.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-165.avif"
         },
         {
           "lectureId": "lecture-25",
@@ -1334,7 +1334,7 @@
           "pageLabel": "合集 PDF 第 170 页",
           "title": "病理合集 · PDF 第 170 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-170.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-170.avif"
         }
       ],
       "showOptionText": true,
@@ -1393,7 +1393,7 @@
         "pageLabel": "合集 PDF 第 39 页",
         "title": "病理合集 · PDF 第 39 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-039.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-039.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1402,7 +1402,7 @@
           "pageLabel": "合集 PDF 第 39 页",
           "title": "病理合集 · PDF 第 39 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-039.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-039.avif"
         },
         {
           "lectureId": "lecture-25",
@@ -1410,7 +1410,7 @@
           "pageLabel": "合集 PDF 第 166 页",
           "title": "病理合集 · PDF 第 166 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-166.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-166.avif"
         }
       ],
       "showOptionText": true,
@@ -1473,7 +1473,7 @@
         "pageLabel": "合集 PDF 第 176 页",
         "title": "病理合集 · PDF 第 176 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-176.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-176.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1482,7 +1482,7 @@
           "pageLabel": "合集 PDF 第 176 页",
           "title": "病理合集 · PDF 第 176 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-176.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-176.avif"
         },
         {
           "lectureId": "lecture-26",
@@ -1490,7 +1490,7 @@
           "pageLabel": "合集 PDF 第 177 页",
           "title": "病理合集 · PDF 第 177 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-177.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-177.avif"
         }
       ],
       "showOptionText": true,
@@ -1552,7 +1552,7 @@
         "pageLabel": "合集 PDF 第 136 页",
         "title": "病理合集 · PDF 第 136 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-136.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-136.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1561,7 +1561,7 @@
           "pageLabel": "合集 PDF 第 136 页",
           "title": "病理合集 · PDF 第 136 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-136.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-136.avif"
         },
         {
           "lectureId": "lecture-26",
@@ -1569,7 +1569,7 @@
           "pageLabel": "合集 PDF 第 185 页",
           "title": "病理合集 · PDF 第 185 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-185.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-185.avif"
         }
       ],
       "showOptionText": true,
@@ -1632,7 +1632,7 @@
         "pageLabel": "合集 PDF 第 185 页",
         "title": "病理合集 · PDF 第 185 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-185.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-185.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1641,7 +1641,7 @@
           "pageLabel": "合集 PDF 第 185 页",
           "title": "病理合集 · PDF 第 185 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-185.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-185.avif"
         }
       ],
       "showOptionText": true,
@@ -1704,7 +1704,7 @@
         "pageLabel": "合集 PDF 第 109 页",
         "title": "病理合集 · PDF 第 109 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-109.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-109.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1713,7 +1713,7 @@
           "pageLabel": "合集 PDF 第 109 页",
           "title": "病理合集 · PDF 第 109 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-109.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-109.avif"
         },
         {
           "lectureId": "lecture-19",
@@ -1721,7 +1721,7 @@
           "pageLabel": "合集 PDF 第 110 页",
           "title": "病理合集 · PDF 第 110 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-110.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-110.avif"
         }
       ],
       "showOptionText": true,
@@ -1784,7 +1784,7 @@
         "pageLabel": "合集 PDF 第 91 页",
         "title": "病理合集 · PDF 第 91 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-091.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-091.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1793,7 +1793,7 @@
           "pageLabel": "合集 PDF 第 91 页",
           "title": "病理合集 · PDF 第 91 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-091.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-091.avif"
         }
       ],
       "showOptionText": true,
@@ -1852,7 +1852,7 @@
         "pageLabel": "合集 PDF 第 43 页",
         "title": "病理合集 · PDF 第 43 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-043.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-043.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1861,7 +1861,7 @@
           "pageLabel": "合集 PDF 第 43 页",
           "title": "病理合集 · PDF 第 43 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-043.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-043.avif"
         },
         {
           "lectureId": "lecture-09",
@@ -1869,7 +1869,7 @@
           "pageLabel": "合集 PDF 第 44 页",
           "title": "病理合集 · PDF 第 44 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-044.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-044.avif"
         }
       ],
       "showOptionText": true,
@@ -1931,7 +1931,7 @@
         "pageLabel": "合集 PDF 第 47 页",
         "title": "病理合集 · PDF 第 47 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-047.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-047.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1940,7 +1940,7 @@
           "pageLabel": "合集 PDF 第 47 页",
           "title": "病理合集 · PDF 第 47 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-047.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-047.avif"
         }
       ],
       "showOptionText": true,
@@ -2002,7 +2002,7 @@
         "pageLabel": "合集 PDF 第 36 页",
         "title": "病理合集 · PDF 第 36 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-036.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-036.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2011,7 +2011,7 @@
           "pageLabel": "合集 PDF 第 36 页",
           "title": "病理合集 · PDF 第 36 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-036.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-036.avif"
         },
         {
           "lectureId": "lecture-07",
@@ -2019,7 +2019,7 @@
           "pageLabel": "合集 PDF 第 38 页",
           "title": "病理合集 · PDF 第 38 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-038.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-038.avif"
         },
         {
           "lectureId": "lecture-07",
@@ -2027,7 +2027,7 @@
           "pageLabel": "合集 PDF 第 39 页",
           "title": "病理合集 · PDF 第 39 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-039.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-039.avif"
         }
       ],
       "showOptionText": true,
@@ -2086,7 +2086,7 @@
         "pageLabel": "合集 PDF 第 36 页",
         "title": "病理合集 · PDF 第 36 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-036.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-036.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2095,7 +2095,7 @@
           "pageLabel": "合集 PDF 第 36 页",
           "title": "病理合集 · PDF 第 36 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-036.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-036.avif"
         },
         {
           "lectureId": "lecture-07",
@@ -2103,7 +2103,7 @@
           "pageLabel": "合集 PDF 第 37 页",
           "title": "病理合集 · PDF 第 37 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-037.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-037.avif"
         }
       ],
       "showOptionText": true,
@@ -2166,7 +2166,7 @@
         "pageLabel": "合集 PDF 第 79 页",
         "title": "病理合集 · PDF 第 79 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-079.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-079.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2175,7 +2175,7 @@
           "pageLabel": "合集 PDF 第 79 页",
           "title": "病理合集 · PDF 第 79 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-079.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-079.avif"
         }
       ],
       "showOptionText": true,
@@ -2236,7 +2236,7 @@
         "pageLabel": "合集 PDF 第 8 页",
         "title": "病理合集 · PDF 第 8 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-008.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-008.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2245,7 +2245,7 @@
           "pageLabel": "合集 PDF 第 8 页",
           "title": "病理合集 · PDF 第 8 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-008.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-008.avif"
         },
         {
           "lectureId": "lecture-02",
@@ -2253,7 +2253,7 @@
           "pageLabel": "合集 PDF 第 9 页",
           "title": "病理合集 · PDF 第 9 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-009.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-009.avif"
         }
       ],
       "showOptionText": true,
@@ -2312,7 +2312,7 @@
         "pageLabel": "合集 PDF 第 15 页",
         "title": "病理合集 · PDF 第 15 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-015.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-015.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2321,7 +2321,7 @@
           "pageLabel": "合集 PDF 第 15 页",
           "title": "病理合集 · PDF 第 15 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-015.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-015.avif"
         },
         {
           "lectureId": "lecture-03",
@@ -2329,7 +2329,7 @@
           "pageLabel": "合集 PDF 第 16 页",
           "title": "病理合集 · PDF 第 16 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-016.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-016.avif"
         }
       ],
       "showOptionText": true,
@@ -2390,7 +2390,7 @@
         "pageLabel": "合集 PDF 第 17 页",
         "title": "病理合集 · PDF 第 17 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-017.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-017.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2399,7 +2399,7 @@
           "pageLabel": "合集 PDF 第 17 页",
           "title": "病理合集 · PDF 第 17 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-017.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-017.avif"
         },
         {
           "lectureId": "lecture-03",
@@ -2407,7 +2407,7 @@
           "pageLabel": "合集 PDF 第 18 页",
           "title": "病理合集 · PDF 第 18 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-018.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-018.avif"
         }
       ],
       "showOptionText": true,
@@ -2470,7 +2470,7 @@
         "pageLabel": "合集 PDF 第 31 页",
         "title": "病理合集 · PDF 第 31 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-031.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-031.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2479,7 +2479,7 @@
           "pageLabel": "合集 PDF 第 31 页",
           "title": "病理合集 · PDF 第 31 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-031.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-031.avif"
         },
         {
           "lectureId": "lecture-05",
@@ -2487,7 +2487,7 @@
           "pageLabel": "合集 PDF 第 32 页",
           "title": "病理合集 · PDF 第 32 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-032.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-032.avif"
         }
       ],
       "showOptionText": true,
@@ -2547,7 +2547,7 @@
         "pageLabel": "合集 PDF 第 31 页",
         "title": "病理合集 · PDF 第 31 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-031.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-031.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2556,7 +2556,7 @@
           "pageLabel": "合集 PDF 第 31 页",
           "title": "病理合集 · PDF 第 31 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-031.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-031.avif"
         },
         {
           "lectureId": "lecture-05",
@@ -2564,7 +2564,7 @@
           "pageLabel": "合集 PDF 第 34 页",
           "title": "病理合集 · PDF 第 34 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-034.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-034.avif"
         }
       ],
       "showOptionText": true,
@@ -2623,7 +2623,7 @@
         "pageLabel": "合集 PDF 第 213 页",
         "title": "内科合集 · PDF 第 213 页",
         "sourceFile": "27跟课版内科合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/med-213.avif"
+        "image": "tests/easy-review-2027/med/med-213.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2632,7 +2632,7 @@
           "pageLabel": "合集 PDF 第 213 页",
           "title": "内科合集 · PDF 第 213 页",
           "sourceFile": "27跟课版内科合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/med-213.avif"
+          "image": "tests/easy-review-2027/med/med-213.avif"
         },
         {
           "lectureId": "lecture-26",
@@ -2640,7 +2640,7 @@
           "pageLabel": "合集 PDF 第 230 页",
           "title": "内科合集 · PDF 第 230 页",
           "sourceFile": "27跟课版内科合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/med-230.avif"
+          "image": "tests/easy-review-2027/med/med-230.avif"
         }
       ],
       "showOptionText": true,
@@ -2701,7 +2701,7 @@
         "pageLabel": "合集 PDF 第 225 页",
         "title": "内科合集 · PDF 第 225 页",
         "sourceFile": "27跟课版内科合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/med-225.avif"
+        "image": "tests/easy-review-2027/med/med-225.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2710,7 +2710,7 @@
           "pageLabel": "合集 PDF 第 225 页",
           "title": "内科合集 · PDF 第 225 页",
           "sourceFile": "27跟课版内科合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/med-225.avif"
+          "image": "tests/easy-review-2027/med/med-225.avif"
         }
       ],
       "showOptionText": true,
@@ -2770,7 +2770,7 @@
         "pageLabel": "合集 PDF 第 165 页",
         "title": "内科合集 · PDF 第 165 页",
         "sourceFile": "27跟课版内科合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/med-165.avif"
+        "image": "tests/easy-review-2027/med/med-165.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2779,7 +2779,7 @@
           "pageLabel": "合集 PDF 第 165 页",
           "title": "内科合集 · PDF 第 165 页",
           "sourceFile": "27跟课版内科合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/med-165.avif"
+          "image": "tests/easy-review-2027/med/med-165.avif"
         }
       ],
       "showOptionText": true,
@@ -2840,7 +2840,7 @@
         "pageLabel": "合集 PDF 第 109 页",
         "title": "病理合集 · PDF 第 109 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-109.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-109.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2849,7 +2849,7 @@
           "pageLabel": "合集 PDF 第 109 页",
           "title": "病理合集 · PDF 第 109 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-109.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-109.avif"
         },
         {
           "lectureId": "lecture-19",
@@ -2857,7 +2857,7 @@
           "pageLabel": "合集 PDF 第 110 页",
           "title": "病理合集 · PDF 第 110 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-110.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-110.avif"
         }
       ],
       "showOptionText": true,
@@ -2916,7 +2916,7 @@
         "pageLabel": "合集 PDF 第 82 页",
         "title": "病理合集 · PDF 第 82 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-082.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-082.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2925,7 +2925,7 @@
           "pageLabel": "合集 PDF 第 82 页",
           "title": "病理合集 · PDF 第 82 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-082.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-082.avif"
         },
         {
           "lectureId": "lecture-16",
@@ -2933,7 +2933,7 @@
           "pageLabel": "合集 PDF 第 85 页",
           "title": "病理合集 · PDF 第 85 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-085.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-085.avif"
         }
       ],
       "showOptionText": true,
@@ -2994,7 +2994,7 @@
         "pageLabel": "合集 PDF 第 119 页",
         "title": "病理合集 · PDF 第 119 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-119.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-119.avif"
       },
       "lectureEvidencePages": [
         {
@@ -3003,7 +3003,7 @@
           "pageLabel": "合集 PDF 第 119 页",
           "title": "病理合集 · PDF 第 119 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-119.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-119.avif"
         }
       ],
       "showOptionText": true,
@@ -3065,7 +3065,7 @@
         "pageLabel": "合集 PDF 第 113 页",
         "title": "病理合集 · PDF 第 113 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-113.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-113.avif"
       },
       "lectureEvidencePages": [
         {
@@ -3074,7 +3074,7 @@
           "pageLabel": "合集 PDF 第 113 页",
           "title": "病理合集 · PDF 第 113 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-113.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-113.avif"
         },
         {
           "lectureId": "lecture-20",
@@ -3082,7 +3082,7 @@
           "pageLabel": "合集 PDF 第 117 页",
           "title": "病理合集 · PDF 第 117 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-117.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-117.avif"
         }
       ],
       "showOptionText": true,
@@ -3145,7 +3145,7 @@
         "pageLabel": "合集 PDF 第 120 页",
         "title": "病理合集 · PDF 第 120 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-120.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-120.avif"
       },
       "lectureEvidencePages": [
         {
@@ -3154,7 +3154,7 @@
           "pageLabel": "合集 PDF 第 120 页",
           "title": "病理合集 · PDF 第 120 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-120.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-120.avif"
         }
       ],
       "showOptionText": true,
@@ -3217,7 +3217,7 @@
         "pageLabel": "合集 PDF 第 122 页",
         "title": "病理合集 · PDF 第 122 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-122.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-122.avif"
       },
       "lectureEvidencePages": [
         {
@@ -3226,7 +3226,7 @@
           "pageLabel": "合集 PDF 第 122 页",
           "title": "病理合集 · PDF 第 122 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-122.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-122.avif"
         },
         {
           "lectureId": "lecture-21",
@@ -3234,7 +3234,7 @@
           "pageLabel": "合集 PDF 第 123 页",
           "title": "病理合集 · PDF 第 123 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-123.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-123.avif"
         }
       ],
       "showOptionText": true,
@@ -3295,7 +3295,7 @@
         "pageLabel": "合集 PDF 第 121 页",
         "title": "病理合集 · PDF 第 121 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-121.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-121.avif"
       },
       "lectureEvidencePages": [
         {
@@ -3304,7 +3304,7 @@
           "pageLabel": "合集 PDF 第 121 页",
           "title": "病理合集 · PDF 第 121 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-121.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-121.avif"
         }
       ],
       "showOptionText": true,
@@ -3367,7 +3367,7 @@
         "pageLabel": "合集 PDF 第 120 页",
         "title": "病理合集 · PDF 第 120 页",
         "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-        "image": "site-assets/easy-review-2027/pathology-120.avif"
+        "image": "tests/easy-review-2027/pathology/pathology-120.avif"
       },
       "lectureEvidencePages": [
         {
@@ -3376,7 +3376,7 @@
           "pageLabel": "合集 PDF 第 120 页",
           "title": "病理合集 · PDF 第 120 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-120.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-120.avif"
         },
         {
           "lectureId": "lecture-21",
@@ -3384,7 +3384,7 @@
           "pageLabel": "合集 PDF 第 124 页",
           "title": "病理合集 · PDF 第 124 页",
           "sourceFile": "27病理跟课版合集【不带导图】.pdf",
-          "image": "site-assets/easy-review-2027/pathology-124.avif"
+          "image": "tests/easy-review-2027/pathology/pathology-124.avif"
         }
       ],
       "showOptionText": true,

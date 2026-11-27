@@ -289,7 +289,7 @@ def reviewed_groups(payload: dict) -> list[dict]:
     p32_1["reviewState"] = "已按原题第32页与第21讲第2页讲义逐项复核"
     p32_1["lectureEvidence"] = {
         "lectureId": "lecture-21", "page": 2,
-        "image": "med/lecture-pages/lecture-21-page-02.jpg",
+        "image": "med/lecture-pages/lecture-21-page-02-jpg.avif",
         "title": "第21讲第2页：内科+外科 原发性肝癌",
         "description": "本题组对应第21讲第2页讲义。",
     }
@@ -307,7 +307,7 @@ def reviewed_groups(payload: dict) -> list[dict]:
     p32_2["reviewState"] = "已按原题第32页与第22讲讲义逐项复核"
     p32_2["lectureEvidence"] = {
         "lectureId": "lecture-22", "page": 2,
-        "image": "med/lecture-pages/lecture-22-page-02.jpg",
+        "image": "med/lecture-pages/lecture-22-page-02.avif",
         "title": "第22讲第2页：内科含诊断 肝硬化",
         "description": "本题组对应第22讲第2页讲义。",
     }
@@ -323,7 +323,7 @@ def reviewed_groups(payload: dict) -> list[dict]:
     p32_3["reviewState"] = "已按原题第32页与第22讲讲义逐项复核"
     p32_3["lectureEvidence"] = {
         "lectureId": "lecture-22", "page": 4,
-        "image": "med/lecture-pages/lecture-22-page-04.webp",
+        "image": "med/lecture-pages/lecture-22-page-04.avif",
         "title": "第22讲第4页：内科含诊断 肝硬化",
         "description": "本题组对应第22讲第4页讲义。",
     }
@@ -731,7 +731,7 @@ def reviewed_groups(payload: dict) -> list[dict]:
     )
     p61_4["lectureEvidence"] = {
         "lectureId": "lecture-36", "page": 3,
-        "image": "med/lecture-pages/lecture-36-page-03.webp",
+        "image": "med/lecture-pages/lecture-36-page-03.avif",
         "title": "第36讲第3页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第3页讲义。",
     }
@@ -757,14 +757,14 @@ def reviewed_groups(payload: dict) -> list[dict]:
     p63_3 = group("p63-g3", "库欣综合征定性与定因定位检查", "内分泌", ["lecture-40"], opts(("A", "小剂量地塞米松抑制试验"), ("B", "大剂量地塞米松抑制试验")), stems(("确诊库欣综合征（定性）", "A"), ("定因定位", "B")))
     p63_3["lectureEvidence"] = {
         "lectureId": "lecture-40", "page": 2,
-        "image": "med/lecture-pages/lecture-40-page-02.webp",
+        "image": "med/lecture-pages/lecture-40-page-02.avif",
         "title": "第40讲第2页：内科 库欣综合征",
         "description": "本题组对应第40讲第2页讲义。",
     }
     p63_4 = group("p63-g4", "库欣综合征病因定位检查结果", "内分泌", ["lecture-40"], opts(("A", "大剂量地塞米松抑制试验-"), ("B", "ACTH↓"), ("C", "CRH兴奋试验+"), ("D", "蝶鞍区异常"), ("E", "ACTH↑↑"), ("F", "ACTH兴奋试验-"), ("G", "多为单侧"), ("H", "大剂量地塞米松抑制试验+"), ("I", "ACTH略↑"), ("J", "ACTH兴奋试验+"), ("K", "双侧肾上腺皮质弥漫增生"), ("L", "CRH兴奋试验-"), ("M", "双侧肾上腺皮质结节增生")), stems(("库欣病", "CDHIJK"), ("异位ACTH综合征", "AEJKL"), ("肾上腺皮质瘤或癌", "ABFGL"), ("双侧肾上腺小/大结节性增生", "ABFLM")))
     p63_4["lectureEvidence"] = {
         "lectureId": "lecture-40", "page": 2,
-        "image": "med/lecture-pages/lecture-40-page-02.webp",
+        "image": "med/lecture-pages/lecture-40-page-02.avif",
         "title": "第40讲第2页：内科 库欣综合征",
         "description": "本题组对应第40讲第2页讲义。",
     }
@@ -794,7 +794,7 @@ def reviewed_groups(payload: dict) -> list[dict]:
     )
     p64_table["lectureEvidence"] = {
         "lectureId": "lecture-40", "page": 3,
-        "image": "med/lecture-pages/lecture-40-page-03.webp",
+        "image": "med/lecture-pages/lecture-40-page-03.avif",
         "title": "第40讲第3页：内科 库欣综合征",
         "description": "本题组对应第40讲第3页治疗流程。",
     }
@@ -823,7 +823,7 @@ def reviewed_groups(payload: dict) -> list[dict]:
     ]
     p66_table["lectureEvidence"] = {
         "lectureId": "lecture-38", "page": 4,
-        "image": "med/lecture-pages/lecture-38-page-04.webp",
+        "image": "med/lecture-pages/lecture-38-page-04.avif",
         "title": "第38讲第4页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第4页CKD按eGFR和UACR分期及其进展风险表。",
     }
@@ -1126,7 +1126,7 @@ def repair_intestinal_tb_extraintestinal(target: dict) -> None:
     target["lectureEvidence"] = {
         "lectureId": "lecture-18",
         "page": 5,
-        "image": "med/lecture-pages/lecture-18-page-05.webp",
+        "image": "med/lecture-pages/lecture-18-page-05.avif",
         "title": "第18讲第5页：肠结核、克罗恩病与溃疡性结肠炎鉴别",
         "description": "本题组对应第18讲第4–5页鉴别表，此处展示第5页。",
     }
@@ -1166,7 +1166,7 @@ def repair_digestive_options(payload: dict) -> None:
         )
         p25_4["lectureEvidence"] = {
             "lectureId": "lecture-16", "page": 6,
-            "image": "med/lecture-pages/lecture-16-page-06.webp",
+            "image": "med/lecture-pages/lecture-16-page-06.avif",
             "title": "第16讲第6页：胃大部切除术后梗阻",
             "description": "本题组对应第16讲第6页呕吐物中食物与胆汁的鉴别表。",
         }
@@ -1184,7 +1184,7 @@ def repair_digestive_options(payload: dict) -> None:
     p33_1["lectureIds"] = ["lecture-22"]
     p33_1["lectureEvidence"] = {
         "lectureId": "lecture-22", "page": 2,
-        "image": "med/lecture-pages/lecture-22-page-02.jpg",
+        "image": "med/lecture-pages/lecture-22-page-02.avif",
         "title": "第22讲第2页：肝功能不全与门脉高压表现",
         "description": "本题组对应第22讲第2页讲义。",
     }
@@ -1200,7 +1200,7 @@ def repair_digestive_options(payload: dict) -> None:
     )
     p33_1b["lectureEvidence"] = {
         "lectureId": "lecture-22", "page": 4,
-        "image": "med/lecture-pages/lecture-22-page-04.webp",
+        "image": "med/lecture-pages/lecture-22-page-04.avif",
         "title": "第22讲第4页：腹水与巨大卵巢囊肿叩诊鉴别",
         "description": "本题组对应第22讲第4页讲义。",
     }
@@ -1218,7 +1218,7 @@ def repair_digestive_options(payload: dict) -> None:
     )
     p33_1c["lectureEvidence"] = {
         "lectureId": "lecture-22", "page": 6,
-        "image": "med/lecture-pages/lecture-22-page-06.webp",
+        "image": "med/lecture-pages/lecture-22-page-06.avif",
         "title": "第22讲第6页：肝硬化并发消化道出血",
         "description": "本题组对应第22讲第6页讲义。",
     }

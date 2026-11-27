@@ -199,7 +199,7 @@ def repair_renal_blood(payload):
         g = groups[gid]
         lid = f'lecture-{number:02d}'
         g['lectureIds'] = [lid]
-        g['lectureEvidence'] = {'lectureId': lid, 'page': page, 'image': f'med/lecture-pages/{lid}-page-{page:02d}.webp',
+        g['lectureEvidence'] = {'lectureId': lid, 'page': page, 'image': f'med/lecture-pages/{lid}-page-{page:02d}.avif',
                                 'title': f'第{number}讲第{page}页：{lecture_names[lid]}', 'description': f'对应第{number}讲第{page}页讲义。'}
         g['reviewState'] = '已按原题页及对应讲义逐项复核'
         for s in g['stems']:

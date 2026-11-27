@@ -78,7 +78,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 23,
               "title": "病理 适应和损伤 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p004.avif",
               "questionNumbers": [
                 29
               ],
@@ -98,7 +98,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 23,
         "title": "病理 适应和损伤 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p004.avif",
         "questionNumbers": [
           29
         ],
@@ -116,7 +116,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 23,
           "title": "病理 适应和损伤 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p004.avif",
           "questionNumbers": [
             29
           ],
@@ -204,7 +204,7 @@
               "pageLabel": "PDF第10页",
               "lectureNumber": 23,
               "title": "病理 适应和损伤 · 第10页",
-              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p010.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p010.avif",
               "questionNumbers": [
                 30
               ],
@@ -224,7 +224,7 @@
         "pageLabel": "PDF第10页",
         "lectureNumber": 23,
         "title": "病理 适应和损伤 · 第10页",
-        "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p010.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p010.avif",
         "questionNumbers": [
           30
         ],
@@ -242,7 +242,7 @@
           "pageLabel": "PDF第10页",
           "lectureNumber": 23,
           "title": "病理 适应和损伤 · 第10页",
-          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p010.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p010.avif",
           "questionNumbers": [
             30
           ],
@@ -330,7 +330,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 22,
               "title": "病理 损伤的修复 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.avif",
               "questionNumbers": [
                 31
               ],
@@ -347,7 +347,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 22,
               "title": "病理 损伤的修复 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-14d162d15c-p003.avif",
               "questionNumbers": [
                 31
               ],
@@ -367,7 +367,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 22,
         "title": "病理 损伤的修复 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.avif",
         "questionNumbers": [
           31
         ],
@@ -385,7 +385,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 22,
           "title": "病理 损伤的修复 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-14d162d15c-p002.avif",
           "questionNumbers": [
             31
           ],
@@ -402,7 +402,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 22,
           "title": "病理 损伤的修复 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/pathology-14d162d15c-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-14d162d15c-p003.avif",
           "questionNumbers": [
             31
           ],
@@ -490,7 +490,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 25,
               "title": "病理 炎症 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-3c6a050127-p001.avif",
               "questionNumbers": [
                 32
               ],
@@ -507,7 +507,7 @@
               "pageLabel": "PDF第7页",
               "lectureNumber": 25,
               "title": "病理 炎症 · 第7页",
-              "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p007.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-3c6a050127-p007.avif",
               "questionNumbers": [
                 32
               ],
@@ -527,7 +527,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 25,
         "title": "病理 炎症 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-3c6a050127-p001.avif",
         "questionNumbers": [
           32
         ],
@@ -545,7 +545,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 25,
           "title": "病理 炎症 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-3c6a050127-p001.avif",
           "questionNumbers": [
             32
           ],
@@ -562,7 +562,7 @@
           "pageLabel": "PDF第7页",
           "lectureNumber": 25,
           "title": "病理 炎症 · 第7页",
-          "image": "exams/reviewed-mocks-20261104/pathology-3c6a050127-p007.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-3c6a050127-p007.avif",
           "questionNumbers": [
             32
           ],
@@ -650,7 +650,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 17,
               "title": "病理 免疫性疾病 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p001.avif",
               "questionNumbers": [
                 33
               ],
@@ -670,7 +670,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 17,
         "title": "病理 免疫性疾病 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p001.avif",
         "questionNumbers": [
           33
         ],
@@ -688,7 +688,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 17,
           "title": "病理 免疫性疾病 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-8f4f40d04d-p001.avif",
           "questionNumbers": [
             33
           ],
@@ -776,7 +776,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 9,
               "title": "病理 动脉粥样硬化 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p004.avif",
               "questionNumbers": [
                 34
               ],
@@ -793,7 +793,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 9,
               "title": "病理 动脉粥样硬化 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p005.avif",
               "questionNumbers": [
                 34
               ],
@@ -813,7 +813,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 9,
         "title": "病理 动脉粥样硬化 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p004.avif",
         "questionNumbers": [
           34
         ],
@@ -831,7 +831,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 9,
           "title": "病理 动脉粥样硬化 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p004.avif",
           "questionNumbers": [
             34
           ],
@@ -848,7 +848,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 9,
           "title": "病理 动脉粥样硬化 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-4f1fb1a59e-p005.avif",
           "questionNumbers": [
             34
           ],
@@ -936,7 +936,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 1,
               "title": "病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/pathology-d86067596f-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-d86067596f-p003.avif",
               "questionNumbers": [
                 35
               ],
@@ -956,7 +956,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 1,
         "title": "病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/pathology-d86067596f-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-d86067596f-p003.avif",
         "questionNumbers": [
           35
         ],
@@ -974,7 +974,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 1,
           "title": "病理 慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/pathology-d86067596f-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-d86067596f-p003.avif",
           "questionNumbers": [
             35
           ],
@@ -1062,7 +1062,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 35,
               "title": "内科含诊断+病理 淋巴瘤 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p004.avif",
               "questionNumbers": [
                 36
               ],
@@ -1082,7 +1082,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 35,
         "title": "内科含诊断+病理 淋巴瘤 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p004.avif",
         "questionNumbers": [
           36
         ],
@@ -1100,7 +1100,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 35,
           "title": "内科含诊断+病理 淋巴瘤 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p004.avif",
           "questionNumbers": [
             36
           ],
@@ -1188,7 +1188,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 16,
               "title": "病理 内分泌系统疾病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.avif",
               "questionNumbers": [
                 37
               ],
@@ -1208,7 +1208,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 16,
         "title": "病理 内分泌系统疾病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.avif",
         "questionNumbers": [
           37
         ],
@@ -1226,7 +1226,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 16,
           "title": "病理 内分泌系统疾病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-e7ac80843a-p003.avif",
           "questionNumbers": [
             37
           ],
@@ -1314,7 +1314,7 @@
               "pageLabel": "PDF第8页",
               "lectureNumber": 18,
               "title": "病理 生殖系统疾病 · 第8页",
-              "image": "exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p008.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p008.avif",
               "questionNumbers": [
                 38
               ],
@@ -1331,7 +1331,7 @@
               "pageLabel": "PDF第9页",
               "lectureNumber": 18,
               "title": "病理 生殖系统疾病 · 第9页",
-              "image": "exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p009.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p009.avif",
               "questionNumbers": [
                 38
               ],
@@ -1351,7 +1351,7 @@
         "pageLabel": "PDF第8页",
         "lectureNumber": 18,
         "title": "病理 生殖系统疾病 · 第8页",
-        "image": "exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p008.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p008.avif",
         "questionNumbers": [
           38
         ],
@@ -1369,7 +1369,7 @@
           "pageLabel": "PDF第8页",
           "lectureNumber": 18,
           "title": "病理 生殖系统疾病 · 第8页",
-          "image": "exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p008.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p008.avif",
           "questionNumbers": [
             38
           ],
@@ -1386,7 +1386,7 @@
           "pageLabel": "PDF第9页",
           "lectureNumber": 18,
           "title": "病理 生殖系统疾病 · 第9页",
-          "image": "exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p009.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-6ddc0c9e3f-p009.avif",
           "questionNumbers": [
             38
           ],
@@ -1474,7 +1474,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 19,
               "title": "病理 乳腺疾病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.avif",
               "questionNumbers": [
                 39
               ],
@@ -1494,7 +1494,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 19,
         "title": "病理 乳腺疾病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.avif",
         "questionNumbers": [
           39
         ],
@@ -1512,7 +1512,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 19,
           "title": "病理 乳腺疾病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1530ef0a0f-p002.avif",
           "questionNumbers": [
             39
           ],
@@ -1600,7 +1600,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 21,
               "title": "病理 其它传染病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p003.avif",
               "questionNumbers": [
                 40
               ],
@@ -1617,7 +1617,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 21,
               "title": "病理 其它传染病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.avif",
               "questionNumbers": [
                 40
               ],
@@ -1637,7 +1637,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 21,
         "title": "病理 其它传染病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p003.avif",
         "questionNumbers": [
           40
         ],
@@ -1655,7 +1655,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 21,
           "title": "病理 其它传染病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p003.avif",
           "questionNumbers": [
             40
           ],
@@ -1672,7 +1672,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 21,
           "title": "病理 其它传染病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.avif",
           "questionNumbers": [
             40
           ],
@@ -1762,7 +1762,7 @@
               "pageLabel": "PDF第8页",
               "lectureNumber": 23,
               "title": "病理 适应和损伤 · 第8页",
-              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p008.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p008.avif",
               "questionNumbers": [
                 148
               ],
@@ -1783,7 +1783,7 @@
         "pageLabel": "PDF第8页",
         "lectureNumber": 23,
         "title": "病理 适应和损伤 · 第8页",
-        "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p008.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p008.avif",
         "questionNumbers": [
           148
         ],
@@ -1802,7 +1802,7 @@
           "pageLabel": "PDF第8页",
           "lectureNumber": 23,
           "title": "病理 适应和损伤 · 第8页",
-          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p008.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p008.avif",
           "questionNumbers": [
             148
           ],
@@ -1893,7 +1893,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 26,
               "title": "病理 肿瘤 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p001.avif",
               "questionNumbers": [
                 149
               ],
@@ -1913,7 +1913,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 26,
         "title": "病理 肿瘤 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p001.avif",
         "questionNumbers": [
           149
         ],
@@ -1931,7 +1931,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 26,
           "title": "病理 肿瘤 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p001.avif",
           "questionNumbers": [
             149
           ],
@@ -2021,7 +2021,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 15,
               "title": "病理 呼吸系统肿瘤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/pathology-94b4da3e10-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-94b4da3e10-p002.avif",
               "questionNumbers": [
                 150
               ],
@@ -2041,7 +2041,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 15,
         "title": "病理 呼吸系统肿瘤 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/pathology-94b4da3e10-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-94b4da3e10-p002.avif",
         "questionNumbers": [
           150
         ],
@@ -2059,7 +2059,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 15,
           "title": "病理 呼吸系统肿瘤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/pathology-94b4da3e10-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-94b4da3e10-p002.avif",
           "questionNumbers": [
             150
           ],
@@ -2149,7 +2149,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 3,
               "title": "病理 肝硬化 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.avif",
               "questionNumbers": [
                 151
               ],
@@ -2167,7 +2167,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 3,
               "title": "病理 肝硬化 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-30fafa58f1-p003.avif",
               "questionNumbers": [
                 151
               ],
@@ -2188,7 +2188,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 3,
         "title": "病理 肝硬化 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.avif",
         "questionNumbers": [
           151
         ],
@@ -2207,7 +2207,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 3,
           "title": "病理 肝硬化 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-30fafa58f1-p002.avif",
           "questionNumbers": [
             151
           ],
@@ -2225,7 +2225,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 3,
           "title": "病理 肝硬化 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/pathology-30fafa58f1-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-30fafa58f1-p003.avif",
           "questionNumbers": [
             151
           ],
@@ -2315,7 +2315,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p004.avif",
               "questionNumbers": [
                 152
               ],
@@ -2332,7 +2332,7 @@
               "pageLabel": "PDF第6页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第6页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p006.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p006.avif",
               "questionNumbers": [
                 152
               ],
@@ -2349,7 +2349,7 @@
               "pageLabel": "PDF第8页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第8页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p008.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p008.avif",
               "questionNumbers": [
                 152
               ],
@@ -2366,7 +2366,7 @@
               "pageLabel": "PDF第9页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第9页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p009.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p009.avif",
               "questionNumbers": [
                 152
               ],
@@ -2386,7 +2386,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 27,
         "title": "内科含诊断+病理 原发性肾小球疾病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-e648a78052-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p004.avif",
         "questionNumbers": [
           152
         ],
@@ -2404,7 +2404,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p004.avif",
           "questionNumbers": [
             152
           ],
@@ -2421,7 +2421,7 @@
           "pageLabel": "PDF第6页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第6页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p006.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p006.avif",
           "questionNumbers": [
             152
           ],
@@ -2438,7 +2438,7 @@
           "pageLabel": "PDF第8页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第8页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p008.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p008.avif",
           "questionNumbers": [
             152
           ],
@@ -2455,7 +2455,7 @@
           "pageLabel": "PDF第9页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第9页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p009.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p009.avif",
           "questionNumbers": [
             152
           ],
@@ -2545,7 +2545,7 @@
               "pageLabel": "PDF第20页",
               "lectureNumber": 26,
               "title": "病理 肿瘤 · 第20页",
-              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p020.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p020.avif",
               "questionNumbers": [
                 153
               ],
@@ -2562,7 +2562,7 @@
               "pageLabel": "PDF第21页",
               "lectureNumber": 26,
               "title": "病理 肿瘤 · 第21页",
-              "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p021.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p021.avif",
               "questionNumbers": [
                 153
               ],
@@ -2580,7 +2580,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 21,
               "title": "病理 其它传染病 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p001.avif",
               "questionNumbers": [
                 153
               ],
@@ -2602,7 +2602,7 @@
         "pageLabel": "PDF第20页",
         "lectureNumber": 26,
         "title": "病理 肿瘤 · 第20页",
-        "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p020.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p020.avif",
         "questionNumbers": [
           153
         ],
@@ -2620,7 +2620,7 @@
           "pageLabel": "PDF第20页",
           "lectureNumber": 26,
           "title": "病理 肿瘤 · 第20页",
-          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p020.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p020.avif",
           "questionNumbers": [
             153
           ],
@@ -2637,7 +2637,7 @@
           "pageLabel": "PDF第21页",
           "lectureNumber": 26,
           "title": "病理 肿瘤 · 第21页",
-          "image": "exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p021.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-1ac8b0d64a-p021.avif",
           "questionNumbers": [
             153
           ],
@@ -2655,7 +2655,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 21,
           "title": "病理 其它传染病 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p001.avif",
           "questionNumbers": [
             153
           ],
@@ -2745,7 +2745,7 @@
               "pageLabel": "PDF第7页",
               "lectureNumber": 23,
               "title": "病理 适应和损伤 · 第7页",
-              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p007.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p007.avif",
               "questionNumbers": [
                 124
               ],
@@ -2763,7 +2763,7 @@
               "pageLabel": "PDF第9页",
               "lectureNumber": 23,
               "title": "病理 适应和损伤 · 第9页",
-              "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p009.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p009.avif",
               "questionNumbers": [
                 124
               ],
@@ -2784,7 +2784,7 @@
         "pageLabel": "PDF第7页",
         "lectureNumber": 23,
         "title": "病理 适应和损伤 · 第7页",
-        "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p007.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p007.avif",
         "questionNumbers": [
           124
         ],
@@ -2803,7 +2803,7 @@
           "pageLabel": "PDF第7页",
           "lectureNumber": 23,
           "title": "病理 适应和损伤 · 第7页",
-          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p007.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p007.avif",
           "questionNumbers": [
             124
           ],
@@ -2821,7 +2821,7 @@
           "pageLabel": "PDF第9页",
           "lectureNumber": 23,
           "title": "病理 适应和损伤 · 第9页",
-          "image": "exams/reviewed-mocks-20261104/pathology-2f52996076-p009.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-2f52996076-p009.avif",
           "questionNumbers": [
             124
           ],
@@ -2910,7 +2910,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 8,
               "title": "病理 高血压 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/pathology-86c2721a65-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-86c2721a65-p001.avif",
               "questionNumbers": [
                 125
               ],
@@ -2930,7 +2930,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 8,
         "title": "病理 高血压 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/pathology-86c2721a65-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-86c2721a65-p001.avif",
         "questionNumbers": [
           125
         ],
@@ -2948,7 +2948,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 8,
           "title": "病理 高血压 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/pathology-86c2721a65-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-86c2721a65-p001.avif",
           "questionNumbers": [
             125
           ],
@@ -3036,7 +3036,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 35,
               "title": "内科含诊断+病理 淋巴瘤 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p005.avif",
               "questionNumbers": [
                 126
               ],
@@ -3057,7 +3057,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 35,
         "title": "内科含诊断+病理 淋巴瘤 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p005.avif",
         "questionNumbers": [
           126
         ],
@@ -3076,7 +3076,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 35,
           "title": "内科含诊断+病理 淋巴瘤 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p005.avif",
           "questionNumbers": [
             126
           ],
@@ -3165,7 +3165,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 21,
               "title": "病理 其它传染病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.avif",
               "questionNumbers": [
                 127
               ],
@@ -3185,7 +3185,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 21,
         "title": "病理 其它传染病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.avif",
         "questionNumbers": [
           127
         ],
@@ -3203,7 +3203,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 21,
           "title": "病理 其它传染病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/pathology-549e7d0a57-p004.avif",
           "questionNumbers": [
             127
           ],
@@ -3226,32 +3226,32 @@
     {
       "page": 6,
       "sourceKey": "pathology-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-06.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-06.avif"
     },
     {
       "page": 7,
       "sourceKey": "pathology-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-07.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-07.avif"
     },
     {
       "page": 8,
       "sourceKey": "pathology-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-08.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-08.avif"
     },
     {
       "page": 23,
       "sourceKey": "pathology-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-23.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-23.avif"
     },
     {
       "page": 26,
       "sourceKey": "pathology-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-26.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-26.avif"
     },
     {
       "page": 27,
       "sourceKey": "pathology-sprint-exam-20261021",
-      "image": "exams/sprint-exam-20261021/paper-27.webp"
+      "image": "tests/mock-exams/sprint-exam-20261021/paper-27.avif"
     }
   ],
   "lectures": [

@@ -32,7 +32,7 @@ def repair_hemolysis(payload):
         groups[gid]['lectureEvidence'] = {
             'lectureId': 'lecture-30', 'page': first, 'pages': pages,
             'pageLabel': f'第{first}–{last}页',
-            'image': f'med/lecture-pages/lecture-30-pages-{first:02d}-{last:02d}.webp',
+            'image': f'med/lecture-pages/lecture-30-pages-{first:02d}-{last:02d}.avif',
             'title': f'第30讲第{first}–{last}页：{title}', 'description': description,
         }
 
@@ -73,7 +73,7 @@ def repair_hemolysis_homework(payload):
         supplementNotice='第8题归属第6题病例，答案已按讲义核对', answerSourceLabel='核对答案',
         lectureEvidence={
             'lectureId': 'lecture-30', 'page': 2, 'pages': [2, 3], 'pageLabel': '第2–3页',
-            'image': 'med/lecture-pages/lecture-30-pages-02-03.webp',
+            'image': 'med/lecture-pages/lecture-30-pages-02-03.avif',
             'title': '第30讲第2–3页：溶血性贫血与红细胞渗透脆性',
             'description': '第3页对应家族史、红细胞渗透脆性增高及常见并发症。',
         },
@@ -92,7 +92,7 @@ def repair_hemolysis_homework(payload):
              supplementNotice='已核对诊断答案；原第8题已归入第6题病例', answerSourceLabel='讲义答案')
     g['lectureEvidence'] = {
         'lectureId': 'lecture-30', 'page': 4,
-        'image': 'med/lecture-pages/lecture-30-page-04.webp',
+        'image': 'med/lecture-pages/lecture-30-page-04.avif',
         'title': '第30讲第4页：阵发性睡眠性血红蛋白尿',
         'description': '对应PNH的临床表现、Ham与Rous试验及治疗。',
     }

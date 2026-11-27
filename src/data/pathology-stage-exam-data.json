@@ -3377,42 +3377,42 @@
     {
       "page": 1,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-01.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-01.avif"
     },
     {
       "page": 2,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-02.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-02.avif"
     },
     {
       "page": 3,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-03.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-03.avif"
     },
     {
       "page": 4,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-04.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-04.avif"
     },
     {
       "page": 5,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-05.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-05.avif"
     },
     {
       "page": 6,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-06.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-06.avif"
     },
     {
       "page": 7,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-07.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-07.avif"
     },
     {
       "page": 8,
       "sourceKey": "pathology-stage-exam-2026-09",
-      "image": "pathology/pathology-stage-exam-2026-09/page-08.webp"
+      "image": "tests/stage-exams/pathology-stage-exam-2026-09/page-08.avif"
     }
   ]
 }

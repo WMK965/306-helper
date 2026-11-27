@@ -9,7 +9,8 @@ import re
 from pathlib import Path
 
 from docx import Document
-from PIL import Image
+
+from site_image_utils import convert_to_avif
 
 
 SOURCE_DOCX = Path("/Users/ray/Downloads/生化_真核基因组与DNA损伤_学成选择题.docx")
@@ -114,23 +115,15 @@ def parse_docx() -> list[dict]:
     return groups
 
 
-def fit_width(image: Image.Image, max_width: int = 2200) -> Image.Image:
-    image = image.convert("RGB")
-    if image.width <= max_width:
-        return image
-    height = round(image.height * max_width / image.width)
-    return image.resize((max_width, height), Image.Resampling.LANCZOS)
-
-
 def build_lecture_images() -> None:
     for page, source in MIND_MAPS.items():
         if not source.is_file():
             raise FileNotFoundError(f"Missing supplied mind map: {source}")
-        with Image.open(source) as image:
-            prepared = fit_width(image)
-        output = IMAGE_DIR / f"lecture-20-page-{page:02d}.webp"
-        output.parent.mkdir(parents=True, exist_ok=True)
-        prepared.save(output, "WEBP", quality=88, method=6, exact=True)
+        convert_to_avif(
+            source,
+            IMAGE_DIR / f"lecture-20-page-{page:02d}.avif",
+            max_width=2200,
+        )
 
 
 def lecture_evidence(source_group: int) -> dict:
@@ -147,7 +140,7 @@ def lecture_evidence(source_group: int) -> dict:
         "lectureNumber": LECTURE_NUMBER,
         "lectureTitle": TITLE,
         "page": image_page,
-        "image": f"biochemistry/lecture-pages/lecture-20-page-{image_page:02d}.webp",
+        "image": f"biochemistry/lecture-pages/lecture-20-page-{image_page:02d}.avif",
         "title": f"第 20 讲《{TITLE}》· {page_title}",
         "description": f"{description}点击可查看对应思维导图。",
         "method": "以用户提供的 Word 为题干、选项和答案依据，并与对应思维导图逐项核对。",

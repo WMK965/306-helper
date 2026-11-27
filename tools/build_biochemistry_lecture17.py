@@ -9,7 +9,8 @@ import re
 from pathlib import Path
 
 from docx import Document
-from PIL import Image
+
+from site_image_utils import convert_to_avif, stack_vertically
 
 
 SOURCE = Path("/Users/ray/Downloads/生化_转录及调控_学成选择题.docx")
@@ -124,37 +125,21 @@ def parse_workbook():
     return groups
 
 
-def fit_width(image: Image.Image, max_width: int = 2200):
-    if image.width <= max_width:
-        return image.convert("RGB")
-    height = round(image.height * max_width / image.width)
-    return image.convert("RGB").resize((max_width, height), Image.Resampling.LANCZOS)
-
-
-def save_webp(image: Image.Image, output: Path):
-    output.parent.mkdir(parents=True, exist_ok=True)
-    image.save(output, "WEBP", quality=88, method=6, exact=True)
-
-
 def build_lecture_images():
-    pages = {}
     for page, source in MIND_MAPS.items():
         if not source.is_file():
             raise FileNotFoundError(f"Missing supplied mind map: {source}")
-        with Image.open(source) as image:
-            pages[page] = fit_width(image)
-        save_webp(pages[page], IMAGE_DIR / f"lecture-17-page-{page:02d}.webp")
-
-    width = max(image.width for image in pages.values())
-    gap = 24
-    height = sum(image.height for image in pages.values()) + gap
-    combined = Image.new("RGB", (width, height), "white")
-    y = 0
-    for page in (1, 2):
-        image = pages[page]
-        combined.paste(image, ((width - image.width) // 2, y))
-        y += image.height + gap
-    save_webp(combined, IMAGE_DIR / "lecture-17-page-01-02.webp")
+        convert_to_avif(
+            source,
+            IMAGE_DIR / f"lecture-17-page-{page:02d}.avif",
+            max_width=2200,
+        )
+    stack_vertically(
+        [MIND_MAPS[1], MIND_MAPS[2]],
+        IMAGE_DIR / "lecture-17-page-01-02.avif",
+        gap=24,
+        max_width=2200,
+    )
 
 
 def evidence(source_group):
@@ -174,7 +159,7 @@ def evidence(source_group):
         "lectureNumber": LECTURE_NUMBER,
         "lectureTitle": TITLE,
         "page": source_group,
-        "image": f"biochemistry/lecture-pages/lecture-17-page-{image_page}.webp",
+        "image": f"biochemistry/lecture-pages/lecture-17-page-{image_page}.avif",
         "title": f"第 17 讲《{TITLE}》· {page_title}",
         "description": f"{description} 点击可查看对应思维导图。",
         "method": "以《精编版》生化合集第 139–148 页为主，结合转录讲义与思维导图逐项复核。",

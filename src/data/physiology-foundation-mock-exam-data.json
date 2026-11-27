@@ -80,7 +80,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 4,
               "title": "生理 骨骼肌收缩 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-f189f148ea-p001.avif",
               "questionNumbers": [
                 1
               ],
@@ -97,7 +97,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 4,
               "title": "生理 骨骼肌收缩 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-f189f148ea-p003.avif",
               "questionNumbers": [
                 1
               ],
@@ -121,7 +121,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 4,
         "title": "生理 骨骼肌收缩 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-f189f148ea-p001.avif",
         "questionNumbers": [
           1
         ],
@@ -139,7 +139,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 4,
           "title": "生理 骨骼肌收缩 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-f189f148ea-p001.avif",
           "questionNumbers": [
             1
           ],
@@ -156,7 +156,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 4,
           "title": "生理 骨骼肌收缩 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-f189f148ea-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-f189f148ea-p003.avif",
           "questionNumbers": [
             1
           ],
@@ -238,7 +238,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 8,
               "title": "生理 生理性止血 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p004.avif",
               "questionNumbers": [
                 2
               ],
@@ -255,7 +255,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 8,
               "title": "生理 生理性止血 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p005.avif",
               "questionNumbers": [
                 2
               ],
@@ -279,7 +279,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 8,
         "title": "生理 生理性止血 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p004.avif",
         "questionNumbers": [
           2
         ],
@@ -297,7 +297,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 8,
           "title": "生理 生理性止血 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p004.avif",
           "questionNumbers": [
             2
           ],
@@ -314,7 +314,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 8,
           "title": "生理 生理性止血 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p005.avif",
           "questionNumbers": [
             2
           ],
@@ -396,7 +396,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 12,
               "title": "生理 心肌电活动和特性 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/physiology-8986fcbf50-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-8986fcbf50-p002.avif",
               "questionNumbers": [
                 3
               ],
@@ -413,7 +413,7 @@
               "pageLabel": "PDF第8页",
               "lectureNumber": 12,
               "title": "生理 心肌电活动和特性 · 第8页",
-              "image": "exams/reviewed-mocks-20261104/physiology-8986fcbf50-p008.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-8986fcbf50-p008.avif",
               "questionNumbers": [
                 3
               ],
@@ -437,7 +437,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 12,
         "title": "生理 心肌电活动和特性 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/physiology-8986fcbf50-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-8986fcbf50-p002.avif",
         "questionNumbers": [
           3
         ],
@@ -455,7 +455,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 12,
           "title": "生理 心肌电活动和特性 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/physiology-8986fcbf50-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-8986fcbf50-p002.avif",
           "questionNumbers": [
             3
           ],
@@ -472,7 +472,7 @@
           "pageLabel": "PDF第8页",
           "lectureNumber": 12,
           "title": "生理 心肌电活动和特性 · 第8页",
-          "image": "exams/reviewed-mocks-20261104/physiology-8986fcbf50-p008.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-8986fcbf50-p008.avif",
           "questionNumbers": [
             3
           ],
@@ -554,7 +554,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 13,
               "title": "生理 心血管调节 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p001.avif",
               "questionNumbers": [
                 4
               ],
@@ -571,7 +571,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 13,
               "title": "生理 心血管调节 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p002.avif",
               "questionNumbers": [
                 4
               ],
@@ -595,7 +595,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 13,
         "title": "生理 心血管调节 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p001.avif",
         "questionNumbers": [
           4
         ],
@@ -613,7 +613,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 13,
           "title": "生理 心血管调节 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p001.avif",
           "questionNumbers": [
             4
           ],
@@ -630,7 +630,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 13,
           "title": "生理 心血管调节 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p002.avif",
           "questionNumbers": [
             4
           ],
@@ -712,7 +712,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 13,
               "title": "生理 心血管调节 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p004.avif",
               "questionNumbers": [
                 5
               ],
@@ -736,7 +736,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 13,
         "title": "生理 心血管调节 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p004.avif",
         "questionNumbers": [
           5
         ],
@@ -754,7 +754,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 13,
           "title": "生理 心血管调节 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-89610819b3-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-89610819b3-p004.avif",
           "questionNumbers": [
             5
           ],
@@ -836,7 +836,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 15,
               "title": "生理 肺通气 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-22ed28d430-p004.avif",
               "questionNumbers": [
                 6
               ],
@@ -853,7 +853,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 15,
               "title": "生理 肺通气 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-22ed28d430-p005.avif",
               "questionNumbers": [
                 6
               ],
@@ -870,7 +870,7 @@
               "pageLabel": "PDF第7页",
               "lectureNumber": 15,
               "title": "生理 肺通气 · 第7页",
-              "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p007.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-22ed28d430-p007.avif",
               "questionNumbers": [
                 6
               ],
@@ -894,7 +894,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 15,
         "title": "生理 肺通气 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-22ed28d430-p004.avif",
         "questionNumbers": [
           6
         ],
@@ -912,7 +912,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 15,
           "title": "生理 肺通气 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-22ed28d430-p004.avif",
           "questionNumbers": [
             6
           ],
@@ -929,7 +929,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 15,
           "title": "生理 肺通气 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-22ed28d430-p005.avif",
           "questionNumbers": [
             6
           ],
@@ -946,7 +946,7 @@
           "pageLabel": "PDF第7页",
           "lectureNumber": 15,
           "title": "生理 肺通气 · 第7页",
-          "image": "exams/reviewed-mocks-20261104/physiology-22ed28d430-p007.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-22ed28d430-p007.avif",
           "questionNumbers": [
             6
           ],
@@ -1028,7 +1028,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 22,
               "title": "生理 肠内吸收 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-81db84a2db-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-81db84a2db-p003.avif",
               "questionNumbers": [
                 7
               ],
@@ -1052,7 +1052,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 22,
         "title": "生理 肠内吸收 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/physiology-81db84a2db-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-81db84a2db-p003.avif",
         "questionNumbers": [
           7
         ],
@@ -1070,7 +1070,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 22,
           "title": "生理 肠内吸收 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-81db84a2db-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-81db84a2db-p003.avif",
           "questionNumbers": [
             7
           ],
@@ -1152,7 +1152,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 23,
               "title": "生理 能量代谢和体温 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p005.avif",
               "questionNumbers": [
                 8
               ],
@@ -1169,7 +1169,7 @@
               "pageLabel": "PDF第6页",
               "lectureNumber": 23,
               "title": "生理 能量代谢和体温 · 第6页",
-              "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p006.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p006.avif",
               "questionNumbers": [
                 8
               ],
@@ -1193,7 +1193,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 23,
         "title": "生理 能量代谢和体温 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p005.avif",
         "questionNumbers": [
           8
         ],
@@ -1211,7 +1211,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 23,
           "title": "生理 能量代谢和体温 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p005.avif",
           "questionNumbers": [
             8
           ],
@@ -1228,7 +1228,7 @@
           "pageLabel": "PDF第6页",
           "lectureNumber": 23,
           "title": "生理 能量代谢和体温 · 第6页",
-          "image": "exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p006.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-76d2c7ff87-p006.avif",
           "questionNumbers": [
             8
           ],
@@ -1310,7 +1310,7 @@
               "pageLabel": "PDF第11页",
               "lectureNumber": 26,
               "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第11页",
-              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p011.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p011.avif",
               "questionNumbers": [
                 9
               ],
@@ -1327,7 +1327,7 @@
               "pageLabel": "PDF第12页",
               "lectureNumber": 26,
               "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第12页",
-              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p012.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p012.avif",
               "questionNumbers": [
                 9
               ],
@@ -1344,7 +1344,7 @@
               "pageLabel": "PDF第13页",
               "lectureNumber": 26,
               "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第13页",
-              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p013.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p013.avif",
               "questionNumbers": [
                 9
               ],
@@ -1368,7 +1368,7 @@
         "pageLabel": "PDF第11页",
         "lectureNumber": 26,
         "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第11页",
-        "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p011.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p011.avif",
         "questionNumbers": [
           9
         ],
@@ -1386,7 +1386,7 @@
           "pageLabel": "PDF第11页",
           "lectureNumber": 26,
           "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第11页",
-          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p011.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p011.avif",
           "questionNumbers": [
             9
           ],
@@ -1403,7 +1403,7 @@
           "pageLabel": "PDF第12页",
           "lectureNumber": 26,
           "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第12页",
-          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p012.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p012.avif",
           "questionNumbers": [
             9
           ],
@@ -1420,7 +1420,7 @@
           "pageLabel": "PDF第13页",
           "lectureNumber": 26,
           "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第13页",
-          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p013.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p013.avif",
           "questionNumbers": [
             9
           ],
@@ -1502,7 +1502,7 @@
               "pageLabel": "PDF第10页",
               "lectureNumber": 27,
               "title": "生理 视觉 · 第10页",
-              "image": "exams/reviewed-mocks-20261104/physiology-e9d00c2ba1-p010.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e9d00c2ba1-p010.avif",
               "questionNumbers": [
                 10
               ],
@@ -1526,7 +1526,7 @@
         "pageLabel": "PDF第10页",
         "lectureNumber": 27,
         "title": "生理 视觉 · 第10页",
-        "image": "exams/reviewed-mocks-20261104/physiology-e9d00c2ba1-p010.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e9d00c2ba1-p010.avif",
         "questionNumbers": [
           10
         ],
@@ -1544,7 +1544,7 @@
           "pageLabel": "PDF第10页",
           "lectureNumber": 27,
           "title": "生理 视觉 · 第10页",
-          "image": "exams/reviewed-mocks-20261104/physiology-e9d00c2ba1-p010.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e9d00c2ba1-p010.avif",
           "questionNumbers": [
             10
           ],
@@ -1626,7 +1626,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 29,
               "title": "生理 其它感觉 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e72959dc3a-p001.avif",
               "questionNumbers": [
                 11
               ],
@@ -1650,7 +1650,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 29,
         "title": "生理 其它感觉 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e72959dc3a-p001.avif",
         "questionNumbers": [
           11
         ],
@@ -1668,7 +1668,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 29,
           "title": "生理 其它感觉 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/physiology-e72959dc3a-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e72959dc3a-p001.avif",
           "questionNumbers": [
             11
           ],
@@ -1751,7 +1751,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 32,
               "title": "生理 递质和受体 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-c62913006d-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-c62913006d-p003.avif",
               "questionNumbers": [
                 12
               ],
@@ -1775,7 +1775,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 32,
         "title": "生理 递质和受体 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/physiology-c62913006d-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-c62913006d-p003.avif",
         "questionNumbers": [
           12
         ],
@@ -1793,7 +1793,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 32,
           "title": "生理 递质和受体 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-c62913006d-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-c62913006d-p003.avif",
           "questionNumbers": [
             12
           ],
@@ -1875,7 +1875,7 @@
               "pageLabel": "PDF第11页",
               "lectureNumber": 33,
               "title": "生理 神经系统调控躯体运动 · 第11页",
-              "image": "exams/reviewed-mocks-20261104/physiology-4fd963e671-p011.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-4fd963e671-p011.avif",
               "questionNumbers": [
                 13
               ],
@@ -1899,7 +1899,7 @@
         "pageLabel": "PDF第11页",
         "lectureNumber": 33,
         "title": "生理 神经系统调控躯体运动 · 第11页",
-        "image": "exams/reviewed-mocks-20261104/physiology-4fd963e671-p011.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-4fd963e671-p011.avif",
         "questionNumbers": [
           13
         ],
@@ -1917,7 +1917,7 @@
           "pageLabel": "PDF第11页",
           "lectureNumber": 33,
           "title": "生理 神经系统调控躯体运动 · 第11页",
-          "image": "exams/reviewed-mocks-20261104/physiology-4fd963e671-p011.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-4fd963e671-p011.avif",
           "questionNumbers": [
             13
           ],
@@ -1999,7 +1999,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 1,
               "title": "生理 绪论 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e94a067473-p005.avif",
               "questionNumbers": [
                 14
               ],
@@ -2023,7 +2023,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 1,
         "title": "生理 绪论 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e94a067473-p005.avif",
         "questionNumbers": [
           14
         ],
@@ -2041,7 +2041,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 1,
           "title": "生理 绪论 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e94a067473-p005.avif",
           "questionNumbers": [
             14
           ],
@@ -2123,7 +2123,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 39,
               "title": "生理 甲状腺激素 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.avif",
               "questionNumbers": [
                 15
               ],
@@ -2147,7 +2147,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 39,
         "title": "生理 甲状腺激素 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.avif",
         "questionNumbers": [
           15
         ],
@@ -2165,7 +2165,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 39,
           "title": "生理 甲状腺激素 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-b2e1fd01b6-p002.avif",
           "questionNumbers": [
             15
           ],
@@ -2247,7 +2247,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 41,
               "title": "生理 生殖 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a60d1b5713-p004.avif",
               "questionNumbers": [
                 16
               ],
@@ -2264,7 +2264,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 41,
               "title": "生理 生殖 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a60d1b5713-p005.avif",
               "questionNumbers": [
                 16
               ],
@@ -2288,7 +2288,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 41,
         "title": "生理 生殖 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a60d1b5713-p004.avif",
         "questionNumbers": [
           16
         ],
@@ -2306,7 +2306,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 41,
           "title": "生理 生殖 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a60d1b5713-p004.avif",
           "questionNumbers": [
             16
           ],
@@ -2323,7 +2323,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 41,
           "title": "生理 生殖 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/physiology-a60d1b5713-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a60d1b5713-p005.avif",
           "questionNumbers": [
             16
           ],
@@ -2405,7 +2405,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 3,
               "title": "生理 细胞电活动 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.avif",
               "questionNumbers": [
                 116
               ],
@@ -2422,7 +2422,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 3,
               "title": "生理 细胞电活动 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.avif",
               "questionNumbers": [
                 116
               ],
@@ -2446,7 +2446,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 3,
         "title": "生理 细胞电活动 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.avif",
         "questionNumbers": [
           116
         ],
@@ -2464,7 +2464,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 3,
           "title": "生理 细胞电活动 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.avif",
           "questionNumbers": [
             116
           ],
@@ -2481,7 +2481,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 3,
           "title": "生理 细胞电活动 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.avif",
           "questionNumbers": [
             116
           ],
@@ -2563,7 +2563,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 3,
               "title": "生理 细胞电活动 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.avif",
               "questionNumbers": [
                 117
               ],
@@ -2580,7 +2580,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 3,
               "title": "生理 细胞电活动 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.avif",
               "questionNumbers": [
                 117
               ],
@@ -2604,7 +2604,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 3,
         "title": "生理 细胞电活动 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.avif",
         "questionNumbers": [
           117
         ],
@@ -2622,7 +2622,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 3,
           "title": "生理 细胞电活动 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p003.avif",
           "questionNumbers": [
             117
           ],
@@ -2639,7 +2639,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 3,
           "title": "生理 细胞电活动 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-72122f52b8-p004.avif",
           "questionNumbers": [
             117
           ],
@@ -2721,7 +2721,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 30,
               "title": "生理 神经元及胶质细胞 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-eaea720624-p003.avif",
               "questionNumbers": [
                 118
               ],
@@ -2745,7 +2745,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 30,
         "title": "生理 神经元及胶质细胞 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-eaea720624-p003.avif",
         "questionNumbers": [
           118
         ],
@@ -2763,7 +2763,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 30,
           "title": "生理 神经元及胶质细胞 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-eaea720624-p003.avif",
           "questionNumbers": [
             118
           ],
@@ -2845,7 +2845,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 30,
               "title": "生理 神经元及胶质细胞 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-eaea720624-p003.avif",
               "questionNumbers": [
                 119
               ],
@@ -2869,7 +2869,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 30,
         "title": "生理 神经元及胶质细胞 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-eaea720624-p003.avif",
         "questionNumbers": [
           119
         ],
@@ -2887,7 +2887,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 30,
           "title": "生理 神经元及胶质细胞 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-eaea720624-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-eaea720624-p003.avif",
           "questionNumbers": [
             119
           ],
@@ -2971,7 +2971,7 @@
               "pageLabel": "PDF第9页",
               "lectureNumber": 1,
               "title": "生理 绪论 · 第9页",
-              "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p009.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e94a067473-p009.avif",
               "questionNumbers": [
                 136
               ],
@@ -2995,7 +2995,7 @@
         "pageLabel": "PDF第9页",
         "lectureNumber": 1,
         "title": "生理 绪论 · 第9页",
-        "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p009.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e94a067473-p009.avif",
         "questionNumbers": [
           136
         ],
@@ -3013,7 +3013,7 @@
           "pageLabel": "PDF第9页",
           "lectureNumber": 1,
           "title": "生理 绪论 · 第9页",
-          "image": "exams/reviewed-mocks-20261104/physiology-e94a067473-p009.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e94a067473-p009.avif",
           "questionNumbers": [
             136
           ],
@@ -3097,7 +3097,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 8,
               "title": "生理 生理性止血 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p001.avif",
               "questionNumbers": [
                 137
               ],
@@ -3114,7 +3114,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 8,
               "title": "生理 生理性止血 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p005.avif",
               "questionNumbers": [
                 137
               ],
@@ -3138,7 +3138,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 8,
         "title": "生理 生理性止血 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p001.avif",
         "questionNumbers": [
           137
         ],
@@ -3156,7 +3156,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 8,
           "title": "生理 生理性止血 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p001.avif",
           "questionNumbers": [
             137
           ],
@@ -3173,7 +3173,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 8,
           "title": "生理 生理性止血 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/physiology-30700988bf-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-30700988bf-p005.avif",
           "questionNumbers": [
             137
           ],
@@ -3257,7 +3257,7 @@
               "pageLabel": "PDF第6页",
               "lectureNumber": 16,
               "title": "生理 肺换气和气体运输 · 第6页",
-              "image": "exams/reviewed-mocks-20261104/physiology-d07a2ba4a4-p006.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-d07a2ba4a4-p006.avif",
               "questionNumbers": [
                 138
               ],
@@ -3281,7 +3281,7 @@
         "pageLabel": "PDF第6页",
         "lectureNumber": 16,
         "title": "生理 肺换气和气体运输 · 第6页",
-        "image": "exams/reviewed-mocks-20261104/physiology-d07a2ba4a4-p006.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-d07a2ba4a4-p006.avif",
         "questionNumbers": [
           138
         ],
@@ -3299,7 +3299,7 @@
           "pageLabel": "PDF第6页",
           "lectureNumber": 16,
           "title": "生理 肺换气和气体运输 · 第6页",
-          "image": "exams/reviewed-mocks-20261104/physiology-d07a2ba4a4-p006.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-d07a2ba4a4-p006.avif",
           "questionNumbers": [
             138
           ],
@@ -3384,7 +3384,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 20,
               "title": "生理 胃内消化 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e4092c1308-p003.avif",
               "questionNumbers": [
                 139
               ],
@@ -3401,7 +3401,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 20,
               "title": "生理 胃内消化 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e4092c1308-p004.avif",
               "questionNumbers": [
                 139
               ],
@@ -3425,7 +3425,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 20,
         "title": "生理 胃内消化 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e4092c1308-p003.avif",
         "questionNumbers": [
           139
         ],
@@ -3443,7 +3443,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 20,
           "title": "生理 胃内消化 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e4092c1308-p003.avif",
           "questionNumbers": [
             139
           ],
@@ -3460,7 +3460,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 20,
           "title": "生理 胃内消化 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-e4092c1308-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-e4092c1308-p004.avif",
           "questionNumbers": [
             139
           ],
@@ -3544,7 +3544,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 26,
               "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p004.avif",
               "questionNumbers": [
                 140
               ],
@@ -3568,7 +3568,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 26,
         "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p004.avif",
         "questionNumbers": [
           140
         ],
@@ -3586,7 +3586,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 26,
           "title": "生理 小管重吸收和分泌、尿浓缩稀释、调节 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-a32e92c253-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-a32e92c253-p004.avif",
           "questionNumbers": [
             140
           ],
@@ -3670,7 +3670,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 34,
               "title": "生理 脑电波、睡眠、脑高级功能、下丘脑 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.avif",
               "questionNumbers": [
                 141
               ],
@@ -3694,7 +3694,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 34,
         "title": "生理 脑电波、睡眠、脑高级功能、下丘脑 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.avif",
         "questionNumbers": [
           141
         ],
@@ -3712,7 +3712,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 34,
           "title": "生理 脑电波、睡眠、脑高级功能、下丘脑 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/physiology-03cf9ad6da-p004.avif",
           "questionNumbers": [
             141
           ],

@@ -1,7 +1,7 @@
 """Import the 37 supplied surgery exam questions and the user's answer key.
 
 Default output is an apply_patch; --check verifies the saved data against the
-PDF. --images converts previously rendered source pages to readable WebP.
+PDF. --images converts previously rendered source pages to readable AVIF.
 """
 import argparse
 import difflib
@@ -12,6 +12,8 @@ from pathlib import Path
 
 from pypdf import PdfReader
 from import_surgery_biochemistry_homework import surgery_topic
+
+from site_image_utils import convert_to_avif, public_path, stage_exam_reference
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_NAME = '【外科】阶段考试 天天师兄27考研 不白学！.pdf'
@@ -110,7 +112,7 @@ def build():
                      'title':'内科与外科 消化性溃疡与消化道出血（共用第16讲）',
                      'pageCount':ulcer['pageCount'], 'file':ulcer['file'], 'sourceSubject':'med'}],
         'groups':groups,
-        'pages':[{'page':n,'sourceKey':KEY,'image':f'surgery/{KEY}/page-{n:02d}.webp'} for n in range(1,7)],
+        'pages':[{'page':n,'sourceKey':KEY,'image':stage_exam_reference('surgery', KEY, f'page-{n:02d}.avif')} for n in range(1,7)],
     }
 
 
@@ -121,13 +123,10 @@ def main():
     args = parser.parse_args()
     data = build()
     if args.images:
-        from PIL import Image
-        dest = ROOT / 'public/surgery' / KEY
-        dest.mkdir(parents=True, exist_ok=True)
         for n in range(1,7):
-            with Image.open(args.images/f'page-{n}.png') as im:
-                im.convert('RGB').save(dest/f'page-{n:02d}.webp', quality=92)
-        print('6 original source pages converted to WebP.')
+            target = public_path(stage_exam_reference('surgery', KEY, f'page-{n:02d}.avif'))
+            convert_to_avif(args.images/f'page-{n}.png', target)
+        print('6 original source pages converted to AVIF.')
     elif args.check:
         assert json.loads(TARGET.read_text()) == data
         print('37 questions, 148 choices, 37 supplied answers, chapter assignments: PASS')

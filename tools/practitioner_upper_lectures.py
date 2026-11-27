@@ -1,6 +1,6 @@
 """Curated, page-level lecture references for the 197 practitioner questions.
 
-Reuse existing WebP assets; --render only creates missing exact pages from the
+Reuse existing AVIF assets; --render only creates missing exact pages from the
 original lecture PDFs. The TSV is reviewed against lecture text, not a keyword
 search result. Some lecture statements reflect older exam conventions; the
 question explanations retain the existing version notes and pending answers.
@@ -9,8 +9,8 @@ from pathlib import Path
 import argparse
 import copy
 import json
-import subprocess
-import tempfile
+
+from site_image_utils import lecture_reference, public_path, render_pdf_page_avif
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = Path('/Users/ray/Desktop/📚 考研备考/🩺 西综/306')
@@ -41,7 +41,7 @@ def references():
                 'lectureNumber': lecture['number'], 'sourceFile': lecture['file'],
                 'page': page, 'pageLabel': f'讲义第 {page} 页',
                 'title': f'{SUBJECT_LABELS[subject]}第{lecture["number"]}讲 · {lecture["title"]} · 第{page}页',
-                'image': f'{subject}/lecture-pages/{lecture["id"]}-page-{page:02d}.webp',
+                'image': lecture_reference(subject, f'{lecture["id"]}-page-{page:02d}.avif'),
             })
     assert set(result) == set(range(1, 198))
     return result, lectures
@@ -78,24 +78,22 @@ def attach_lectures(content):
 
 
 def render_missing(source_dir):
-    from PIL import Image
     refs, _ = references()
     unique = {item['image']: item for items in refs.values() for item in items}
-    missing = [item for image, item in unique.items() if not (ROOT / 'public' / image).exists()]
+    missing = [item for image, item in unique.items() if not public_path(image).exists()]
     for item in missing:
         source = source_dir / SUBJECT_LABELS[item['sourceSubject']] / '讲义' / item['sourceFile']
         assert source.is_file(), source
-    with tempfile.TemporaryDirectory(prefix='practitioner-lectures-') as temp:
-        prefix = Path(temp) / 'page'
-        for item in missing:
-            source = source_dir / SUBJECT_LABELS[item['sourceSubject']] / '讲义' / item['sourceFile']
-            subprocess.run(['pdftoppm', '-f', str(item['page']), '-l', str(item['page']),
-                '-singlefile', '-scale-to', '1800', '-png', str(source), str(prefix)], check=True,
-                stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-            target = ROOT / 'public' / item['image']
-            target.parent.mkdir(parents=True, exist_ok=True)
-            with Image.open(prefix.with_suffix('.png')) as image:
-                image.convert('RGB').save(target, 'WEBP', quality=88)
+    for item in missing:
+        source = source_dir / SUBJECT_LABELS[item['sourceSubject']] / '讲义' / item['sourceFile']
+        render_pdf_page_avif(
+            source,
+            item['page'],
+            public_path(item['image']),
+            pdftoppm='pdftoppm',
+            scale_to=1800,
+            crf=30,
+        )
     print(f'{len(unique)} lecture pages referenced; {len(missing)} missing pages rendered')
 
 

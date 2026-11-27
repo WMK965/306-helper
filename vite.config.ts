@@ -13,9 +13,9 @@ export default defineConfig(async () => {
   const externalAssetBase = process.env.VITE_ASSET_BASE?.trim();
   const { cloudflare } = await import("@cloudflare/vite-plugin");
   return {
-    // Sites production loads the large, public teaching images from GitHub
-    // Pages. Local development keeps Vite's normal public/ directory so the
-    // same source paths continue to work without a network dependency.
+    // Sites production keeps only the bundled category directories declared
+    // in src/data/asset-delivery.json; remaining public/ images stay on GitHub
+    // Pages. Local development keeps Vite's normal public/ directory.
     publicDir: externalAssetBase ? false : "public",
     plugins: [
       vinext(),

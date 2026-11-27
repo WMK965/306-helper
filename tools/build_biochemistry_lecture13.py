@@ -216,7 +216,7 @@ def evidence():
         "lectureNumber": LECTURE_NUMBER,
         "lectureTitle": TITLE,
         "page": "思维导图",
-        "image": "biochemistry/lecture-pages/lecture-13-mind-map.webp",
+        "image": "biochemistry/lecture-pages/lecture-13-mind-map.avif",
         "title": f"第 13 讲《{TITLE}》· 思维导图",
         "description": "已按维生素讲义、真题要点与辅因子表逐项核对；点击可放大查看思维导图。",
         "method": "按 2027 考研生化第 13 讲维生素思维导图及配套选择题逐项复核。",

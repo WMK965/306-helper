@@ -1860,27 +1860,27 @@
     {
       "page": 1,
       "sourceKey": "biochemistry-stage-exam-2026-10",
-      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-01.webp"
+      "image": "tests/stage-exams/biochemistry-stage-exam-2026-10/page-01.avif"
     },
     {
       "page": 2,
       "sourceKey": "biochemistry-stage-exam-2026-10",
-      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-02.webp"
+      "image": "tests/stage-exams/biochemistry-stage-exam-2026-10/page-02.avif"
     },
     {
       "page": 3,
       "sourceKey": "biochemistry-stage-exam-2026-10",
-      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-03.webp"
+      "image": "tests/stage-exams/biochemistry-stage-exam-2026-10/page-03.avif"
     },
     {
       "page": 4,
       "sourceKey": "biochemistry-stage-exam-2026-10",
-      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-04.webp"
+      "image": "tests/stage-exams/biochemistry-stage-exam-2026-10/page-04.avif"
     },
     {
       "page": 5,
       "sourceKey": "biochemistry-stage-exam-2026-10",
-      "image": "biochemistry/biochemistry-stage-exam-2026-10/page-05.webp"
+      "image": "tests/stage-exams/biochemistry-stage-exam-2026-10/page-05.avif"
     }
   ]
 }

@@ -82,7 +82,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 10,
               "title": "胆色素代谢：四种遗传性黄疸对照表与胆红素代谢途径",
-              "image": "exams/reviewed-mocks-20261104/biochemistry-638b0801ff-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/biochemistry-638b0801ff-p002.avif",
               "questionNumbers": [
                 41
               ],
@@ -104,7 +104,7 @@
               "page": 81,
               "pageLabel": "PDF第81页",
               "title": "【精编版】生化合集 · 第81页",
-              "image": "site-assets/biochemistry-review-20261023/precision-page-081.avif",
+              "image": "biochemistry/lecture-collections/biochemistry-review-20261023/precision-page-081.avif",
               "questionNumbers": [
                 41
               ],
@@ -132,7 +132,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 10,
         "title": "胆色素代谢：四种遗传性黄疸对照表与胆红素代谢途径",
-        "image": "exams/reviewed-mocks-20261104/biochemistry-638b0801ff-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/biochemistry-638b0801ff-p002.avif",
         "questionNumbers": [
           41
         ],
@@ -156,7 +156,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 10,
           "title": "胆色素代谢：四种遗传性黄疸对照表与胆红素代谢途径",
-          "image": "exams/reviewed-mocks-20261104/biochemistry-638b0801ff-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/biochemistry-638b0801ff-p002.avif",
           "questionNumbers": [
             41
           ],
@@ -178,7 +178,7 @@
           "page": 81,
           "pageLabel": "PDF第81页",
           "title": "【精编版】生化合集 · 第81页",
-          "image": "site-assets/biochemistry-review-20261023/precision-page-081.avif",
+          "image": "biochemistry/lecture-collections/biochemistry-review-20261023/precision-page-081.avif",
           "questionNumbers": [
             41
           ],
@@ -261,7 +261,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 47,
               "title": "内科 系统性血管炎 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-dbfb5c6f0a-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-dbfb5c6f0a-p001.avif",
               "questionNumbers": [
                 42
               ],
@@ -286,7 +286,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 47,
         "title": "内科 系统性血管炎 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-dbfb5c6f0a-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-dbfb5c6f0a-p001.avif",
         "questionNumbers": [
           42
         ],
@@ -305,7 +305,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 47,
           "title": "内科 系统性血管炎 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-dbfb5c6f0a-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-dbfb5c6f0a-p001.avif",
           "questionNumbers": [
             42
           ],
@@ -388,7 +388,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 2,
               "title": "内科含诊断 肺动脉高压 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-0b3bd263e6-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-0b3bd263e6-p003.avif",
               "questionNumbers": [
                 43
               ],
@@ -412,7 +412,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 2,
         "title": "内科含诊断 肺动脉高压 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-0b3bd263e6-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-0b3bd263e6-p003.avif",
         "questionNumbers": [
           43
         ],
@@ -430,7 +430,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 2,
           "title": "内科含诊断 肺动脉高压 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-0b3bd263e6-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-0b3bd263e6-p003.avif",
           "questionNumbers": [
             43
           ],
@@ -512,7 +512,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 8,
               "title": "内科含诊断 肺结核 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-8422cccd01-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-8422cccd01-p002.avif",
               "questionNumbers": [
                 44
               ],
@@ -537,7 +537,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 8,
         "title": "内科含诊断 肺结核 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-8422cccd01-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-8422cccd01-p002.avif",
         "questionNumbers": [
           44
         ],
@@ -556,7 +556,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 8,
           "title": "内科含诊断 肺结核 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-8422cccd01-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-8422cccd01-p002.avif",
           "questionNumbers": [
             44
           ],
@@ -639,7 +639,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 7,
               "title": "内科含诊断 肺炎 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-d05100c9c0-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-d05100c9c0-p003.avif",
               "questionNumbers": [
                 45
               ],
@@ -664,7 +664,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 7,
         "title": "内科含诊断 肺炎 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-d05100c9c0-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-d05100c9c0-p003.avif",
         "questionNumbers": [
           45
         ],
@@ -683,7 +683,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 7,
           "title": "内科含诊断 肺炎 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-d05100c9c0-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-d05100c9c0-p003.avif",
           "questionNumbers": [
             45
           ],
@@ -766,7 +766,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 3,
               "title": "内科 急性肺血栓栓塞症 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-7f45362b2b-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-7f45362b2b-p001.avif",
               "questionNumbers": [
                 46
               ],
@@ -783,7 +783,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 44,
               "title": "内科含诊断 SLE · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-11af1edb66-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-11af1edb66-p001.avif",
               "questionNumbers": [
                 46
               ],
@@ -807,7 +807,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 3,
         "title": "内科 急性肺血栓栓塞症 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-7f45362b2b-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-7f45362b2b-p001.avif",
         "questionNumbers": [
           46
         ],
@@ -825,7 +825,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 3,
           "title": "内科 急性肺血栓栓塞症 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-7f45362b2b-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-7f45362b2b-p001.avif",
           "questionNumbers": [
             46
           ],
@@ -842,7 +842,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 44,
           "title": "内科含诊断 SLE · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-11af1edb66-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-11af1edb66-p001.avif",
           "questionNumbers": [
             46
           ],
@@ -924,7 +924,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 52,
               "title": "内科含诊断 高血压 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-c5db7f0958-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-c5db7f0958-p004.avif",
               "questionNumbers": [
                 47
               ],
@@ -949,7 +949,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 52,
         "title": "内科含诊断 高血压 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-c5db7f0958-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-c5db7f0958-p004.avif",
         "questionNumbers": [
           47
         ],
@@ -968,7 +968,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 52,
           "title": "内科含诊断 高血压 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-c5db7f0958-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-c5db7f0958-p004.avif",
           "questionNumbers": [
             47
           ],
@@ -1051,7 +1051,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 49,
               "title": "内科 心肌疾病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-8b197f2d17-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-8b197f2d17-p002.avif",
               "questionNumbers": [
                 48
               ],
@@ -1076,7 +1076,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 49,
         "title": "内科 心肌疾病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-8b197f2d17-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-8b197f2d17-p002.avif",
         "questionNumbers": [
           48
         ],
@@ -1095,7 +1095,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 49,
           "title": "内科 心肌疾病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-8b197f2d17-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-8b197f2d17-p002.avif",
           "questionNumbers": [
             48
           ],
@@ -1178,7 +1178,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 50,
               "title": "内科含诊断 心包疾病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-7d60b57638-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-7d60b57638-p003.avif",
               "questionNumbers": [
                 49
               ],
@@ -1202,7 +1202,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 50,
         "title": "内科含诊断 心包疾病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-7d60b57638-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-7d60b57638-p003.avif",
         "questionNumbers": [
           49
         ],
@@ -1220,7 +1220,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 50,
           "title": "内科含诊断 心包疾病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-7d60b57638-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-7d60b57638-p003.avif",
           "questionNumbers": [
             49
           ],
@@ -1302,7 +1302,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 16,
               "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.avif",
               "questionNumbers": [
                 50
               ],
@@ -1327,7 +1327,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 16,
         "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.avif",
         "questionNumbers": [
           50
         ],
@@ -1346,7 +1346,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 16,
           "title": "内科含诊断+外科 消化性溃疡 & 消化道出血 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a93ca7c5b-p003.avif",
           "questionNumbers": [
             50
           ],
@@ -1429,7 +1429,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 17,
               "title": "内科 肠结核 & 结核性腹膜炎 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-06f82ca5a5-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-06f82ca5a5-p002.avif",
               "questionNumbers": [
                 51
               ],
@@ -1455,7 +1455,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 17,
         "title": "内科 肠结核 & 结核性腹膜炎 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-06f82ca5a5-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-06f82ca5a5-p002.avif",
         "questionNumbers": [
           51
         ],
@@ -1474,7 +1474,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 17,
           "title": "内科 肠结核 & 结核性腹膜炎 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-06f82ca5a5-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-06f82ca5a5-p002.avif",
           "questionNumbers": [
             51
           ],
@@ -1557,7 +1557,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 23,
               "title": "内科+外科 胰腺炎 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p003.avif",
               "questionNumbers": [
                 52
               ],
@@ -1582,7 +1582,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 23,
         "title": "内科+外科 胰腺炎 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p003.avif",
         "questionNumbers": [
           52
         ],
@@ -1601,7 +1601,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 23,
           "title": "内科+外科 胰腺炎 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p003.avif",
           "questionNumbers": [
             52
           ],
@@ -1684,7 +1684,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p004.avif",
               "questionNumbers": [
                 53
               ],
@@ -1709,7 +1709,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 27,
         "title": "内科含诊断+病理 原发性肾小球疾病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-e648a78052-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p004.avif",
         "questionNumbers": [
           53
         ],
@@ -1728,7 +1728,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p004.avif",
           "questionNumbers": [
             53
           ],
@@ -1811,7 +1811,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 29,
               "title": "内科含诊断 再生障碍性贫血 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-53f867c480-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-53f867c480-p001.avif",
               "questionNumbers": [
                 54
               ],
@@ -1836,7 +1836,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 29,
         "title": "内科含诊断 再生障碍性贫血 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-53f867c480-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-53f867c480-p001.avif",
         "questionNumbers": [
           54
         ],
@@ -1855,7 +1855,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 29,
           "title": "内科含诊断 再生障碍性贫血 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-53f867c480-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-53f867c480-p001.avif",
           "questionNumbers": [
             54
           ],
@@ -1938,7 +1938,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 41,
               "title": "内科 嗜铬细胞瘤 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-5155d87768-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-5155d87768-p002.avif",
               "questionNumbers": [
                 55
               ],
@@ -1963,7 +1963,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 41,
         "title": "内科 嗜铬细胞瘤 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-5155d87768-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-5155d87768-p002.avif",
         "questionNumbers": [
           55
         ],
@@ -1982,7 +1982,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 41,
           "title": "内科 嗜铬细胞瘤 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-5155d87768-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-5155d87768-p002.avif",
           "questionNumbers": [
             55
           ],
@@ -2065,7 +2065,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 44,
               "title": "内科含诊断 SLE · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-11af1edb66-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-11af1edb66-p001.avif",
               "questionNumbers": [
                 56
               ],
@@ -2090,7 +2090,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 44,
         "title": "内科含诊断 SLE · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-11af1edb66-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-11af1edb66-p001.avif",
         "questionNumbers": [
           56
         ],
@@ -2109,7 +2109,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 44,
           "title": "内科含诊断 SLE · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-11af1edb66-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-11af1edb66-p001.avif",
           "questionNumbers": [
             56
           ],
@@ -2192,7 +2192,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 9,
               "title": "内科含诊断 支气管哮喘 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-88b25a3b1c-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-88b25a3b1c-p002.avif",
               "questionNumbers": [
                 68
               ],
@@ -2217,7 +2217,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 9,
         "title": "内科含诊断 支气管哮喘 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-88b25a3b1c-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-88b25a3b1c-p002.avif",
         "questionNumbers": [
           68
         ],
@@ -2236,7 +2236,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 9,
           "title": "内科含诊断 支气管哮喘 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-88b25a3b1c-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-88b25a3b1c-p002.avif",
           "questionNumbers": [
             68
           ],
@@ -2319,7 +2319,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 9,
               "title": "内科含诊断 支气管哮喘 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-88b25a3b1c-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-88b25a3b1c-p003.avif",
               "questionNumbers": [
                 69
               ],
@@ -2344,7 +2344,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 9,
         "title": "内科含诊断 支气管哮喘 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-88b25a3b1c-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-88b25a3b1c-p003.avif",
         "questionNumbers": [
           69
         ],
@@ -2363,7 +2363,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 9,
           "title": "内科含诊断 支气管哮喘 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-88b25a3b1c-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-88b25a3b1c-p003.avif",
           "questionNumbers": [
             69
           ],
@@ -2446,7 +2446,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 53,
               "title": "内科含诊断 心瓣膜病 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.avif",
               "questionNumbers": [
                 70
               ],
@@ -2463,7 +2463,7 @@
               "pageLabel": "PDF第6页",
               "lectureNumber": 53,
               "title": "内科含诊断 心瓣膜病 · 第6页",
-              "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.avif",
               "questionNumbers": [
                 70
               ],
@@ -2487,7 +2487,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 53,
         "title": "内科含诊断 心瓣膜病 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.avif",
         "questionNumbers": [
           70
         ],
@@ -2505,7 +2505,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 53,
           "title": "内科含诊断 心瓣膜病 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.avif",
           "questionNumbers": [
             70
           ],
@@ -2522,7 +2522,7 @@
           "pageLabel": "PDF第6页",
           "lectureNumber": 53,
           "title": "内科含诊断 心瓣膜病 · 第6页",
-          "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.avif",
           "questionNumbers": [
             70
           ],
@@ -2604,7 +2604,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 53,
               "title": "内科含诊断 心瓣膜病 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.avif",
               "questionNumbers": [
                 71
               ],
@@ -2629,7 +2629,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 53,
         "title": "内科含诊断 心瓣膜病 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.avif",
         "questionNumbers": [
           71
         ],
@@ -2648,7 +2648,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 53,
           "title": "内科含诊断 心瓣膜病 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p005.avif",
           "questionNumbers": [
             71
           ],
@@ -2731,7 +2731,7 @@
               "pageLabel": "PDF第6页",
               "lectureNumber": 53,
               "title": "内科含诊断 心瓣膜病 · 第6页",
-              "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.avif",
               "questionNumbers": [
                 72
               ],
@@ -2756,7 +2756,7 @@
         "pageLabel": "PDF第6页",
         "lectureNumber": 53,
         "title": "内科含诊断 心瓣膜病 · 第6页",
-        "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.avif",
         "questionNumbers": [
           72
         ],
@@ -2775,7 +2775,7 @@
           "pageLabel": "PDF第6页",
           "lectureNumber": 53,
           "title": "内科含诊断 心瓣膜病 · 第6页",
-          "image": "exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-b738ebd2a5-p006.avif",
           "questionNumbers": [
             72
           ],
@@ -2858,7 +2858,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 13,
               "title": "内科含诊断+外科 胸膜疾病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p002.avif",
               "questionNumbers": [
                 73
               ],
@@ -2883,7 +2883,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 13,
         "title": "内科含诊断+外科 胸膜疾病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p002.avif",
         "questionNumbers": [
           73
         ],
@@ -2902,7 +2902,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 13,
           "title": "内科含诊断+外科 胸膜疾病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p002.avif",
           "questionNumbers": [
             73
           ],
@@ -2985,7 +2985,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 13,
               "title": "内科含诊断+外科 胸膜疾病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p003.avif",
               "questionNumbers": [
                 74
               ],
@@ -3010,7 +3010,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 13,
         "title": "内科含诊断+外科 胸膜疾病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p003.avif",
         "questionNumbers": [
           74
         ],
@@ -3029,7 +3029,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 13,
           "title": "内科含诊断+外科 胸膜疾病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p003.avif",
           "questionNumbers": [
             74
           ],
@@ -3112,7 +3112,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 13,
               "title": "内科含诊断+外科 胸膜疾病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p004.avif",
               "questionNumbers": [
                 75
               ],
@@ -3137,7 +3137,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 13,
         "title": "内科含诊断+外科 胸膜疾病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p004.avif",
         "questionNumbers": [
           75
         ],
@@ -3156,7 +3156,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 13,
           "title": "内科含诊断+外科 胸膜疾病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-13f248cbbd-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-13f248cbbd-p004.avif",
           "questionNumbers": [
             75
           ],
@@ -3239,7 +3239,7 @@
               "pageLabel": "PDF第10页",
               "lectureNumber": 54,
               "title": "内科含诊断 冠心病 · 第10页",
-              "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p010.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p010.avif",
               "questionNumbers": [
                 76
               ],
@@ -3264,7 +3264,7 @@
         "pageLabel": "PDF第10页",
         "lectureNumber": 54,
         "title": "内科含诊断 冠心病 · 第10页",
-        "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p010.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p010.avif",
         "questionNumbers": [
           76
         ],
@@ -3283,7 +3283,7 @@
           "pageLabel": "PDF第10页",
           "lectureNumber": 54,
           "title": "内科含诊断 冠心病 · 第10页",
-          "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p010.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p010.avif",
           "questionNumbers": [
             76
           ],
@@ -3366,7 +3366,7 @@
               "pageLabel": "PDF第13页",
               "lectureNumber": 54,
               "title": "内科含诊断 冠心病 · 第13页",
-              "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p013.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p013.avif",
               "questionNumbers": [
                 77
               ],
@@ -3391,7 +3391,7 @@
         "pageLabel": "PDF第13页",
         "lectureNumber": 54,
         "title": "内科含诊断 冠心病 · 第13页",
-        "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p013.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p013.avif",
         "questionNumbers": [
           77
         ],
@@ -3410,7 +3410,7 @@
           "pageLabel": "PDF第13页",
           "lectureNumber": 54,
           "title": "内科含诊断 冠心病 · 第13页",
-          "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p013.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p013.avif",
           "questionNumbers": [
             77
           ],
@@ -3493,7 +3493,7 @@
               "pageLabel": "PDF第18页",
               "lectureNumber": 56,
               "title": "内科含诊断 心律失常 · 第18页",
-              "image": "exams/reviewed-mocks-20261104/med-8a3d08f145-p018.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-8a3d08f145-p018.avif",
               "questionNumbers": [
                 78
               ],
@@ -3518,7 +3518,7 @@
         "pageLabel": "PDF第18页",
         "lectureNumber": 56,
         "title": "内科含诊断 心律失常 · 第18页",
-        "image": "exams/reviewed-mocks-20261104/med-8a3d08f145-p018.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-8a3d08f145-p018.avif",
         "questionNumbers": [
           78
         ],
@@ -3537,7 +3537,7 @@
           "pageLabel": "PDF第18页",
           "lectureNumber": 56,
           "title": "内科含诊断 心律失常 · 第18页",
-          "image": "exams/reviewed-mocks-20261104/med-8a3d08f145-p018.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-8a3d08f145-p018.avif",
           "questionNumbers": [
             78
           ],
@@ -3620,7 +3620,7 @@
               "pageLabel": "PDF第5页",
               "lectureNumber": 22,
               "title": "内科含诊断 肝硬化 · 第5页",
-              "image": "exams/reviewed-mocks-20261104/med-3de33c998e-p005.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3de33c998e-p005.avif",
               "questionNumbers": [
                 79
               ],
@@ -3645,7 +3645,7 @@
         "pageLabel": "PDF第5页",
         "lectureNumber": 22,
         "title": "内科含诊断 肝硬化 · 第5页",
-        "image": "exams/reviewed-mocks-20261104/med-3de33c998e-p005.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3de33c998e-p005.avif",
         "questionNumbers": [
           79
         ],
@@ -3664,7 +3664,7 @@
           "pageLabel": "PDF第5页",
           "lectureNumber": 22,
           "title": "内科含诊断 肝硬化 · 第5页",
-          "image": "exams/reviewed-mocks-20261104/med-3de33c998e-p005.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3de33c998e-p005.avif",
           "questionNumbers": [
             79
           ],
@@ -3747,7 +3747,7 @@
               "pageLabel": "PDF第6页",
               "lectureNumber": 22,
               "title": "内科含诊断 肝硬化 · 第6页",
-              "image": "exams/reviewed-mocks-20261104/med-3de33c998e-p006.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3de33c998e-p006.avif",
               "questionNumbers": [
                 80
               ],
@@ -3772,7 +3772,7 @@
         "pageLabel": "PDF第6页",
         "lectureNumber": 22,
         "title": "内科含诊断 肝硬化 · 第6页",
-        "image": "exams/reviewed-mocks-20261104/med-3de33c998e-p006.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3de33c998e-p006.avif",
         "questionNumbers": [
           80
         ],
@@ -3791,7 +3791,7 @@
           "pageLabel": "PDF第6页",
           "lectureNumber": 22,
           "title": "内科含诊断 肝硬化 · 第6页",
-          "image": "exams/reviewed-mocks-20261104/med-3de33c998e-p006.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3de33c998e-p006.avif",
           "questionNumbers": [
             80
           ],
@@ -3874,7 +3874,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 20,
               "title": "内科 肝性脑病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-01fba1e6fb-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-01fba1e6fb-p002.avif",
               "questionNumbers": [
                 81
               ],
@@ -3891,7 +3891,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 20,
               "title": "内科 肝性脑病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-01fba1e6fb-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-01fba1e6fb-p003.avif",
               "questionNumbers": [
                 81
               ],
@@ -3915,7 +3915,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 20,
         "title": "内科 肝性脑病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-01fba1e6fb-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-01fba1e6fb-p002.avif",
         "questionNumbers": [
           81
         ],
@@ -3933,7 +3933,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 20,
           "title": "内科 肝性脑病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-01fba1e6fb-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-01fba1e6fb-p002.avif",
           "questionNumbers": [
             81
           ],
@@ -3950,7 +3950,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 20,
           "title": "内科 肝性脑病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-01fba1e6fb-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-01fba1e6fb-p003.avif",
           "questionNumbers": [
             81
           ],
@@ -4032,7 +4032,7 @@
               "pageLabel": "PDF第16页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第16页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p016.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p016.avif",
               "questionNumbers": [
                 82
               ],
@@ -4056,7 +4056,7 @@
         "pageLabel": "PDF第16页",
         "lectureNumber": 27,
         "title": "内科含诊断+病理 原发性肾小球疾病 · 第16页",
-        "image": "exams/reviewed-mocks-20261104/med-e648a78052-p016.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p016.avif",
         "questionNumbers": [
           82
         ],
@@ -4074,7 +4074,7 @@
           "pageLabel": "PDF第16页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第16页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p016.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p016.avif",
           "questionNumbers": [
             82
           ],
@@ -4156,7 +4156,7 @@
               "pageLabel": "PDF第8页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第8页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p008.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p008.avif",
               "questionNumbers": [
                 83
               ],
@@ -4173,7 +4173,7 @@
               "pageLabel": "PDF第16页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第16页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p016.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p016.avif",
               "questionNumbers": [
                 83
               ],
@@ -4197,7 +4197,7 @@
         "pageLabel": "PDF第8页",
         "lectureNumber": 27,
         "title": "内科含诊断+病理 原发性肾小球疾病 · 第8页",
-        "image": "exams/reviewed-mocks-20261104/med-e648a78052-p008.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p008.avif",
         "questionNumbers": [
           83
         ],
@@ -4215,7 +4215,7 @@
           "pageLabel": "PDF第8页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第8页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p008.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p008.avif",
           "questionNumbers": [
             83
           ],
@@ -4232,7 +4232,7 @@
           "pageLabel": "PDF第16页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第16页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p016.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p016.avif",
           "questionNumbers": [
             83
           ],
@@ -4314,7 +4314,7 @@
               "pageLabel": "PDF第7页",
               "lectureNumber": 27,
               "title": "内科含诊断+病理 原发性肾小球疾病 · 第7页",
-              "image": "exams/reviewed-mocks-20261104/med-e648a78052-p007.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p007.avif",
               "questionNumbers": [
                 84
               ],
@@ -4339,7 +4339,7 @@
         "pageLabel": "PDF第7页",
         "lectureNumber": 27,
         "title": "内科含诊断+病理 原发性肾小球疾病 · 第7页",
-        "image": "exams/reviewed-mocks-20261104/med-e648a78052-p007.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p007.avif",
         "questionNumbers": [
           84
         ],
@@ -4358,7 +4358,7 @@
           "pageLabel": "PDF第7页",
           "lectureNumber": 27,
           "title": "内科含诊断+病理 原发性肾小球疾病 · 第7页",
-          "image": "exams/reviewed-mocks-20261104/med-e648a78052-p007.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-e648a78052-p007.avif",
           "questionNumbers": [
             84
           ],
@@ -4441,7 +4441,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 35,
               "title": "内科含诊断+病理 淋巴瘤 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p001.avif",
               "questionNumbers": [
                 85
               ],
@@ -4466,7 +4466,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 35,
         "title": "内科含诊断+病理 淋巴瘤 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p001.avif",
         "questionNumbers": [
           85
         ],
@@ -4485,7 +4485,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 35,
           "title": "内科含诊断+病理 淋巴瘤 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p001.avif",
           "questionNumbers": [
             85
           ],
@@ -4568,7 +4568,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 30,
               "title": "内科含诊断 溶血性贫血 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-7afb4389ee-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-7afb4389ee-p004.avif",
               "questionNumbers": [
                 86
               ],
@@ -4593,7 +4593,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 30,
         "title": "内科含诊断 溶血性贫血 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-7afb4389ee-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-7afb4389ee-p004.avif",
         "questionNumbers": [
           86
         ],
@@ -4612,7 +4612,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 30,
           "title": "内科含诊断 溶血性贫血 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-7afb4389ee-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-7afb4389ee-p004.avif",
           "questionNumbers": [
             86
           ],
@@ -4695,7 +4695,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 35,
               "title": "内科含诊断+病理 淋巴瘤 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p001.avif",
               "questionNumbers": [
                 87
               ],
@@ -4720,7 +4720,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 35,
         "title": "内科含诊断+病理 淋巴瘤 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p001.avif",
         "questionNumbers": [
           87
         ],
@@ -4739,7 +4739,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 35,
           "title": "内科含诊断+病理 淋巴瘤 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-83be2318b0-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-83be2318b0-p001.avif",
           "questionNumbers": [
             87
           ],
@@ -4822,7 +4822,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 38,
               "title": "内科含诊断 糖尿病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p003.avif",
               "questionNumbers": [
                 88
               ],
@@ -4847,7 +4847,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 38,
         "title": "内科含诊断 糖尿病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p003.avif",
         "questionNumbers": [
           88
         ],
@@ -4866,7 +4866,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 38,
           "title": "内科含诊断 糖尿病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p003.avif",
           "questionNumbers": [
             88
           ],
@@ -4949,7 +4949,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 38,
               "title": "内科含诊断 糖尿病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p004.avif",
               "questionNumbers": [
                 89
               ],
@@ -4974,7 +4974,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 38,
         "title": "内科含诊断 糖尿病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p004.avif",
         "questionNumbers": [
           89
         ],
@@ -4993,7 +4993,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 38,
           "title": "内科含诊断 糖尿病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p004.avif",
           "questionNumbers": [
             89
           ],
@@ -5076,7 +5076,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 38,
               "title": "内科含诊断 糖尿病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p004.avif",
               "questionNumbers": [
                 90
               ],
@@ -5101,7 +5101,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 38,
         "title": "内科含诊断 糖尿病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p004.avif",
         "questionNumbers": [
           90
         ],
@@ -5120,7 +5120,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 38,
           "title": "内科含诊断 糖尿病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-3a9a40908c-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3a9a40908c-p004.avif",
           "questionNumbers": [
             90
           ],
@@ -5203,7 +5203,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 45,
               "title": "内科+外科 类风湿关节炎 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-69da40e716-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-69da40e716-p002.avif",
               "questionNumbers": [
                 91
               ],
@@ -5228,7 +5228,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 45,
         "title": "内科+外科 类风湿关节炎 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-69da40e716-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-69da40e716-p002.avif",
         "questionNumbers": [
           91
         ],
@@ -5247,7 +5247,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 45,
           "title": "内科+外科 类风湿关节炎 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-69da40e716-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-69da40e716-p002.avif",
           "questionNumbers": [
             91
           ],
@@ -5330,7 +5330,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 45,
               "title": "内科+外科 类风湿关节炎 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-69da40e716-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-69da40e716-p002.avif",
               "questionNumbers": [
                 92
               ],
@@ -5355,7 +5355,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 45,
         "title": "内科+外科 类风湿关节炎 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-69da40e716-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-69da40e716-p002.avif",
         "questionNumbers": [
           92
         ],
@@ -5374,7 +5374,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 45,
           "title": "内科+外科 类风湿关节炎 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-69da40e716-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-69da40e716-p002.avif",
           "questionNumbers": [
             92
           ],
@@ -5457,7 +5457,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 1,
               "title": "外科 颈部疾病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.avif",
               "questionNumbers": [
                 93
               ],
@@ -5481,7 +5481,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 1,
         "title": "外科 颈部疾病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.avif",
         "questionNumbers": [
           93
         ],
@@ -5499,7 +5499,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 1,
           "title": "外科 颈部疾病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.avif",
           "questionNumbers": [
             93
           ],
@@ -5581,7 +5581,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 1,
               "title": "外科 颈部疾病 · 第3页",
-              "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.avif",
               "questionNumbers": [
                 94
               ],
@@ -5605,7 +5605,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 1,
         "title": "外科 颈部疾病 · 第3页",
-        "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.avif",
         "questionNumbers": [
           94
         ],
@@ -5623,7 +5623,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 1,
           "title": "外科 颈部疾病 · 第3页",
-          "image": "exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/surgery-1c8ac91041-p003.avif",
           "questionNumbers": [
             94
           ],
@@ -6265,7 +6265,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 49,
               "title": "内科 心肌疾病 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-8b197f2d17-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-8b197f2d17-p004.avif",
               "questionNumbers": [
                 128
               ],
@@ -6290,7 +6290,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 49,
         "title": "内科 心肌疾病 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-8b197f2d17-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-8b197f2d17-p004.avif",
         "questionNumbers": [
           128
         ],
@@ -6309,7 +6309,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 49,
           "title": "内科 心肌疾病 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-8b197f2d17-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-8b197f2d17-p004.avif",
           "questionNumbers": [
             128
           ],
@@ -6392,7 +6392,7 @@
               "pageLabel": "PDF第1页",
               "lectureNumber": 51,
               "title": "内科 感染性心内膜炎 · 第1页",
-              "image": "exams/reviewed-mocks-20261104/med-6bc62b9ea0-p001.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-6bc62b9ea0-p001.avif",
               "questionNumbers": [
                 129
               ],
@@ -6409,7 +6409,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 51,
               "title": "内科 感染性心内膜炎 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-6bc62b9ea0-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-6bc62b9ea0-p002.avif",
               "questionNumbers": [
                 129
               ],
@@ -6433,7 +6433,7 @@
         "pageLabel": "PDF第1页",
         "lectureNumber": 51,
         "title": "内科 感染性心内膜炎 · 第1页",
-        "image": "exams/reviewed-mocks-20261104/med-6bc62b9ea0-p001.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-6bc62b9ea0-p001.avif",
         "questionNumbers": [
           129
         ],
@@ -6451,7 +6451,7 @@
           "pageLabel": "PDF第1页",
           "lectureNumber": 51,
           "title": "内科 感染性心内膜炎 · 第1页",
-          "image": "exams/reviewed-mocks-20261104/med-6bc62b9ea0-p001.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-6bc62b9ea0-p001.avif",
           "questionNumbers": [
             129
           ],
@@ -6468,7 +6468,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 51,
           "title": "内科 感染性心内膜炎 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-6bc62b9ea0-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-6bc62b9ea0-p002.avif",
           "questionNumbers": [
             129
           ],
@@ -6550,7 +6550,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 48,
               "title": "内科 中毒 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-64bc0f7267-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-64bc0f7267-p002.avif",
               "questionNumbers": [
                 130
               ],
@@ -6575,7 +6575,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 48,
         "title": "内科 中毒 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-64bc0f7267-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-64bc0f7267-p002.avif",
         "questionNumbers": [
           130
         ],
@@ -6594,7 +6594,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 48,
           "title": "内科 中毒 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-64bc0f7267-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-64bc0f7267-p002.avif",
           "questionNumbers": [
             130
           ],
@@ -6677,7 +6677,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 48,
               "title": "内科 中毒 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-64bc0f7267-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-64bc0f7267-p002.avif",
               "questionNumbers": [
                 131
               ],
@@ -6702,7 +6702,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 48,
         "title": "内科 中毒 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-64bc0f7267-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-64bc0f7267-p002.avif",
         "questionNumbers": [
           131
         ],
@@ -6721,7 +6721,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 48,
           "title": "内科 中毒 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-64bc0f7267-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-64bc0f7267-p002.avif",
           "questionNumbers": [
             131
           ],
@@ -6804,7 +6804,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 23,
               "title": "内科+外科 胰腺炎 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.avif",
               "questionNumbers": [
                 132
               ],
@@ -6829,7 +6829,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 23,
         "title": "内科+外科 胰腺炎 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.avif",
         "questionNumbers": [
           132
         ],
@@ -6848,7 +6848,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 23,
           "title": "内科+外科 胰腺炎 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.avif",
           "questionNumbers": [
             132
           ],
@@ -6931,7 +6931,7 @@
               "pageLabel": "PDF第4页",
               "lectureNumber": 23,
               "title": "内科+外科 胰腺炎 · 第4页",
-              "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.avif",
               "questionNumbers": [
                 133
               ],
@@ -6956,7 +6956,7 @@
         "pageLabel": "PDF第4页",
         "lectureNumber": 23,
         "title": "内科+外科 胰腺炎 · 第4页",
-        "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.avif",
         "questionNumbers": [
           133
         ],
@@ -6975,7 +6975,7 @@
           "pageLabel": "PDF第4页",
           "lectureNumber": 23,
           "title": "内科+外科 胰腺炎 · 第4页",
-          "image": "exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-9d0630ddd4-p004.avif",
           "questionNumbers": [
             133
           ],
@@ -7060,7 +7060,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 10,
               "title": "内科 ARDS · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-dd97b5624a-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-dd97b5624a-p002.avif",
               "questionNumbers": [
                 154
               ],
@@ -7077,7 +7077,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 10,
               "title": "内科 ARDS · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-dd97b5624a-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-dd97b5624a-p003.avif",
               "questionNumbers": [
                 154
               ],
@@ -7101,7 +7101,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 10,
         "title": "内科 ARDS · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-dd97b5624a-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-dd97b5624a-p002.avif",
         "questionNumbers": [
           154
         ],
@@ -7119,7 +7119,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 10,
           "title": "内科 ARDS · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-dd97b5624a-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-dd97b5624a-p002.avif",
           "questionNumbers": [
             154
           ],
@@ -7136,7 +7136,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 10,
           "title": "内科 ARDS · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-dd97b5624a-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-dd97b5624a-p003.avif",
           "questionNumbers": [
             154
           ],
@@ -7219,7 +7219,7 @@
               "pageLabel": "PDF第10页",
               "lectureNumber": 54,
               "title": "内科含诊断 冠心病 · 第10页",
-              "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p010.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p010.avif",
               "questionNumbers": [
                 155
               ],
@@ -7236,7 +7236,7 @@
               "pageLabel": "PDF第11页",
               "lectureNumber": 54,
               "title": "内科含诊断 冠心病 · 第11页",
-              "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p011.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p011.avif",
               "questionNumbers": [
                 155
               ],
@@ -7260,7 +7260,7 @@
         "pageLabel": "PDF第10页",
         "lectureNumber": 54,
         "title": "内科含诊断 冠心病 · 第10页",
-        "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p010.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p010.avif",
         "questionNumbers": [
           155
         ],
@@ -7278,7 +7278,7 @@
           "pageLabel": "PDF第10页",
           "lectureNumber": 54,
           "title": "内科含诊断 冠心病 · 第10页",
-          "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p010.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p010.avif",
           "questionNumbers": [
             155
           ],
@@ -7295,7 +7295,7 @@
           "pageLabel": "PDF第11页",
           "lectureNumber": 54,
           "title": "内科含诊断 冠心病 · 第11页",
-          "image": "exams/reviewed-mocks-20261104/med-4d66dbb376-p011.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-4d66dbb376-p011.avif",
           "questionNumbers": [
             155
           ],
@@ -7379,7 +7379,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 14,
               "title": "内科 胃食管反流病 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-cba532d8cb-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-cba532d8cb-p002.avif",
               "questionNumbers": [
                 156
               ],
@@ -7404,7 +7404,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 14,
         "title": "内科 胃食管反流病 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-cba532d8cb-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-cba532d8cb-p002.avif",
         "questionNumbers": [
           156
         ],
@@ -7423,7 +7423,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 14,
           "title": "内科 胃食管反流病 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-cba532d8cb-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-cba532d8cb-p002.avif",
           "questionNumbers": [
             156
           ],
@@ -7508,7 +7508,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 26,
               "title": "内科 肾衰竭 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-3e291131c7-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-3e291131c7-p002.avif",
               "questionNumbers": [
                 157
               ],
@@ -7533,7 +7533,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 26,
         "title": "内科 肾衰竭 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-3e291131c7-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-3e291131c7-p002.avif",
         "questionNumbers": [
           157
         ],
@@ -7552,7 +7552,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 26,
           "title": "内科 肾衰竭 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-3e291131c7-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-3e291131c7-p002.avif",
           "questionNumbers": [
             157
           ],
@@ -7639,7 +7639,7 @@
               "pageLabel": "PDF第3页",
               "lectureNumber": 28,
               "title": "内科含诊断 缺铁性贫血（含贫血概述） · 第3页",
-              "image": "exams/reviewed-mocks-20261104/med-d547795e2e-p003.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-d547795e2e-p003.avif",
               "questionNumbers": [
                 158
               ],
@@ -7673,7 +7673,7 @@
         "pageLabel": "PDF第3页",
         "lectureNumber": 28,
         "title": "内科含诊断 缺铁性贫血（含贫血概述） · 第3页",
-        "image": "exams/reviewed-mocks-20261104/med-d547795e2e-p003.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-d547795e2e-p003.avif",
         "questionNumbers": [
           158
         ],
@@ -7699,7 +7699,7 @@
           "pageLabel": "PDF第3页",
           "lectureNumber": 28,
           "title": "内科含诊断 缺铁性贫血（含贫血概述） · 第3页",
-          "image": "exams/reviewed-mocks-20261104/med-d547795e2e-p003.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-d547795e2e-p003.avif",
           "questionNumbers": [
             158
           ],
@@ -7792,7 +7792,7 @@
               "pageLabel": "PDF第2页",
               "lectureNumber": 40,
               "title": "内科 库欣综合征 · 第2页",
-              "image": "exams/reviewed-mocks-20261104/med-1f846d0a97-p002.webp",
+              "image": "tests/mock-exams/reviewed-mocks-20261104/med-1f846d0a97-p002.avif",
               "questionNumbers": [
                 159
               ],
@@ -7817,7 +7817,7 @@
         "pageLabel": "PDF第2页",
         "lectureNumber": 40,
         "title": "内科 库欣综合征 · 第2页",
-        "image": "exams/reviewed-mocks-20261104/med-1f846d0a97-p002.webp",
+        "image": "tests/mock-exams/reviewed-mocks-20261104/med-1f846d0a97-p002.avif",
         "questionNumbers": [
           159
         ],
@@ -7836,7 +7836,7 @@
           "pageLabel": "PDF第2页",
           "lectureNumber": 40,
           "title": "内科 库欣综合征 · 第2页",
-          "image": "exams/reviewed-mocks-20261104/med-1f846d0a97-p002.webp",
+          "image": "tests/mock-exams/reviewed-mocks-20261104/med-1f846d0a97-p002.avif",
           "questionNumbers": [
             159
           ],

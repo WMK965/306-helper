@@ -3,12 +3,12 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import data from './data/numeric-memory-data.json'
 import { filterNumericItems, migrateNumericRecords, numericAnswerCorrect, numericRangeParts, numericProseRanges, numericSearchRanges, numericHighlightParts, NUMERIC_SUBJECTS } from './numeric-memory.js'
 import { useNumericShortcuts } from './useNumericShortcuts.js'
+import { assetPath as asset } from './asset-path.js'
 import './numeric-memory.css'
 
 const STORAGE = 'study-numeric-memory-v1'
 const OVERVIEW_STORAGE = 'study-numeric-overview-collapsed-v1'
 const EMPTY = {}
-const asset = path => `${path.startsWith('shared/numeric-memory/') ? (import.meta.env.BASE_URL || '/') : (import.meta.env.VITE_ASSET_BASE || import.meta.env.BASE_URL || '/')}${path}`
 
 function Source({ item, expanded = false }) {
   return <details className="numeric-source" open={expanded || undefined}><summary>讲义出处 · 第 {item.source.pages.join('、')} 页</summary><p>{item.source.file}</p><p>{item.section} · 以本讲义的条件和表述为准</p>{item.source.images?.map((path, index) => <a key={path} href={asset(path)} target="_blank" rel="noreferrer"><img src={asset(path)} alt={`${item.chapter}讲义第${item.source.pages[index]}页，点击放大`} loading="lazy" /></a>)}</details>

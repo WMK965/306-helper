@@ -51,7 +51,7 @@
         "pageLabel": "合集 PDF 第 9 页",
         "title": "生理合集 · PDF 第 9 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-009.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-009.avif"
       },
       "lectureEvidencePages": [
         {
@@ -60,7 +60,7 @@
           "pageLabel": "合集 PDF 第 9 页",
           "title": "生理合集 · PDF 第 9 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-009.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-009.avif"
         }
       ],
       "showOptionText": true,
@@ -121,7 +121,7 @@
         "pageLabel": "合集 PDF 第 22 页",
         "title": "生理合集 · PDF 第 22 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-022.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-022.avif"
       },
       "lectureEvidencePages": [
         {
@@ -130,7 +130,7 @@
           "pageLabel": "合集 PDF 第 22 页",
           "title": "生理合集 · PDF 第 22 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-022.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-022.avif"
         },
         {
           "lectureId": "lecture-02",
@@ -138,7 +138,7 @@
           "pageLabel": "合集 PDF 第 23 页",
           "title": "生理合集 · PDF 第 23 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-023.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-023.avif"
         }
       ],
       "showOptionText": true,
@@ -199,7 +199,7 @@
         "pageLabel": "合集 PDF 第 17 页",
         "title": "生理合集 · PDF 第 17 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-017.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-017.avif"
       },
       "lectureEvidencePages": [
         {
@@ -208,7 +208,7 @@
           "pageLabel": "合集 PDF 第 17 页",
           "title": "生理合集 · PDF 第 17 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-017.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-017.avif"
         }
       ],
       "showOptionText": true,
@@ -271,7 +271,7 @@
         "pageLabel": "合集 PDF 第 30 页",
         "title": "生理合集 · PDF 第 30 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-030.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-030.avif"
       },
       "lectureEvidencePages": [
         {
@@ -280,7 +280,7 @@
           "pageLabel": "合集 PDF 第 30 页",
           "title": "生理合集 · PDF 第 30 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-030.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-030.avif"
         }
       ],
       "showOptionText": true,
@@ -343,7 +343,7 @@
         "pageLabel": "合集 PDF 第 40 页",
         "title": "生理合集 · PDF 第 40 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-040.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-040.avif"
       },
       "lectureEvidencePages": [
         {
@@ -352,7 +352,7 @@
           "pageLabel": "合集 PDF 第 40 页",
           "title": "生理合集 · PDF 第 40 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-040.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-040.avif"
         }
       ],
       "showOptionText": true,
@@ -415,7 +415,7 @@
         "pageLabel": "合集 PDF 第 33 页",
         "title": "生理合集 · PDF 第 33 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-033.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-033.avif"
       },
       "lectureEvidencePages": [
         {
@@ -424,7 +424,7 @@
           "pageLabel": "合集 PDF 第 33 页",
           "title": "生理合集 · PDF 第 33 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-033.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-033.avif"
         },
         {
           "lectureId": "lecture-03",
@@ -432,7 +432,7 @@
           "pageLabel": "合集 PDF 第 34 页",
           "title": "生理合集 · PDF 第 34 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-034.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-034.avif"
         }
       ],
       "showOptionText": true,
@@ -495,7 +495,7 @@
         "pageLabel": "合集 PDF 第 46 页",
         "title": "生理合集 · PDF 第 46 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-046.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-046.avif"
       },
       "lectureEvidencePages": [
         {
@@ -504,7 +504,7 @@
           "pageLabel": "合集 PDF 第 46 页",
           "title": "生理合集 · PDF 第 46 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-046.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-046.avif"
         },
         {
           "lectureId": "lecture-04",
@@ -512,7 +512,7 @@
           "pageLabel": "合集 PDF 第 47 页",
           "title": "生理合集 · PDF 第 47 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-047.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-047.avif"
         }
       ],
       "showOptionText": true,
@@ -571,7 +571,7 @@
         "pageLabel": "合集 PDF 第 47 页",
         "title": "生理合集 · PDF 第 47 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-047.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-047.avif"
       },
       "lectureEvidencePages": [
         {
@@ -580,7 +580,7 @@
           "pageLabel": "合集 PDF 第 47 页",
           "title": "生理合集 · PDF 第 47 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-047.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-047.avif"
         },
         {
           "lectureId": "lecture-04",
@@ -588,7 +588,7 @@
           "pageLabel": "合集 PDF 第 56 页",
           "title": "生理合集 · PDF 第 56 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-056.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-056.avif"
         }
       ],
       "showOptionText": true,
@@ -648,7 +648,7 @@
         "pageLabel": "合集 PDF 第 46 页",
         "title": "生理合集 · PDF 第 46 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-046.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-046.avif"
       },
       "lectureEvidencePages": [
         {
@@ -657,7 +657,7 @@
           "pageLabel": "合集 PDF 第 46 页",
           "title": "生理合集 · PDF 第 46 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-046.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-046.avif"
         },
         {
           "lectureId": "lecture-04",
@@ -665,7 +665,7 @@
           "pageLabel": "合集 PDF 第 47 页",
           "title": "生理合集 · PDF 第 47 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-047.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-047.avif"
         }
       ],
       "showOptionText": true,
@@ -724,7 +724,7 @@
         "pageLabel": "合集 PDF 第 55 页",
         "title": "生理合集 · PDF 第 55 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-055.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-055.avif"
       },
       "lectureEvidencePages": [
         {
@@ -733,7 +733,7 @@
           "pageLabel": "合集 PDF 第 55 页",
           "title": "生理合集 · PDF 第 55 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-055.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-055.avif"
         }
       ],
       "showOptionText": true,
@@ -794,7 +794,7 @@
         "pageLabel": "合集 PDF 第 102 页",
         "title": "生理合集 · PDF 第 102 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-102.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-102.avif"
       },
       "lectureEvidencePages": [
         {
@@ -803,7 +803,7 @@
           "pageLabel": "合集 PDF 第 102 页",
           "title": "生理合集 · PDF 第 102 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-102.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-102.avif"
         },
         {
           "lectureId": "lecture-08",
@@ -811,7 +811,7 @@
           "pageLabel": "合集 PDF 第 103 页",
           "title": "生理合集 · PDF 第 103 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-103.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-103.avif"
         }
       ],
       "showOptionText": true,
@@ -874,7 +874,7 @@
         "pageLabel": "合集 PDF 第 83 页",
         "title": "生理合集 · PDF 第 83 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-083.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-083.avif"
       },
       "lectureEvidencePages": [
         {
@@ -883,7 +883,7 @@
           "pageLabel": "合集 PDF 第 83 页",
           "title": "生理合集 · PDF 第 83 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-083.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-083.avif"
         }
       ],
       "showOptionText": true,
@@ -946,7 +946,7 @@
         "pageLabel": "合集 PDF 第 114 页",
         "title": "生理合集 · PDF 第 114 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-114.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-114.avif"
       },
       "lectureEvidencePages": [
         {
@@ -955,7 +955,7 @@
           "pageLabel": "合集 PDF 第 114 页",
           "title": "生理合集 · PDF 第 114 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-114.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-114.avif"
         },
         {
           "lectureId": "lecture-09",
@@ -963,7 +963,7 @@
           "pageLabel": "合集 PDF 第 115 页",
           "title": "生理合集 · PDF 第 115 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-115.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-115.avif"
         }
       ],
       "showOptionText": true,
@@ -1022,7 +1022,7 @@
         "pageLabel": "合集 PDF 第 115 页",
         "title": "生理合集 · PDF 第 115 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-115.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-115.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1031,7 +1031,7 @@
           "pageLabel": "合集 PDF 第 115 页",
           "title": "生理合集 · PDF 第 115 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-115.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-115.avif"
         },
         {
           "lectureId": "lecture-09",
@@ -1039,7 +1039,7 @@
           "pageLabel": "合集 PDF 第 116 页",
           "title": "生理合集 · PDF 第 116 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-116.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-116.avif"
         }
       ],
       "showOptionText": true,
@@ -1102,7 +1102,7 @@
         "pageLabel": "合集 PDF 第 125 页",
         "title": "生理合集 · PDF 第 125 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-125.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-125.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1111,7 +1111,7 @@
           "pageLabel": "合集 PDF 第 125 页",
           "title": "生理合集 · PDF 第 125 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-125.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-125.avif"
         }
       ],
       "showOptionText": true,
@@ -1172,7 +1172,7 @@
         "pageLabel": "合集 PDF 第 128 页",
         "title": "生理合集 · PDF 第 128 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-128.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-128.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1181,7 +1181,7 @@
           "pageLabel": "合集 PDF 第 128 页",
           "title": "生理合集 · PDF 第 128 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-128.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-128.avif"
         }
       ],
       "showOptionText": true,
@@ -1241,7 +1241,7 @@
         "pageLabel": "合集 PDF 第 147 页",
         "title": "生理合集 · PDF 第 147 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-147.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-147.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1250,7 +1250,7 @@
           "pageLabel": "合集 PDF 第 147 页",
           "title": "生理合集 · PDF 第 147 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-147.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-147.avif"
         },
         {
           "lectureId": "lecture-12",
@@ -1258,7 +1258,7 @@
           "pageLabel": "合集 PDF 第 149 页",
           "title": "生理合集 · PDF 第 149 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-149.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-149.avif"
         }
       ],
       "showOptionText": true,
@@ -1317,7 +1317,7 @@
         "pageLabel": "合集 PDF 第 158 页",
         "title": "生理合集 · PDF 第 158 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-158.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-158.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1326,7 +1326,7 @@
           "pageLabel": "合集 PDF 第 158 页",
           "title": "生理合集 · PDF 第 158 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-158.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-158.avif"
         },
         {
           "lectureId": "lecture-13",
@@ -1334,7 +1334,7 @@
           "pageLabel": "合集 PDF 第 163 页",
           "title": "生理合集 · PDF 第 163 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-163.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-163.avif"
         }
       ],
       "showOptionText": true,
@@ -1394,7 +1394,7 @@
         "pageLabel": "合集 PDF 第 132 页",
         "title": "生理合集 · PDF 第 132 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-132.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-132.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1403,7 +1403,7 @@
           "pageLabel": "合集 PDF 第 132 页",
           "title": "生理合集 · PDF 第 132 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-132.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-132.avif"
         },
         {
           "lectureId": "lecture-11",
@@ -1411,7 +1411,7 @@
           "pageLabel": "合集 PDF 第 133 页",
           "title": "生理合集 · PDF 第 133 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-133.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-133.avif"
         }
       ],
       "showOptionText": true,
@@ -1474,7 +1474,7 @@
         "pageLabel": "合集 PDF 第 177 页",
         "title": "生理合集 · PDF 第 177 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-177.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-177.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1483,7 +1483,7 @@
           "pageLabel": "合集 PDF 第 177 页",
           "title": "生理合集 · PDF 第 177 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-177.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-177.avif"
         },
         {
           "lectureId": "lecture-15",
@@ -1491,7 +1491,7 @@
           "pageLabel": "合集 PDF 第 178 页",
           "title": "生理合集 · PDF 第 178 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-178.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-178.avif"
         }
       ],
       "showOptionText": true,
@@ -1554,7 +1554,7 @@
         "pageLabel": "合集 PDF 第 194 页",
         "title": "生理合集 · PDF 第 194 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-194.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-194.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1563,7 +1563,7 @@
           "pageLabel": "合集 PDF 第 194 页",
           "title": "生理合集 · PDF 第 194 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-194.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-194.avif"
         },
         {
           "lectureId": "lecture-16",
@@ -1571,7 +1571,7 @@
           "pageLabel": "合集 PDF 第 195 页",
           "title": "生理合集 · PDF 第 195 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-195.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-195.avif"
         }
       ],
       "showOptionText": true,
@@ -1632,7 +1632,7 @@
         "pageLabel": "合集 PDF 第 208 页",
         "title": "生理合集 · PDF 第 208 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-208.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-208.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1641,7 +1641,7 @@
           "pageLabel": "合集 PDF 第 208 页",
           "title": "生理合集 · PDF 第 208 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-208.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-208.avif"
         },
         {
           "lectureId": "lecture-18",
@@ -1649,7 +1649,7 @@
           "pageLabel": "合集 PDF 第 209 页",
           "title": "生理合集 · PDF 第 209 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-209.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-209.avif"
         }
       ],
       "showOptionText": true,
@@ -1710,7 +1710,7 @@
         "pageLabel": "合集 PDF 第 235 页",
         "title": "生理合集 · PDF 第 235 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-235.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-235.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1719,7 +1719,7 @@
           "pageLabel": "合集 PDF 第 235 页",
           "title": "生理合集 · PDF 第 235 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-235.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-235.avif"
         },
         {
           "lectureId": "lecture-22",
@@ -1727,7 +1727,7 @@
           "pageLabel": "合集 PDF 第 236 页",
           "title": "生理合集 · PDF 第 236 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-236.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-236.avif"
         }
       ],
       "showOptionText": true,
@@ -1786,7 +1786,7 @@
         "pageLabel": "合集 PDF 第 250 页",
         "title": "生理合集 · PDF 第 250 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-250.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-250.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1795,7 +1795,7 @@
           "pageLabel": "合集 PDF 第 250 页",
           "title": "生理合集 · PDF 第 250 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-250.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-250.avif"
         }
       ],
       "showOptionText": true,
@@ -1857,7 +1857,7 @@
         "pageLabel": "合集 PDF 第 268 页",
         "title": "生理合集 · PDF 第 268 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-268.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-268.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1866,7 +1866,7 @@
           "pageLabel": "合集 PDF 第 268 页",
           "title": "生理合集 · PDF 第 268 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-268.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-268.avif"
         },
         {
           "lectureId": "lecture-25",
@@ -1874,7 +1874,7 @@
           "pageLabel": "合集 PDF 第 272 页",
           "title": "生理合集 · PDF 第 272 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-272.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-272.avif"
         }
       ],
       "showOptionText": true,
@@ -1933,7 +1933,7 @@
         "pageLabel": "合集 PDF 第 288 页",
         "title": "生理合集 · PDF 第 288 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-288.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-288.avif"
       },
       "lectureEvidencePages": [
         {
@@ -1942,7 +1942,7 @@
           "pageLabel": "合集 PDF 第 288 页",
           "title": "生理合集 · PDF 第 288 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-288.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-288.avif"
         }
       ],
       "showOptionText": true,
@@ -2002,7 +2002,7 @@
         "pageLabel": "合集 PDF 第 273 页",
         "title": "生理合集 · PDF 第 273 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-273.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-273.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2011,7 +2011,7 @@
           "pageLabel": "合集 PDF 第 273 页",
           "title": "生理合集 · PDF 第 273 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-273.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-273.avif"
         },
         {
           "lectureId": "lecture-26",
@@ -2019,7 +2019,7 @@
           "pageLabel": "合集 PDF 第 288 页",
           "title": "生理合集 · PDF 第 288 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-288.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-288.avif"
         }
       ],
       "showOptionText": true,
@@ -2080,7 +2080,7 @@
         "pageLabel": "合集 PDF 第 273 页",
         "title": "生理合集 · PDF 第 273 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-273.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-273.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2089,7 +2089,7 @@
           "pageLabel": "合集 PDF 第 273 页",
           "title": "生理合集 · PDF 第 273 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-273.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-273.avif"
         },
         {
           "lectureId": "lecture-26",
@@ -2097,7 +2097,7 @@
           "pageLabel": "合集 PDF 第 290 页",
           "title": "生理合集 · PDF 第 290 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-290.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-290.avif"
         }
       ],
       "showOptionText": true,
@@ -2157,7 +2157,7 @@
         "pageLabel": "合集 PDF 第 258 页",
         "title": "生理合集 · PDF 第 258 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-258.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-258.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2166,7 +2166,7 @@
           "pageLabel": "合集 PDF 第 258 页",
           "title": "生理合集 · PDF 第 258 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-258.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-258.avif"
         },
         {
           "lectureId": "lecture-26",
@@ -2174,7 +2174,7 @@
           "pageLabel": "合集 PDF 第 262 页",
           "title": "生理合集 · PDF 第 262 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-262.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-262.avif"
         }
       ],
       "showOptionText": true,
@@ -2237,7 +2237,7 @@
         "pageLabel": "合集 PDF 第 299 页",
         "title": "生理合集 · PDF 第 299 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-299.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-299.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2246,7 +2246,7 @@
           "pageLabel": "合集 PDF 第 299 页",
           "title": "生理合集 · PDF 第 299 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-299.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-299.avif"
         }
       ],
       "showOptionText": true,
@@ -2305,7 +2305,7 @@
         "pageLabel": "合集 PDF 第 358 页",
         "title": "生理合集 · PDF 第 358 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-358.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-358.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2314,7 +2314,7 @@
           "pageLabel": "合集 PDF 第 358 页",
           "title": "生理合集 · PDF 第 358 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-358.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-358.avif"
         },
         {
           "lectureId": "lecture-32",
@@ -2322,7 +2322,7 @@
           "pageLabel": "合集 PDF 第 359 页",
           "title": "生理合集 · PDF 第 359 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-359.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-359.avif"
         }
       ],
       "showOptionText": true,
@@ -2381,7 +2381,7 @@
         "pageLabel": "合集 PDF 第 358 页",
         "title": "生理合集 · PDF 第 358 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-358.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-358.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2390,7 +2390,7 @@
           "pageLabel": "合集 PDF 第 358 页",
           "title": "生理合集 · PDF 第 358 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-358.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-358.avif"
         },
         {
           "lectureId": "lecture-32",
@@ -2398,7 +2398,7 @@
           "pageLabel": "合集 PDF 第 359 页",
           "title": "生理合集 · PDF 第 359 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-359.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-359.avif"
         }
       ],
       "showOptionText": true,
@@ -2458,7 +2458,7 @@
         "pageLabel": "合集 PDF 第 358 页",
         "title": "生理合集 · PDF 第 358 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-358.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-358.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2467,7 +2467,7 @@
           "pageLabel": "合集 PDF 第 358 页",
           "title": "生理合集 · PDF 第 358 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-358.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-358.avif"
         },
         {
           "lectureId": "lecture-32",
@@ -2475,7 +2475,7 @@
           "pageLabel": "合集 PDF 第 359 页",
           "title": "生理合集 · PDF 第 359 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-359.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-359.avif"
         }
       ],
       "showOptionText": true,
@@ -2538,7 +2538,7 @@
         "pageLabel": "合集 PDF 第 351 页",
         "title": "生理合集 · PDF 第 351 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-351.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-351.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2547,7 +2547,7 @@
           "pageLabel": "合集 PDF 第 351 页",
           "title": "生理合集 · PDF 第 351 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-351.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-351.avif"
         },
         {
           "lectureId": "lecture-31",
@@ -2555,7 +2555,7 @@
           "pageLabel": "合集 PDF 第 352 页",
           "title": "生理合集 · PDF 第 352 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-352.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-352.avif"
         }
       ],
       "showOptionText": true,
@@ -2615,7 +2615,7 @@
         "pageLabel": "合集 PDF 第 367 页",
         "title": "生理合集 · PDF 第 367 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-367.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-367.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2624,7 +2624,7 @@
           "pageLabel": "合集 PDF 第 367 页",
           "title": "生理合集 · PDF 第 367 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-367.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-367.avif"
         }
       ],
       "showOptionText": true,
@@ -2687,7 +2687,7 @@
         "pageLabel": "合集 PDF 第 398 页",
         "title": "生理合集 · PDF 第 398 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-398.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-398.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2696,7 +2696,7 @@
           "pageLabel": "合集 PDF 第 398 页",
           "title": "生理合集 · PDF 第 398 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-398.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-398.avif"
         }
       ],
       "showOptionText": true,
@@ -2755,7 +2755,7 @@
         "pageLabel": "合集 PDF 第 428 页",
         "title": "生理合集 · PDF 第 428 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-428.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-428.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2764,7 +2764,7 @@
           "pageLabel": "合集 PDF 第 428 页",
           "title": "生理合集 · PDF 第 428 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-428.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-428.avif"
         }
       ],
       "showOptionText": true,
@@ -2823,7 +2823,7 @@
         "pageLabel": "合集 PDF 第 429 页",
         "title": "生理合集 · PDF 第 429 页",
         "sourceFile": "27跟课生理合集【带导图】.pdf",
-        "image": "site-assets/easy-review-2027/physiology-429.avif"
+        "image": "tests/easy-review-2027/physiology/physiology-429.avif"
       },
       "lectureEvidencePages": [
         {
@@ -2832,7 +2832,7 @@
           "pageLabel": "合集 PDF 第 429 页",
           "title": "生理合集 · PDF 第 429 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-429.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-429.avif"
         },
         {
           "lectureId": "lecture-41",
@@ -2840,7 +2840,7 @@
           "pageLabel": "合集 PDF 第 433 页",
           "title": "生理合集 · PDF 第 433 页",
           "sourceFile": "27跟课生理合集【带导图】.pdf",
-          "image": "site-assets/easy-review-2027/physiology-433.avif"
+          "image": "tests/easy-review-2027/physiology/physiology-433.avif"
         }
       ],
       "showOptionText": true,

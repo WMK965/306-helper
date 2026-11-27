@@ -92,7 +92,7 @@ def evidence(page):
         "lectureNumber": LECTURE_NUMBER,
         "lectureTitle": TITLE,
         "page": page,
-        "image": f"biochemistry/lecture-pages/lecture-15-page-{page:02d}.webp",
+        "image": f"biochemistry/lecture-pages/lecture-15-page-{page:02d}.avif",
         "title": f"第 15 讲《{TITLE}》· 第 {page} 页",
         "description": "已按核酸讲义、思维导图与生化合集逐项核对；点击可查看讲义原页。",
         "method": "按 2027 考研生化第 15 讲《核酸》及配套思维导图逐项复核。",

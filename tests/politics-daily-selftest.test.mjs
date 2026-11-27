@@ -20,10 +20,10 @@ test('the complete thirty-day workbook retains all 149 original question numbers
     assert.deepEqual(stems.map(s => s.number), Array.from({length:counts[day-1]}, (_,i) => i+1), `Day${day}`)
     for (const group of groups) {
       assert.ok(group.dailySelftest && group.pendingAnswers && group.bookSelftest)
-      assert.ok(daily.referenceImages[group.lectureEvidence.image].match(/^\/politics\/reference-pages\/[a-f0-9]{24}\.webp$/))
+      assert.ok(daily.referenceImages[group.lectureEvidence.image].match(/^\/politics\/reference-pages\/[a-f0-9]{24}\.avif$/))
       for (const stem of group.stems) {
         assert.ok(!stem.image)
-        assert.ok(stem.originalImage.match(/^\/politics\/reference-pages\/[a-f0-9]{24}\.webp$/))
+        assert.ok(stem.originalImage.match(/^\/politics\/reference-pages\/[a-f0-9]{24}\.avif$/))
         assert.deepEqual([...stem.text.matchAll(/【空(\d+)】/g)].map(match => Number(match[1])), Array.from({ length: stem.blankCount }, (_, index) => index + 1))
         assert.equal(stem.answerState, '待补答案')
         assert.equal(stem.answerMode, '填空')

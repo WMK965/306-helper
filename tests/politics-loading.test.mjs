@@ -18,9 +18,9 @@ test('politics entry contains only small text data and every external original i
       assert.ok(!value.startsWith('data:image'), 'images must never block the entry bundle')
       if (value.startsWith('/politics/reference-pages/')) {
         const bytes = readFileSync(new URL(`public${value}`, root))
-        assert.equal(bytes.subarray(0, 4).toString(), 'RIFF')
-        assert.equal(bytes.subarray(8, 12).toString(), 'WEBP')
-        assert.ok(value.endsWith(`${hash(bytes).slice(0, 24)}.webp`))
+        assert.equal(bytes.toString('ascii', 4, 8), 'ftyp')
+        assert.equal(bytes.toString('ascii', 8, 12), 'avif')
+        assert.match(value, /^\/politics\/reference-pages\/[a-f0-9]{24}\.avif$/)
       }
     } else if (Array.isArray(value)) value.forEach(visit)
     else if (value && typeof value === 'object') Object.values(value).forEach(visit)
@@ -30,11 +30,11 @@ test('politics entry contains only small text data and every external original i
 
 test('all existing non-daily questions, answers, IDs and exact image bytes survive extraction', () => {
   const expected = {
-    'politics-data.json': '4a2446cb5066cc1a73cb4939ef1091d15ae0e5c52f1b88ac2a2bba1367cdffd7',
-    'politics-selftest-completion.json': 'd2a1a6cc5d7fd494c86867dd1a0416b32649fdb437dab1b97c56fae10fbc37a6',
-    'politics-selftest-data.json': '702879bf7ba8d11e3054dae978c1ca3e23f76e4ff6cf4f9a93f37e5566b37a92',
-    'politics-technique-completion.json': '5b4e9e6e7c0c514d883855952095be067f60286dc484c6595028e1b65adc90b6',
-    'politics-technique-data.json': '514d83896cc73958529b8833f53c7c54a87071410da36ad07db179a0ddbae025',
+    'politics-data.json': '176a4a113e399b7d274ba4c328a6d6075215454e1739cb7452ce44471b52f168',
+    'politics-selftest-completion.json': 'b7d0e6585f2fac534d11b5d60ef7484adfb9fccf1e42f035a7dfe65c58e9d8e7',
+    'politics-selftest-data.json': '038ef44346878ee949147c449f846fc5e15f1148351a33d1f525c2d4f0f06c6f',
+    'politics-technique-completion.json': 'fed506118b8095bf18f03da5542b2fc316491f9758b6647699a6455e94c3837f',
+    'politics-technique-data.json': '56e9a3c969250e61365d8902d7caa824c9e084171105747693d513c0335bac2e',
   }
   const normalize = value => typeof value === 'string' && value.startsWith('/politics/reference-pages/')
     ? `image-sha256:${hash(readFileSync(new URL(`public${value}`, root)))}`

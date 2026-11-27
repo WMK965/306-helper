@@ -17,7 +17,7 @@ def evidence(lecture_number, title, page):
         "lectureNumber": lecture_number,
         "lectureTitle": title,
         "page": page,
-        "image": f"biochemistry/lecture-pages/lecture-{lecture_number:02d}-page-{page:02d}.webp",
+        "image": f"biochemistry/lecture-pages/lecture-{lecture_number:02d}-page-{page:02d}.avif",
         "title": f"第 {lecture_number:02d} 讲《{title}》· 第 {page} 页",
         "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
         "method": f"按 2027 考研生化第 {lecture_number:02d} 讲及思维导图逐项复核。",

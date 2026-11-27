@@ -9,7 +9,8 @@ import re
 from pathlib import Path
 
 from docx import Document
-from PIL import Image
+
+from site_image_utils import stack_vertically
 
 
 SOURCE = Path("/Users/ray/Downloads/生化_酶_学成选择题_优化打散版.docx")
@@ -76,7 +77,7 @@ def evidence(page):
         "lectureNumber": LECTURE_NUMBER,
         "lectureTitle": TITLE,
         "page": page,
-        "image": f"biochemistry/lecture-pages/lecture-12-page-{page:02d}.webp",
+        "image": f"biochemistry/lecture-pages/lecture-12-page-{page:02d}.avif",
         "title": f"第 12 讲《{TITLE}》· 第 {page} 页",
         "description": "已按该讲义页逐项核对答案；点击可查看讲义原页。",
         "method": "按 2027 考研生化第 12 讲及配套思维导图逐项复核。",
@@ -121,21 +122,11 @@ def make_group(source_group, display_index, evidence_page):
 
 
 def build_comparison_image():
-    sources = [IMAGE_DIR / "lecture-12-page-02.webp", IMAGE_DIR / "lecture-12-page-03.webp"]
-    images = []
+    sources = [IMAGE_DIR / "lecture-12-page-02.avif", IMAGE_DIR / "lecture-12-page-03.avif"]
     for source in sources:
         if not source.is_file():
             raise FileNotFoundError(f"Missing lecture image: {source}")
-        with Image.open(source) as image:
-            images.append(image.convert("RGB"))
-    width = max(image.width for image in images)
-    gap = 24
-    combined = Image.new("RGB", (width, sum(image.height for image in images) + gap), "white")
-    y = 0
-    for image in images:
-        combined.paste(image, ((width - image.width) // 2, y))
-        y += image.height + gap
-    combined.save(IMAGE_DIR / "lecture-12-page-02-03.webp", "WEBP", quality=88, method=6, exact=True)
+    stack_vertically(sources, IMAGE_DIR / "lecture-12-page-02-03.avif", gap=24, max_width=2200)
 
 
 def make_catalyst_comparison_group():
@@ -193,7 +184,7 @@ def make_catalyst_comparison_group():
             "lectureNumber": LECTURE_NUMBER,
             "lectureTitle": TITLE,
             "page": 2,
-            "image": "biochemistry/lecture-pages/lecture-12-page-02-03.webp",
+            "image": "biochemistry/lecture-pages/lecture-12-page-02-03.avif",
             "title": f"第 12 讲《{TITLE}》· 第 2–3 页",
             "description": "酶与一般催化剂的共同点和不同点；点击可查看对应讲义原页。",
             "method": "按 2027 考研生化第 12 讲第 2–3 页逐项复核。",

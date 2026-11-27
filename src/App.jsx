@@ -14,6 +14,7 @@ import { combineSharedClinicalCases, migrateSharedClinicalCases } from './shared
 import { chapterLectureIds, organizeChapterPractice, originalQuestionsFirst } from './chapter-practice.js'
 import { matchShortcut, optionShortcut, shortcutCharacter } from './keyboard-shortcuts.js'
 import { fillNavigationTarget } from './fill-navigation.js'
+import { assetPath } from './asset-path.js'
 import { EncouragementDialog, PracticeSettingsDialog, StudySiteNotice, usePracticeEncouragement, VisitorCount } from './StudySupport.jsx'
 import { groupHasResponses } from './study-milestones.js'
 
@@ -610,14 +611,6 @@ function unique(values) {
   return [...new Set(values)]
 }
 
-function assetPath(path) {
-  if (!path) return path
-  if (/^(data:|https?:)/.test(String(path))) return path
-  const base = String(path).replace(/^\/+/, '').startsWith('site-assets/')
-    ? (import.meta.env.BASE_URL || '/')
-    : (import.meta.env.VITE_ASSET_BASE || import.meta.env.BASE_URL || '/')
-  return `${base.replace(/\/?$/, '/')}${String(path).replace(/^\/+/, '')}`
-}
 
 function answerLetters(stem) {
   return unique((stem.answer || []).map((item) => String(item)))

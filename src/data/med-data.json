@@ -860,7 +860,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-01",
         "page": 5,
-        "image": "med/lecture-pages/lecture-01-page-05.webp",
+        "image": "med/lecture-pages/lecture-01-page-05.avif",
         "title": "第1讲第5页：内科含诊断 COPD",
         "description": "本题组对应第1讲第5页讲义。"
       }
@@ -1074,7 +1074,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-01",
         "page": 7,
-        "image": "med/lecture-pages/lecture-01-page-07.webp",
+        "image": "med/lecture-pages/lecture-01-page-07.avif",
         "title": "第1讲第7页：内科含诊断 COPD",
         "description": "本题组对应第1讲第7页讲义。"
       }
@@ -1161,7 +1161,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-01",
         "page": 6,
-        "image": "med/lecture-pages/lecture-01-page-06.webp",
+        "image": "med/lecture-pages/lecture-01-page-06.avif",
         "title": "第1讲第6页：内科含诊断 COPD",
         "description": "本题组对应第1讲第6页讲义。"
       }
@@ -1258,7 +1258,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-02",
         "page": 2,
-        "image": "med/lecture-pages/lecture-02-page-02.webp",
+        "image": "med/lecture-pages/lecture-02-page-02.avif",
         "title": "第2讲第2页：内科含诊断 肺动脉高压",
         "description": "本题组对应第2讲第2页讲义。"
       }
@@ -1361,7 +1361,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-02",
         "page": 1,
-        "image": "med/lecture-pages/lecture-02-page-01.webp",
+        "image": "med/lecture-pages/lecture-02-page-01.avif",
         "title": "第2讲第1页：内科含诊断 肺动脉高压",
         "description": "本题组对应第2讲第1页讲义。"
       }
@@ -1534,7 +1534,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-03",
         "page": 2,
-        "image": "med/lecture-pages/lecture-03-page-02.webp",
+        "image": "med/lecture-pages/lecture-03-page-02.avif",
         "title": "第3讲第2页：内科 急性肺血栓栓塞症",
         "description": "本题组对应第3讲第2页讲义。"
       }
@@ -1760,7 +1760,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-03",
         "page": 3,
-        "image": "med/lecture-pages/lecture-03-page-03.webp",
+        "image": "med/lecture-pages/lecture-03-page-03.avif",
         "title": "第3讲第3页：内科 急性肺血栓栓塞症",
         "description": "本题组对应第3讲第3页讲义。"
       }
@@ -1858,7 +1858,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-03",
         "page": 3,
-        "image": "med/lecture-pages/lecture-03-page-03.webp",
+        "image": "med/lecture-pages/lecture-03-page-03.avif",
         "title": "第3讲第3页：内科 急性肺血栓栓塞症",
         "description": "本题组对应第3讲第3页讲义。"
       }
@@ -1965,7 +1965,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-04",
         "page": 1,
-        "image": "med/lecture-pages/lecture-04-page-01.webp",
+        "image": "med/lecture-pages/lecture-04-page-01.avif",
         "title": "第4讲第1页：内科 间质性肺疾病",
         "description": "本题组对应第4讲第1页讲义。"
       }
@@ -2089,7 +2089,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-04",
         "page": 3,
-        "image": "med/lecture-pages/lecture-04-page-03.webp",
+        "image": "med/lecture-pages/lecture-04-page-03.avif",
         "title": "第4讲第3页：内科 间质性肺疾病",
         "description": "本题组对应第4讲第3页讲义。"
       }
@@ -2169,7 +2169,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-04",
         "page": 2,
-        "image": "med/lecture-pages/lecture-04-page-02.webp",
+        "image": "med/lecture-pages/lecture-04-page-02.avif",
         "title": "第4讲第2页：内科 间质性肺疾病",
         "description": "本题组对应第4讲第2页讲义。"
       }
@@ -2280,7 +2280,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-04",
         "page": 3,
-        "image": "med/lecture-pages/lecture-04-page-03.webp",
+        "image": "med/lecture-pages/lecture-04-page-03.avif",
         "title": "第4讲第3页：内科 间质性肺疾病",
         "description": "本题组对应第4讲第3页讲义。"
       }
@@ -2489,7 +2489,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-05",
         "page": 2,
-        "image": "med/lecture-pages/lecture-05-page-02.webp",
+        "image": "med/lecture-pages/lecture-05-page-02.avif",
         "title": "第5讲第2页：内科含诊断 支气管扩张症",
         "description": "本题组对应第5讲第2页讲义。"
       }
@@ -2555,7 +2555,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-05",
         "page": 4,
-        "image": "med/lecture-pages/lecture-05-page-04.webp",
+        "image": "med/lecture-pages/lecture-05-page-04.avif",
         "title": "第5讲第4页：内科含诊断 支气管扩张症",
         "description": "本题组对应第5讲第4页讲义。"
       }
@@ -2621,7 +2621,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-05",
         "page": 4,
-        "image": "med/lecture-pages/lecture-05-page-04.webp",
+        "image": "med/lecture-pages/lecture-05-page-04.avif",
         "title": "第5讲第4页：内科含诊断 支气管扩张症",
         "description": "本题组对应第5讲第4页讲义。"
       }
@@ -2688,7 +2688,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-05",
         "page": 4,
-        "image": "med/lecture-pages/lecture-05-page-04.webp",
+        "image": "med/lecture-pages/lecture-05-page-04.avif",
         "title": "第5讲第4页：内科含诊断 支气管扩张症",
         "description": "本题组对应第5讲第4页讲义。"
       }
@@ -2809,7 +2809,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-07",
         "page": 1,
-        "image": "med/lecture-pages/lecture-07-page-01.webp",
+        "image": "med/lecture-pages/lecture-07-page-01.avif",
         "title": "第7讲第1页：内科含诊断 肺炎",
         "description": "本题组对应第7讲第1页讲义。"
       }
@@ -3049,7 +3049,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-07",
         "page": 2,
-        "image": "med/lecture-pages/lecture-07-page-02.webp",
+        "image": "med/lecture-pages/lecture-07-page-02.avif",
         "title": "第7讲第2页：内科含诊断 肺炎",
         "description": "本题组对应第7讲第2页讲义。"
       }
@@ -3184,7 +3184,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-07",
         "page": 5,
-        "image": "med/lecture-pages/lecture-07-page-05.webp",
+        "image": "med/lecture-pages/lecture-07-page-05.avif",
         "title": "第7讲第5页：内科含诊断 肺炎",
         "description": "本题组对应第7讲第5页讲义。"
       }
@@ -3328,7 +3328,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-07",
         "page": 7,
-        "image": "med/lecture-pages/lecture-07-page-07.webp",
+        "image": "med/lecture-pages/lecture-07-page-07.avif",
         "title": "第7讲第7页：内科含诊断 肺炎",
         "description": "本题组对应第7讲第7页讲义。"
       }
@@ -3489,7 +3489,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-07",
         "page": 7,
-        "image": "med/lecture-pages/lecture-07-page-07.webp",
+        "image": "med/lecture-pages/lecture-07-page-07.avif",
         "title": "第7讲第7页：内科含诊断 肺炎",
         "description": "本题组对应第7讲第7页讲义。"
       }
@@ -3541,7 +3541,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-08",
         "page": 3,
-        "image": "med/lecture-pages/lecture-08-page-03.webp",
+        "image": "med/lecture-pages/lecture-08-page-03.avif",
         "title": "第8讲第3页：内科含诊断 肺结核",
         "description": "本题组对应第8讲第3页讲义。"
       }
@@ -3637,7 +3637,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-08",
         "page": 3,
-        "image": "med/lecture-pages/lecture-08-page-03.webp",
+        "image": "med/lecture-pages/lecture-08-page-03.avif",
         "title": "第8讲第3页：内科含诊断 肺结核",
         "description": "本题组对应第8讲第3页讲义。"
       }
@@ -3736,7 +3736,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-08",
         "page": 4,
-        "image": "med/lecture-pages/lecture-08-page-04.webp",
+        "image": "med/lecture-pages/lecture-08-page-04.avif",
         "title": "第8讲第4页：内科含诊断 肺结核",
         "description": "本题组对应第8讲第4页讲义。"
       }
@@ -3867,7 +3867,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-08",
         "page": 4,
-        "image": "med/lecture-pages/lecture-08-page-04.webp",
+        "image": "med/lecture-pages/lecture-08-page-04.avif",
         "title": "第8讲第4页：内科含诊断 肺结核",
         "description": "本题组对应第8讲第4页讲义。"
       }
@@ -3945,7 +3945,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-08",
         "page": 4,
-        "image": "med/lecture-pages/lecture-08-page-04.webp",
+        "image": "med/lecture-pages/lecture-08-page-04.avif",
         "title": "第8讲第4页：内科含诊断 肺结核",
         "description": "本题组对应第8讲第4页讲义。"
       }
@@ -4126,7 +4126,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-08",
         "page": 5,
-        "image": "med/lecture-pages/lecture-08-page-05.webp",
+        "image": "med/lecture-pages/lecture-08-page-05.avif",
         "title": "第8讲第5页：内科含诊断 肺结核",
         "description": "本题组对应第8讲第5页讲义。"
       }
@@ -4244,7 +4244,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-09",
         "page": 4,
-        "image": "med/lecture-pages/lecture-09-page-04.webp",
+        "image": "med/lecture-pages/lecture-09-page-04.avif",
         "title": "第9讲第4页：内科含诊断 支气管哮喘",
         "description": "本题组对应第9讲第4页讲义。"
       }
@@ -4347,7 +4347,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-09",
         "page": 4,
-        "image": "med/lecture-pages/lecture-09-page-04.webp",
+        "image": "med/lecture-pages/lecture-09-page-04.avif",
         "title": "第9讲第4页：内科含诊断 支气管哮喘",
         "description": "本题组对应第9讲第4页讲义。"
       }
@@ -4482,7 +4482,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-09",
         "page": 5,
-        "image": "med/lecture-pages/lecture-09-page-05.webp",
+        "image": "med/lecture-pages/lecture-09-page-05.avif",
         "title": "第9讲第5页：内科含诊断 支气管哮喘",
         "description": "本题组对应第9讲第5页讲义。"
       }
@@ -4674,7 +4674,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-11",
         "page": 1,
-        "image": "med/lecture-pages/lecture-11-page-01.webp",
+        "image": "med/lecture-pages/lecture-11-page-01.avif",
         "title": "第11讲第1页：内科含诊断 呼吸衰竭",
         "description": "本题组对应第11讲第1页讲义。"
       }
@@ -4862,7 +4862,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-12",
         "page": 2,
-        "image": "med/lecture-pages/lecture-12-page-02.webp",
+        "image": "med/lecture-pages/lecture-12-page-02.avif",
         "title": "第12讲第2页：内科+外科 肺癌",
         "description": "本题组对应第12讲第2页讲义。"
       }
@@ -5041,7 +5041,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-12",
         "page": 2,
-        "image": "med/lecture-pages/lecture-12-page-02.webp",
+        "image": "med/lecture-pages/lecture-12-page-02.avif",
         "title": "第12讲第2页：内科+外科 肺癌",
         "description": "本题组对应第12讲第2页讲义。"
       }
@@ -5175,7 +5175,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-12",
         "page": 4,
-        "image": "med/lecture-pages/lecture-12-page-04.webp",
+        "image": "med/lecture-pages/lecture-12-page-04.avif",
         "title": "第12讲第4页：内科+外科 肺癌",
         "description": "本题组对应第12讲第4页讲义。"
       }
@@ -5351,7 +5351,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-12",
         "page": 4,
-        "image": "med/lecture-pages/lecture-12-page-04.webp",
+        "image": "med/lecture-pages/lecture-12-page-04.avif",
         "title": "第12讲第4页：内科+外科 肺癌",
         "description": "本题组对应第12讲第4页讲义。"
       }
@@ -5476,7 +5476,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 1,
-        "image": "med/lecture-pages/lecture-13-page-01.webp",
+        "image": "med/lecture-pages/lecture-13-page-01.avif",
         "title": "第13讲第1页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第1页讲义。"
       }
@@ -5667,7 +5667,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 1,
-        "image": "med/lecture-pages/lecture-13-page-01.webp",
+        "image": "med/lecture-pages/lecture-13-page-01.avif",
         "title": "第13讲第1页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第1页讲义。"
       }
@@ -5827,7 +5827,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 1,
-        "image": "med/lecture-pages/lecture-13-page-01.webp",
+        "image": "med/lecture-pages/lecture-13-page-01.avif",
         "title": "第13讲第1页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第1页讲义。"
       }
@@ -5923,7 +5923,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 2,
-        "image": "med/lecture-pages/lecture-13-page-02.webp",
+        "image": "med/lecture-pages/lecture-13-page-02.avif",
         "title": "第13讲第2页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第2页讲义。"
       }
@@ -6047,7 +6047,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 3,
-        "image": "med/lecture-pages/lecture-13-page-03.webp",
+        "image": "med/lecture-pages/lecture-13-page-03.avif",
         "title": "第13讲第3页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第3页讲义。"
       }
@@ -6185,7 +6185,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 9,
-        "image": "med/lecture-pages/lecture-13-page-09.webp",
+        "image": "med/lecture-pages/lecture-13-page-09.avif",
         "title": "第13讲第9页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第9页讲义。"
       }
@@ -6399,7 +6399,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 4,
-        "image": "med/lecture-pages/lecture-13-page-04.webp",
+        "image": "med/lecture-pages/lecture-13-page-04.avif",
         "title": "第13讲第4页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第4页讲义。"
       }
@@ -6706,7 +6706,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-13",
         "page": 10,
-        "image": "med/lecture-pages/lecture-13-page-10.webp",
+        "image": "med/lecture-pages/lecture-13-page-10.avif",
         "title": "第13讲第10页：内科含诊断+外科 胸膜疾病",
         "description": "本题组对应第13讲第10页讲义。"
       }
@@ -6900,7 +6900,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-14",
         "page": 2,
-        "image": "med/lecture-pages/lecture-14-page-02.webp",
+        "image": "med/lecture-pages/lecture-14-page-02.avif",
         "title": "第14讲第2页：内科 胃食管反流病",
         "description": "本题组对应第14讲第2页讲义。"
       }
@@ -7039,7 +7039,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-14",
         "page": 2,
-        "image": "med/lecture-pages/lecture-14-page-02.webp",
+        "image": "med/lecture-pages/lecture-14-page-02.avif",
         "title": "第14讲第2页：内科 胃食管反流病",
         "description": "本题组对应第14讲第2页讲义。"
       }
@@ -7134,7 +7134,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-14",
         "page": 2,
-        "image": "med/lecture-pages/lecture-14-page-02.webp",
+        "image": "med/lecture-pages/lecture-14-page-02.avif",
         "title": "第14讲第2页：内科 胃食管反流病",
         "description": "本题组对应第14讲第2页讲义。"
       }
@@ -7235,7 +7235,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-14",
         "page": 3,
-        "image": "med/lecture-pages/lecture-14-page-03.webp",
+        "image": "med/lecture-pages/lecture-14-page-03.avif",
         "title": "第14讲第3页：内科 胃食管反流病",
         "description": "本题组对应第14讲第3页讲义。"
       }
@@ -7359,7 +7359,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-14",
         "page": 4,
-        "image": "med/lecture-pages/lecture-14-page-04.webp",
+        "image": "med/lecture-pages/lecture-14-page-04.avif",
         "title": "第14讲第4页：内科 胃食管反流病",
         "description": "本题组对应第14讲第4页讲义。"
       }
@@ -7501,7 +7501,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-15",
         "page": 1,
-        "image": "med/lecture-pages/lecture-15-page-01.webp",
+        "image": "med/lecture-pages/lecture-15-page-01.avif",
         "title": "第15讲第1页：内科含诊断 胃炎（含胃酸小结 & Hp小结）",
         "description": "本题组对应第15讲第1页讲义。"
       }
@@ -7614,7 +7614,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-15",
         "page": 2,
-        "image": "med/lecture-pages/lecture-15-page-02.webp",
+        "image": "med/lecture-pages/lecture-15-page-02.avif",
         "title": "第15讲第2页：内科含诊断 胃炎（含胃酸小结 & Hp小结）",
         "description": "本题组对应第15讲第2页讲义。"
       }
@@ -7713,7 +7713,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 1,
-        "image": "med/lecture-pages/lecture-16-page-01.webp",
+        "image": "med/lecture-pages/lecture-16-page-01.avif",
         "title": "第16讲第1页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第1页讲义。"
       }
@@ -7842,7 +7842,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 2,
-        "image": "med/lecture-pages/lecture-16-page-02.webp",
+        "image": "med/lecture-pages/lecture-16-page-02.avif",
         "title": "第16讲第2页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第2页讲义。"
       }
@@ -7941,7 +7941,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 2,
-        "image": "med/lecture-pages/lecture-16-page-02.webp",
+        "image": "med/lecture-pages/lecture-16-page-02.avif",
         "title": "第16讲第2页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第2页讲义。"
       }
@@ -8228,7 +8228,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 3,
-        "image": "med/lecture-pages/lecture-16-page-03.webp",
+        "image": "med/lecture-pages/lecture-16-page-03.avif",
         "title": "第16讲第3页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第3页讲义。"
       },
@@ -8310,7 +8310,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 5,
-        "image": "med/lecture-pages/lecture-16-page-05.webp",
+        "image": "med/lecture-pages/lecture-16-page-05.avif",
         "title": "第16讲第5页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第5页讲义。"
       }
@@ -8413,7 +8413,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 5,
-        "image": "med/lecture-pages/lecture-16-page-05.webp",
+        "image": "med/lecture-pages/lecture-16-page-05.avif",
         "title": "第16讲第5页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第5页讲义。"
       }
@@ -8518,7 +8518,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 6,
-        "image": "med/lecture-pages/lecture-16-page-06.webp",
+        "image": "med/lecture-pages/lecture-16-page-06.avif",
         "title": "第16讲第6页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第6页讲义。"
       }
@@ -8599,7 +8599,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 6,
-        "image": "med/lecture-pages/lecture-16-page-06.webp",
+        "image": "med/lecture-pages/lecture-16-page-06.avif",
         "title": "第16讲第6页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第6页讲义。"
       }
@@ -8674,7 +8674,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 6,
-        "image": "med/lecture-pages/lecture-16-page-06.webp",
+        "image": "med/lecture-pages/lecture-16-page-06.avif",
         "title": "第16讲第6页：胃大部切除术后梗阻",
         "description": "本题组对应第16讲第6页呕吐物中食物与胆汁的鉴别表。"
       }
@@ -8853,7 +8853,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-16",
         "page": 7,
-        "image": "med/lecture-pages/lecture-16-page-07.webp",
+        "image": "med/lecture-pages/lecture-16-page-07.avif",
         "title": "第16讲第7页：内科含诊断+外科 消化性溃疡 & 消化道出血",
         "description": "本题组对应第16讲第7页讲义。"
       }
@@ -9065,7 +9065,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-18",
         "page": 2,
-        "image": "med/lecture-pages/lecture-18-page-02.webp",
+        "image": "med/lecture-pages/lecture-18-page-02.avif",
         "title": "第18讲第2页：内科 炎症性肠病",
         "description": "本题组对应第18讲第2页讲义。"
       },
@@ -9199,7 +9199,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-18",
         "page": 3,
-        "image": "med/lecture-pages/lecture-18-page-03.webp",
+        "image": "med/lecture-pages/lecture-18-page-03.avif",
         "title": "第18讲第3页：内科 炎症性肠病",
         "description": "本题组对应第18讲第3页讲义。"
       }
@@ -9339,7 +9339,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-18",
         "page": 3,
-        "image": "med/lecture-pages/lecture-18-page-03.webp",
+        "image": "med/lecture-pages/lecture-18-page-03.avif",
         "title": "第18讲第3页：内科 炎症性肠病",
         "description": "本题组对应第18讲第3页讲义。"
       }
@@ -9446,7 +9446,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-18",
         "page": 4,
-        "image": "med/lecture-pages/lecture-18-page-04.webp",
+        "image": "med/lecture-pages/lecture-18-page-04.avif",
         "title": "第18讲第4页：内科 炎症性肠病",
         "description": "本题组对应第18讲第4页讲义。"
       }
@@ -9526,7 +9526,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-18",
         "page": 4,
-        "image": "med/lecture-pages/lecture-18-page-04.webp",
+        "image": "med/lecture-pages/lecture-18-page-04.avif",
         "title": "第18讲第4页：内科 炎症性肠病",
         "description": "本题组对应第18讲第4页“克罗恩病的治疗”。"
       }
@@ -9760,7 +9760,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-18",
         "page": 5,
-        "image": "med/lecture-pages/lecture-18-page-05.webp",
+        "image": "med/lecture-pages/lecture-18-page-05.avif",
         "title": "第18讲第5页：肠结核、克罗恩病与溃疡性结肠炎鉴别",
         "description": "本题组对应第18讲第4–5页鉴别表，此处展示第5页。"
       }
@@ -9871,7 +9871,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-18",
         "page": 5,
-        "image": "med/lecture-pages/lecture-18-page-05.webp",
+        "image": "med/lecture-pages/lecture-18-page-05.avif",
         "title": "第18讲第5页：内科 炎症性肠病",
         "description": "本题组对应第18讲第5页讲义。"
       }
@@ -10133,7 +10133,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-19",
         "page": 1,
-        "image": "med/lecture-pages/lecture-19-page-01.webp",
+        "image": "med/lecture-pages/lecture-19-page-01.avif",
         "title": "第19讲第1页：内科 肠易激综合征",
         "description": "本题组对应第19讲第1页讲义。"
       }
@@ -10458,7 +10458,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-20",
         "page": 2,
-        "image": "med/lecture-pages/lecture-20-page-02.webp",
+        "image": "med/lecture-pages/lecture-20-page-02.avif",
         "title": "第20讲第2页：内科 肝性脑病",
         "description": "本题组对应第20讲第2页讲义。"
       }
@@ -10521,7 +10521,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-21",
         "page": 1,
-        "image": "med/lecture-pages/lecture-21-page-01.webp",
+        "image": "med/lecture-pages/lecture-21-page-01.avif",
         "title": "第21讲第1页：内科+外科 原发性肝癌",
         "description": "本题组对应第21讲第1页讲义。"
       }
@@ -10582,7 +10582,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-21",
         "page": 1,
-        "image": "med/lecture-pages/lecture-21-page-01.webp",
+        "image": "med/lecture-pages/lecture-21-page-01.avif",
         "title": "第21讲第1页：内科+外科 原发性肝癌",
         "description": "本题组对应第21讲第1页讲义。"
       }
@@ -10718,7 +10718,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-21",
         "page": 3,
-        "image": "med/lecture-pages/lecture-21-page-03.webp",
+        "image": "med/lecture-pages/lecture-21-page-03.avif",
         "title": "第21讲第3页：内科+外科 原发性肝癌",
         "description": "本题组对应第21讲第3页讲义。"
       }
@@ -10830,7 +10830,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-21",
         "page": 2,
-        "image": "med/lecture-pages/lecture-21-page-02.jpg",
+        "image": "med/lecture-pages/lecture-21-page-02-jpg.avif",
         "title": "第21讲第2页：内科+外科 原发性肝癌",
         "description": "本题组对应第21讲第2页讲义。"
       }
@@ -10942,7 +10942,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 2,
-        "image": "med/lecture-pages/lecture-22-page-02.jpg",
+        "image": "med/lecture-pages/lecture-22-page-02.avif",
         "title": "第22讲第2页：内科含诊断 肝硬化",
         "description": "本题组对应第22讲第2页讲义。"
       }
@@ -11014,7 +11014,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 4,
-        "image": "med/lecture-pages/lecture-22-page-04.webp",
+        "image": "med/lecture-pages/lecture-22-page-04.avif",
         "title": "第22讲第4页：内科含诊断 肝硬化",
         "description": "本题组对应第22讲第4页讲义。"
       }
@@ -11080,7 +11080,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 3,
-        "image": "med/lecture-pages/lecture-22-page-03.webp",
+        "image": "med/lecture-pages/lecture-22-page-03.avif",
         "title": "第22讲第3页：内科含诊断 肝硬化",
         "description": "本题组对应第22讲第3页讲义。"
       }
@@ -11164,7 +11164,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 4,
-        "image": "med/lecture-pages/lecture-22-page-04.webp",
+        "image": "med/lecture-pages/lecture-22-page-04.avif",
         "title": "第22讲第4页：内科含诊断 肝硬化",
         "description": "本题组对应第22讲第4页讲义。"
       }
@@ -11334,7 +11334,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 2,
-        "image": "med/lecture-pages/lecture-22-page-02.jpg",
+        "image": "med/lecture-pages/lecture-22-page-02.avif",
         "title": "第22讲第2页：肝功能不全与门脉高压表现",
         "description": "本题组对应第22讲第2页讲义。"
       }
@@ -11410,7 +11410,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 4,
-        "image": "med/lecture-pages/lecture-22-page-04.webp",
+        "image": "med/lecture-pages/lecture-22-page-04.avif",
         "title": "第22讲第4页：腹水与巨大卵巢囊肿叩诊鉴别",
         "description": "本题组对应第22讲第4页讲义。"
       }
@@ -11522,7 +11522,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 6,
-        "image": "med/lecture-pages/lecture-22-page-06.webp",
+        "image": "med/lecture-pages/lecture-22-page-06.avif",
         "title": "第22讲第6页：肝硬化并发消化道出血",
         "description": "本题组对应第22讲第6页讲义。"
       }
@@ -11588,7 +11588,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-17",
         "page": 3,
-        "image": "med/lecture-pages/lecture-17-page-03.webp",
+        "image": "med/lecture-pages/lecture-17-page-03.avif",
         "title": "第17讲第3页：内科 肠结核 & 结核性腹膜炎",
         "description": "本题组对应第17讲第3页讲义。"
       }
@@ -11665,7 +11665,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-22",
         "page": 7,
-        "image": "med/lecture-pages/lecture-22-page-07.webp",
+        "image": "med/lecture-pages/lecture-22-page-07.avif",
         "title": "第22讲第7页：内科含诊断 肝硬化",
         "description": "本题组对应第22讲第7页讲义。"
       }
@@ -11764,7 +11764,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-23",
         "page": 2,
-        "image": "med/lecture-pages/lecture-23-page-02.webp",
+        "image": "med/lecture-pages/lecture-23-page-02.avif",
         "title": "第23讲第2页：内科+外科 胰腺炎",
         "description": "本题组对应第23讲第2页讲义。"
       }
@@ -11865,7 +11865,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-23",
         "page": 4,
-        "image": "med/lecture-pages/lecture-23-page-04.webp",
+        "image": "med/lecture-pages/lecture-23-page-04.avif",
         "title": "第23讲第4页：内科+外科 胰腺炎",
         "description": "本题组对应第23讲第4页讲义。"
       }
@@ -11997,7 +11997,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-23",
         "page": 5,
-        "image": "med/lecture-pages/lecture-23-page-05.webp",
+        "image": "med/lecture-pages/lecture-23-page-05.avif",
         "title": "第23讲第5页：内科+外科 胰腺炎",
         "description": "本题组对应第23讲第5页讲义。"
       }
@@ -12224,7 +12224,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-24",
         "page": 1,
-        "image": "med/lecture-pages/lecture-24-page-01.webp",
+        "image": "med/lecture-pages/lecture-24-page-01.avif",
         "title": "第24讲第1页：内科含诊断 泌尿系统总论",
         "description": "对应第24讲第1页讲义。"
       }
@@ -12336,7 +12336,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-24",
         "page": 2,
-        "image": "med/lecture-pages/lecture-24-page-02.webp",
+        "image": "med/lecture-pages/lecture-24-page-02.avif",
         "title": "第24讲第2页：内科含诊断 泌尿系统总论",
         "description": "对应第24讲第2页讲义。"
       }
@@ -12416,7 +12416,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-25",
         "page": 1,
-        "image": "med/lecture-pages/lecture-25-page-01.webp",
+        "image": "med/lecture-pages/lecture-25-page-01.avif",
         "title": "第25讲第1页：内科 尿路感染",
         "description": "对应第25讲第1页讲义。"
       }
@@ -12609,7 +12609,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-25",
         "page": 2,
-        "image": "med/lecture-pages/lecture-25-page-02.webp",
+        "image": "med/lecture-pages/lecture-25-page-02.avif",
         "title": "第25讲第2页：内科 尿路感染",
         "description": "对应第25讲第2页讲义。"
       }
@@ -12675,7 +12675,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-25",
         "page": 3,
-        "image": "med/lecture-pages/lecture-25-page-03.webp",
+        "image": "med/lecture-pages/lecture-25-page-03.avif",
         "title": "第25讲第3页：内科 尿路感染",
         "description": "对应第25讲第3页讲义。"
       }
@@ -12831,7 +12831,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-26",
         "page": 1,
-        "image": "med/lecture-pages/lecture-26-page-01.webp",
+        "image": "med/lecture-pages/lecture-26-page-01.avif",
         "title": "第26讲第1页：内科 肾衰竭",
         "description": "对应第26讲第1页讲义。"
       }
@@ -12967,7 +12967,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-26",
         "page": 1,
-        "image": "med/lecture-pages/lecture-26-page-01.webp",
+        "image": "med/lecture-pages/lecture-26-page-01.avif",
         "title": "第26讲第1页：内科 肾衰竭",
         "description": "对应第26讲第1页讲义。"
       }
@@ -13111,7 +13111,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-26",
         "page": 2,
-        "image": "med/lecture-pages/lecture-26-page-02.webp",
+        "image": "med/lecture-pages/lecture-26-page-02.avif",
         "title": "第26讲第2页：内科 肾衰竭",
         "description": "对应第26讲第2页讲义。"
       }
@@ -13219,7 +13219,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-26",
         "page": 2,
-        "image": "med/lecture-pages/lecture-26-page-02.webp",
+        "image": "med/lecture-pages/lecture-26-page-02.avif",
         "title": "第26讲第2页：内科 肾衰竭",
         "description": "对应第26讲第2页讲义。"
       }
@@ -13341,7 +13341,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-26",
         "page": 2,
-        "image": "med/lecture-pages/lecture-26-page-02.webp",
+        "image": "med/lecture-pages/lecture-26-page-02.avif",
         "title": "第26讲第2页：内科 肾衰竭",
         "description": "对应第26讲第2页讲义。"
       }
@@ -13499,7 +13499,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-26",
         "page": 3,
-        "image": "med/lecture-pages/lecture-26-page-03.webp",
+        "image": "med/lecture-pages/lecture-26-page-03.avif",
         "title": "第26讲第3页：内科 肾衰竭",
         "description": "对应第26讲第3页讲义。"
       }
@@ -13677,7 +13677,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 1,
-        "image": "med/lecture-pages/lecture-27-page-01.webp",
+        "image": "med/lecture-pages/lecture-27-page-01.avif",
         "title": "第27讲第1页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第1页讲义。"
       }
@@ -13806,7 +13806,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 3,
-        "image": "med/lecture-pages/lecture-27-page-03.webp",
+        "image": "med/lecture-pages/lecture-27-page-03.avif",
         "title": "第27讲第3页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第3页讲义。"
       }
@@ -13894,7 +13894,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 3,
-        "image": "med/lecture-pages/lecture-27-page-03.webp",
+        "image": "med/lecture-pages/lecture-27-page-03.avif",
         "title": "第27讲第3页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第3页讲义。"
       }
@@ -14000,7 +14000,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 3,
-        "image": "med/lecture-pages/lecture-27-page-03.webp",
+        "image": "med/lecture-pages/lecture-27-page-03.avif",
         "title": "第27讲第3页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第3页讲义。"
       }
@@ -14387,7 +14387,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 12,
-        "image": "med/lecture-pages/lecture-27-page-12.webp",
+        "image": "med/lecture-pages/lecture-27-page-12.avif",
         "title": "第27讲第12页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第12页讲义。"
       }
@@ -14574,7 +14574,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 12,
-        "image": "med/lecture-pages/lecture-27-page-12.webp",
+        "image": "med/lecture-pages/lecture-27-page-12.avif",
         "title": "第27讲第12页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第12页讲义。"
       }
@@ -14696,7 +14696,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 10,
-        "image": "med/lecture-pages/lecture-27-page-10.webp",
+        "image": "med/lecture-pages/lecture-27-page-10.avif",
         "title": "第27讲第10页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第10页讲义。"
       }
@@ -14796,7 +14796,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-27",
         "page": 11,
-        "image": "med/lecture-pages/lecture-27-page-11.webp",
+        "image": "med/lecture-pages/lecture-27-page-11.avif",
         "title": "第27讲第11页：内科含诊断+病理 原发性肾小球疾病",
         "description": "对应第27讲第11页讲义。"
       }
@@ -14848,7 +14848,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-28",
         "page": 1,
-        "image": "med/lecture-pages/lecture-28-page-01.webp",
+        "image": "med/lecture-pages/lecture-28-page-01.avif",
         "title": "第28讲第1页：内科含诊断 缺铁性贫血（含贫血概述）",
         "description": "对应第28讲第1页讲义。"
       }
@@ -14912,7 +14912,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-28",
         "page": 1,
-        "image": "med/lecture-pages/lecture-28-page-01.webp",
+        "image": "med/lecture-pages/lecture-28-page-01.avif",
         "title": "第28讲第1页：内科含诊断 缺铁性贫血（含贫血概述）",
         "description": "对应第28讲第1页讲义。"
       }
@@ -15041,7 +15041,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-28",
         "page": 1,
-        "image": "med/lecture-pages/lecture-28-page-01.webp",
+        "image": "med/lecture-pages/lecture-28-page-01.avif",
         "title": "第28讲第1页：内科含诊断 缺铁性贫血（含贫血概述）",
         "description": "对应第28讲第1页讲义。"
       }
@@ -15126,7 +15126,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-28",
         "page": 2,
-        "image": "med/lecture-pages/lecture-28-page-02.webp",
+        "image": "med/lecture-pages/lecture-28-page-02.avif",
         "title": "第28讲第2页：内科含诊断 缺铁性贫血（含贫血概述）",
         "description": "对应第28讲第2页讲义。"
       }
@@ -15276,7 +15276,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-28",
         "page": 3,
-        "image": "med/lecture-pages/lecture-28-page-03.webp",
+        "image": "med/lecture-pages/lecture-28-page-03.avif",
         "title": "第28讲第3页：内科含诊断 缺铁性贫血（含贫血概述）",
         "description": "对应第28讲第3页讲义。"
       }
@@ -15473,7 +15473,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-28",
         "page": 2,
-        "image": "med/lecture-pages/lecture-28-page-02.webp",
+        "image": "med/lecture-pages/lecture-28-page-02.avif",
         "title": "第28讲第2页：内科含诊断 缺铁性贫血（含贫血概述）",
         "description": "对应第28讲第2页讲义。"
       }
@@ -15684,7 +15684,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-28",
         "page": 4,
-        "image": "med/lecture-pages/lecture-28-page-04.webp",
+        "image": "med/lecture-pages/lecture-28-page-04.avif",
         "title": "第28讲第4页：内科含诊断 缺铁性贫血（含贫血概述）",
         "description": "对应第28讲第4页讲义。"
       }
@@ -15796,7 +15796,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-29",
         "page": 1,
-        "image": "med/lecture-pages/lecture-29-page-01.webp",
+        "image": "med/lecture-pages/lecture-29-page-01.avif",
         "title": "第29讲第1页：内科含诊断 再生障碍性贫血",
         "description": "对应第29讲第1页讲义。"
       }
@@ -15904,7 +15904,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-30",
         "page": 2,
-        "image": "med/lecture-pages/lecture-30-page-02.webp",
+        "image": "med/lecture-pages/lecture-30-page-02.avif",
         "title": "第30讲第2页：内科含诊断 溶血性贫血",
         "description": "对应第30讲第2页讲义。"
       }
@@ -15995,7 +15995,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-30",
         "page": 2,
-        "image": "med/lecture-pages/lecture-30-page-02.webp",
+        "image": "med/lecture-pages/lecture-30-page-02.avif",
         "title": "第30讲第2页：内科含诊断 溶血性贫血",
         "description": "对应第30讲第2页讲义。"
       }
@@ -16101,7 +16101,7 @@
           3
         ],
         "pageLabel": "第2–3页",
-        "image": "med/lecture-pages/lecture-30-pages-02-03.webp",
+        "image": "med/lecture-pages/lecture-30-pages-02-03.avif",
         "title": "第30讲第2–3页：溶血性贫血检查",
         "description": "第2页为检查分类和红细胞破坏指标，第3页补充溶血性黄疸。"
       }
@@ -16208,7 +16208,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-30",
         "page": 4,
-        "image": "med/lecture-pages/lecture-30-page-04.webp",
+        "image": "med/lecture-pages/lecture-30-page-04.avif",
         "title": "第30讲第4页：内科含诊断 溶血性贫血",
         "description": "对应第30讲第4页讲义。"
       }
@@ -16422,7 +16422,7 @@
           5
         ],
         "pageLabel": "第4–5页",
-        "image": "med/lecture-pages/lecture-30-pages-04-05.webp",
+        "image": "med/lecture-pages/lecture-30-pages-04-05.avif",
         "title": "第30讲第4–5页：溶血性贫血类型与汇总表",
         "description": "第4页为各类溶贫检查与治疗，第5页为六种溶贫的对照汇总表。"
       }
@@ -16498,7 +16498,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-31",
         "page": 1,
-        "image": "med/lecture-pages/lecture-31-page-01.webp",
+        "image": "med/lecture-pages/lecture-31-page-01.avif",
         "title": "第31讲第1页：内科含诊断 出血性疾病",
         "description": "对应第31讲第1页讲义。"
       }
@@ -16692,7 +16692,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-31",
         "page": 2,
-        "image": "med/lecture-pages/lecture-31-page-02.webp",
+        "image": "med/lecture-pages/lecture-31-page-02.avif",
         "title": "第31讲第2页：内科含诊断 出血性疾病",
         "description": "对应第31讲第2页讲义。"
       }
@@ -16842,7 +16842,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-31",
         "page": 2,
-        "image": "med/lecture-pages/lecture-31-page-02.webp",
+        "image": "med/lecture-pages/lecture-31-page-02.avif",
         "title": "第31讲第2页：内科含诊断 出血性疾病",
         "description": "对应第31讲第2页讲义。"
       }
@@ -16918,7 +16918,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-31",
         "page": 2,
-        "image": "med/lecture-pages/lecture-31-page-02.webp",
+        "image": "med/lecture-pages/lecture-31-page-02.avif",
         "title": "第31讲第2页：内科含诊断 出血性疾病",
         "description": "对应第31讲第2页讲义。"
       }
@@ -17107,7 +17107,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-31",
         "page": 2,
-        "image": "med/lecture-pages/lecture-31-page-02.webp",
+        "image": "med/lecture-pages/lecture-31-page-02.avif",
         "title": "第31讲第2页：内科含诊断 出血性疾病",
         "description": "对应第31讲第2页讲义。"
       }
@@ -17227,7 +17227,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-31",
         "page": 3,
-        "image": "med/lecture-pages/lecture-31-page-03.webp",
+        "image": "med/lecture-pages/lecture-31-page-03.avif",
         "title": "第31讲第3页：内科含诊断 出血性疾病",
         "description": "对应第31讲第3页讲义。"
       }
@@ -17363,7 +17363,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-31",
         "page": 3,
-        "image": "med/lecture-pages/lecture-31-page-03.webp",
+        "image": "med/lecture-pages/lecture-31-page-03.avif",
         "title": "第31讲第3页：内科含诊断 出血性疾病",
         "description": "对应第31讲第3页讲义。"
       }
@@ -17554,7 +17554,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-32",
         "page": 1,
-        "image": "med/lecture-pages/lecture-32-page-01.webp",
+        "image": "med/lecture-pages/lecture-32-page-01.avif",
         "title": "第32讲第1页：内科 骨髓瘤",
         "description": "对应第32讲第1页讲义。"
       }
@@ -17680,7 +17680,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-32",
         "page": 2,
-        "image": "med/lecture-pages/lecture-32-page-02.webp",
+        "image": "med/lecture-pages/lecture-32-page-02.avif",
         "title": "第32讲第2页：内科 骨髓瘤",
         "description": "对应第32讲第2页讲义。"
       }
@@ -17796,7 +17796,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-32",
         "page": 2,
-        "image": "med/lecture-pages/lecture-32-page-02.webp",
+        "image": "med/lecture-pages/lecture-32-page-02.avif",
         "title": "第32讲第2页：内科 骨髓瘤",
         "description": "对应第32讲第2页讲义。"
       },
@@ -17868,7 +17868,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-33",
         "page": 1,
-        "image": "med/lecture-pages/lecture-33-page-01.webp",
+        "image": "med/lecture-pages/lecture-33-page-01.avif",
         "title": "第33讲第1页：内科 MDS",
         "description": "对应第33讲第1页讲义。"
       }
@@ -17990,7 +17990,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-33",
         "page": 1,
-        "image": "med/lecture-pages/lecture-33-page-01.webp",
+        "image": "med/lecture-pages/lecture-33-page-01.avif",
         "title": "第33讲第1页：内科 MDS",
         "description": "对应第33讲第1页讲义。"
       }
@@ -18080,7 +18080,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-33",
         "page": 1,
-        "image": "med/lecture-pages/lecture-33-page-01.webp",
+        "image": "med/lecture-pages/lecture-33-page-01.avif",
         "title": "第33讲第1页：内科 MDS",
         "description": "对应第33讲第1页讲义。"
       }
@@ -18184,7 +18184,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-33",
         "page": 2,
-        "image": "med/lecture-pages/lecture-33-page-02.webp",
+        "image": "med/lecture-pages/lecture-33-page-02.avif",
         "title": "第33讲第2页：内科 MDS",
         "description": "对应第33讲第2页讲义。"
       }
@@ -18282,7 +18282,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-33",
         "page": 3,
-        "image": "med/lecture-pages/lecture-33-page-03.webp",
+        "image": "med/lecture-pages/lecture-33-page-03.avif",
         "title": "第33讲第3页：内科 MDS",
         "description": "对应第33讲第3页讲义。"
       },
@@ -18409,7 +18409,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-33",
         "page": 3,
-        "image": "med/lecture-pages/lecture-33-page-03.webp",
+        "image": "med/lecture-pages/lecture-33-page-03.avif",
         "title": "第33讲第3页：内科 MDS",
         "description": "对应第33讲第3页讲义。"
       }
@@ -18461,7 +18461,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 1,
-        "image": "med/lecture-pages/lecture-34-page-01.webp",
+        "image": "med/lecture-pages/lecture-34-page-01.avif",
         "title": "第34讲第1页：内科含诊断 白血病",
         "description": "对应第34讲第1页讲义。"
       }
@@ -18527,7 +18527,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 2,
-        "image": "med/lecture-pages/lecture-34-page-02.webp",
+        "image": "med/lecture-pages/lecture-34-page-02.avif",
         "title": "第34讲第2页：内科含诊断 白血病",
         "description": "对应第34讲第2页讲义。"
       }
@@ -18663,7 +18663,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 2,
-        "image": "med/lecture-pages/lecture-34-page-02.webp",
+        "image": "med/lecture-pages/lecture-34-page-02.avif",
         "title": "第34讲第2页：内科含诊断 白血病",
         "description": "对应第34讲第2页讲义。"
       }
@@ -18790,7 +18790,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 2,
-        "image": "med/lecture-pages/lecture-34-page-02.webp",
+        "image": "med/lecture-pages/lecture-34-page-02.avif",
         "title": "第34讲第2页：内科含诊断 白血病",
         "description": "对应第34讲第2页讲义。"
       }
@@ -18905,7 +18905,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 2,
-        "image": "med/lecture-pages/lecture-34-page-02.webp",
+        "image": "med/lecture-pages/lecture-34-page-02.avif",
         "title": "第34讲第2页：内科含诊断 白血病",
         "description": "对应第34讲第2页讲义。"
       }
@@ -19052,7 +19052,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 3,
-        "image": "med/lecture-pages/lecture-34-page-03.webp",
+        "image": "med/lecture-pages/lecture-34-page-03.avif",
         "title": "第34讲第3页：内科含诊断 白血病",
         "description": "对应第34讲第3页讲义。"
       }
@@ -19143,7 +19143,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 4,
-        "image": "med/lecture-pages/lecture-34-page-04.webp",
+        "image": "med/lecture-pages/lecture-34-page-04.avif",
         "title": "第34讲第4页：内科含诊断 白血病",
         "description": "对应第34讲第4页讲义。"
       }
@@ -19277,7 +19277,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 5,
-        "image": "med/lecture-pages/lecture-34-page-05.webp",
+        "image": "med/lecture-pages/lecture-34-page-05.avif",
         "title": "第34讲第5页：内科含诊断 白血病",
         "description": "对应第34讲第5页讲义。"
       }
@@ -19367,7 +19367,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 5,
-        "image": "med/lecture-pages/lecture-34-page-05.webp",
+        "image": "med/lecture-pages/lecture-34-page-05.avif",
         "title": "第34讲第5页：内科含诊断 白血病",
         "description": "对应第34讲第5页讲义。"
       }
@@ -19571,7 +19571,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 5,
-        "image": "med/lecture-pages/lecture-34-page-05.webp",
+        "image": "med/lecture-pages/lecture-34-page-05.avif",
         "title": "第34讲第5页：内科含诊断 白血病",
         "description": "对应第34讲第5页讲义。"
       }
@@ -19703,7 +19703,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 6,
-        "image": "med/lecture-pages/lecture-34-page-06.webp",
+        "image": "med/lecture-pages/lecture-34-page-06.avif",
         "title": "第34讲第6页：内科含诊断 白血病",
         "description": "对应第34讲第6页讲义。"
       }
@@ -19863,7 +19863,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 6,
-        "image": "med/lecture-pages/lecture-34-page-06.webp",
+        "image": "med/lecture-pages/lecture-34-page-06.avif",
         "title": "第34讲第6页：内科含诊断 白血病",
         "description": "对应第34讲第6页讲义。"
       }
@@ -19999,7 +19999,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-34",
         "page": 6,
-        "image": "med/lecture-pages/lecture-34-page-06.webp",
+        "image": "med/lecture-pages/lecture-34-page-06.avif",
         "title": "第34讲第6页：内科含诊断 白血病",
         "description": "对应第34讲第6页讲义。"
       }
@@ -20091,7 +20091,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 1,
-        "image": "med/lecture-pages/lecture-35-page-01.webp",
+        "image": "med/lecture-pages/lecture-35-page-01.avif",
         "title": "第35讲第1页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第1页讲义。"
       }
@@ -20179,7 +20179,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 1,
-        "image": "med/lecture-pages/lecture-35-page-01.webp",
+        "image": "med/lecture-pages/lecture-35-page-01.avif",
         "title": "第35讲第1页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第1页讲义。"
       }
@@ -20383,7 +20383,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 4,
-        "image": "med/lecture-pages/lecture-35-page-04.webp",
+        "image": "med/lecture-pages/lecture-35-page-04.avif",
         "title": "第35讲第4页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第4页讲义。"
       }
@@ -20594,7 +20594,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 3,
-        "image": "med/lecture-pages/lecture-35-page-03.webp",
+        "image": "med/lecture-pages/lecture-35-page-03.avif",
         "title": "第35讲第3页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第3页讲义。"
       }
@@ -20853,7 +20853,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 3,
-        "image": "med/lecture-pages/lecture-35-page-03.webp",
+        "image": "med/lecture-pages/lecture-35-page-03.avif",
         "title": "第35讲第3页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第3页讲义。"
       }
@@ -20925,7 +20925,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 3,
-        "image": "med/lecture-pages/lecture-35-page-03.webp",
+        "image": "med/lecture-pages/lecture-35-page-03.avif",
         "title": "第35讲第3页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第3页讲义。"
       }
@@ -21025,7 +21025,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 5,
-        "image": "med/lecture-pages/lecture-35-page-05.webp",
+        "image": "med/lecture-pages/lecture-35-page-05.avif",
         "title": "第35讲第5页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第5页讲义。"
       }
@@ -21105,7 +21105,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 5,
-        "image": "med/lecture-pages/lecture-35-page-05.webp",
+        "image": "med/lecture-pages/lecture-35-page-05.avif",
         "title": "第35讲第5页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第5页讲义。"
       }
@@ -21175,7 +21175,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 5,
-        "image": "med/lecture-pages/lecture-35-page-05.webp",
+        "image": "med/lecture-pages/lecture-35-page-05.avif",
         "title": "第35讲第5页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第5页讲义。"
       }
@@ -21306,7 +21306,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 5,
-        "image": "med/lecture-pages/lecture-35-page-05.webp",
+        "image": "med/lecture-pages/lecture-35-page-05.avif",
         "title": "第35讲第5页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第5页讲义。"
       }
@@ -21661,7 +21661,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-35",
         "page": 6,
-        "image": "med/lecture-pages/lecture-35-page-06.webp",
+        "image": "med/lecture-pages/lecture-35-page-06.avif",
         "title": "第35讲第6页：内科含诊断+病理 淋巴瘤",
         "description": "对应第35讲第6页讲义。"
       }
@@ -21776,7 +21776,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-36",
         "page": 1,
-        "image": "med/lecture-pages/lecture-36-page-01.webp",
+        "image": "med/lecture-pages/lecture-36-page-01.avif",
         "title": "第36讲第1页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第1页讲义。"
       }
@@ -21856,7 +21856,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-36",
         "page": 2,
-        "image": "med/lecture-pages/lecture-36-page-02.webp",
+        "image": "med/lecture-pages/lecture-36-page-02.avif",
         "title": "第36讲第2页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第2页讲义。"
       }
@@ -21978,7 +21978,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-36",
         "page": 3,
-        "image": "med/lecture-pages/lecture-36-page-03.webp",
+        "image": "med/lecture-pages/lecture-36-page-03.avif",
         "title": "第36讲第3页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第3页讲义。"
       }
@@ -22067,7 +22067,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-36",
         "page": 3,
-        "image": "med/lecture-pages/lecture-36-page-03.webp",
+        "image": "med/lecture-pages/lecture-36-page-03.avif",
         "title": "第36讲第3页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第3页讲义。"
       }
@@ -22174,7 +22174,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-36",
         "page": 3,
-        "image": "med/lecture-pages/lecture-36-page-03.webp",
+        "image": "med/lecture-pages/lecture-36-page-03.avif",
         "title": "第36讲第3页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第3页讲义。"
       }
@@ -22240,7 +22240,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-36",
         "page": 3,
-        "image": "med/lecture-pages/lecture-36-page-03.webp",
+        "image": "med/lecture-pages/lecture-36-page-03.avif",
         "title": "第36讲第3页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第3页讲义。"
       }
@@ -22366,7 +22366,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-36",
         "page": 5,
-        "image": "med/lecture-pages/lecture-36-page-05.webp",
+        "image": "med/lecture-pages/lecture-36-page-05.avif",
         "title": "第36讲第5页：内科含诊断 Graves病",
         "description": "本题组对应第36讲第5页讲义。"
       }
@@ -22444,7 +22444,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-37",
         "page": 1,
-        "image": "med/lecture-pages/lecture-37-page-01.webp",
+        "image": "med/lecture-pages/lecture-37-page-01.avif",
         "title": "第37讲第1页：内科 甲减",
         "description": "本题组对应第37讲第1页讲义。"
       }
@@ -22591,7 +22591,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-41",
         "page": 1,
-        "image": "med/lecture-pages/lecture-41-page-01.webp",
+        "image": "med/lecture-pages/lecture-41-page-01.avif",
         "title": "第41讲第1页：内科 嗜铬细胞瘤",
         "description": "本题组对应第41讲第1页讲义。"
       }
@@ -22685,7 +22685,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-40",
         "page": 1,
-        "image": "med/lecture-pages/lecture-40-page-01.webp",
+        "image": "med/lecture-pages/lecture-40-page-01.avif",
         "title": "第40讲第1页：内科 库欣综合征",
         "description": "本题组对应第40讲第1页讲义。"
       }
@@ -22795,7 +22795,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-40",
         "page": 1,
-        "image": "med/lecture-pages/lecture-40-page-01.webp",
+        "image": "med/lecture-pages/lecture-40-page-01.avif",
         "title": "第40讲第1页：内科 库欣综合征",
         "description": "本题组对应第40讲第1页讲义。"
       }
@@ -22847,7 +22847,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-40",
         "page": 2,
-        "image": "med/lecture-pages/lecture-40-page-02.webp",
+        "image": "med/lecture-pages/lecture-40-page-02.avif",
         "title": "第40讲第2页：内科 库欣综合征",
         "description": "本题组对应第40讲第2页讲义。"
       }
@@ -22989,7 +22989,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-40",
         "page": 2,
-        "image": "med/lecture-pages/lecture-40-page-02.webp",
+        "image": "med/lecture-pages/lecture-40-page-02.avif",
         "title": "第40讲第2页：内科 库欣综合征",
         "description": "本题组对应第40讲第2页讲义。"
       }
@@ -23065,7 +23065,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-40",
         "page": 2,
-        "image": "med/lecture-pages/lecture-40-page-02.webp",
+        "image": "med/lecture-pages/lecture-40-page-02.avif",
         "title": "第40讲第2页：内科 库欣综合征",
         "description": "本题组对应第40讲第2页讲义。"
       }
@@ -23168,7 +23168,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-40",
         "page": 3,
-        "image": "med/lecture-pages/lecture-40-page-03.webp",
+        "image": "med/lecture-pages/lecture-40-page-03.avif",
         "title": "第40讲第3页：内科 库欣综合征",
         "description": "本题组对应第40讲第3页治疗流程。"
       }
@@ -23257,7 +23257,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-42",
         "page": 1,
-        "image": "med/lecture-pages/lecture-42-page-01.webp",
+        "image": "med/lecture-pages/lecture-42-page-01.avif",
         "title": "第42讲第1页：内科 内分泌系统总论",
         "description": "本题组对应第42讲第1页讲义。"
       }
@@ -23441,7 +23441,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 2,
-        "image": "med/lecture-pages/lecture-38-page-02.webp",
+        "image": "med/lecture-pages/lecture-38-page-02.avif",
         "title": "第38讲第2页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第2页讲义。"
       }
@@ -23595,7 +23595,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 3,
-        "image": "med/lecture-pages/lecture-38-page-03.webp",
+        "image": "med/lecture-pages/lecture-38-page-03.avif",
         "title": "第38讲第3页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第3页讲义。"
       }
@@ -23808,7 +23808,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 4,
-        "image": "med/lecture-pages/lecture-38-page-04.webp",
+        "image": "med/lecture-pages/lecture-38-page-04.avif",
         "title": "第38讲第4页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第4页CKD按eGFR和UACR分期及其进展风险表。"
       },
@@ -24003,7 +24003,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 5,
-        "image": "med/lecture-pages/lecture-38-page-05.webp",
+        "image": "med/lecture-pages/lecture-38-page-05.avif",
         "title": "第38讲第5页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第5页讲义。"
       }
@@ -24079,7 +24079,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 5,
-        "image": "med/lecture-pages/lecture-38-page-05.webp",
+        "image": "med/lecture-pages/lecture-38-page-05.avif",
         "title": "第38讲第5页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第5页讲义。"
       }
@@ -24161,7 +24161,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 5,
-        "image": "med/lecture-pages/lecture-38-page-05.webp",
+        "image": "med/lecture-pages/lecture-38-page-05.avif",
         "title": "第38讲第5页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第5页讲义。"
       }
@@ -24239,7 +24239,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 6,
-        "image": "med/lecture-pages/lecture-38-page-06.webp",
+        "image": "med/lecture-pages/lecture-38-page-06.avif",
         "title": "第38讲第6页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第6页讲义。"
       }
@@ -24305,7 +24305,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 6,
-        "image": "med/lecture-pages/lecture-38-page-06.webp",
+        "image": "med/lecture-pages/lecture-38-page-06.avif",
         "title": "第38讲第6页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第6页讲义。"
       }
@@ -24486,7 +24486,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 7,
-        "image": "med/lecture-pages/lecture-38-page-07.webp",
+        "image": "med/lecture-pages/lecture-38-page-07.avif",
         "title": "第38讲第7页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第7页讲义。"
       }
@@ -24552,7 +24552,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 8,
-        "image": "med/lecture-pages/lecture-38-page-08.webp",
+        "image": "med/lecture-pages/lecture-38-page-08.avif",
         "title": "第38讲第8页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第8页讲义。"
       }
@@ -24604,7 +24604,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 8,
-        "image": "med/lecture-pages/lecture-38-page-08.webp",
+        "image": "med/lecture-pages/lecture-38-page-08.avif",
         "title": "第38讲第8页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第8页讲义。"
       }
@@ -24688,7 +24688,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 8,
-        "image": "med/lecture-pages/lecture-38-page-08.webp",
+        "image": "med/lecture-pages/lecture-38-page-08.avif",
         "title": "第38讲第8页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第8页讲义。"
       }
@@ -24990,7 +24990,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-38",
         "page": 10,
-        "image": "med/lecture-pages/lecture-38-page-10.webp",
+        "image": "med/lecture-pages/lecture-38-page-10.avif",
         "title": "第38讲第10页：内科含诊断 糖尿病",
         "description": "本题组对应第38讲第10页讲义。"
       }
@@ -25122,7 +25122,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-43",
         "page": 1,
-        "image": "med/lecture-pages/lecture-43-page-01.webp",
+        "image": "med/lecture-pages/lecture-43-page-01.avif",
         "title": "第43讲第1页：内科 风湿系统总论",
         "description": "本题组对应第43讲第1页讲义。"
       }
@@ -25272,7 +25272,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-44",
         "page": 1,
-        "image": "med/lecture-pages/lecture-44-page-01.webp",
+        "image": "med/lecture-pages/lecture-44-page-01.avif",
         "title": "第44讲第1页：内科含诊断 SLE",
         "description": "本题组对应第44讲第1页讲义。"
       }
@@ -25384,7 +25384,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-44",
         "page": 1,
-        "image": "med/lecture-pages/lecture-44-page-01.webp",
+        "image": "med/lecture-pages/lecture-44-page-01.avif",
         "title": "第44讲第1页：内科含诊断 SLE",
         "description": "本题组对应第44讲第1页讲义。"
       }
@@ -25532,7 +25532,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-45",
         "page": 2,
-        "image": "med/lecture-pages/lecture-45-page-02.webp",
+        "image": "med/lecture-pages/lecture-45-page-02.avif",
         "title": "第45讲第2页：内科+外科 类风湿关节炎",
         "description": "本题组对应第45讲第2页讲义。"
       }
@@ -25646,7 +25646,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-45",
         "page": 3,
-        "image": "med/lecture-pages/lecture-45-page-03.webp",
+        "image": "med/lecture-pages/lecture-45-page-03.avif",
         "title": "第45讲第3页：内科+外科 类风湿关节炎",
         "description": "本题组对应第45讲第3页讲义。"
       }
@@ -25782,7 +25782,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-46",
         "page": 2,
-        "image": "med/lecture-pages/lecture-46-page-02.webp",
+        "image": "med/lecture-pages/lecture-46-page-02.avif",
         "title": "第46讲第2页：内科 原发性干燥综合征",
         "description": "本题组对应第46讲第2页讲义。"
       }
@@ -25928,7 +25928,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-47",
         "page": 1,
-        "image": "med/lecture-pages/lecture-47-page-01.webp",
+        "image": "med/lecture-pages/lecture-47-page-01.avif",
         "title": "第47讲第1页：内科 系统性血管炎",
         "description": "本题组对应第47讲第1页讲义。"
       }
@@ -25988,7 +25988,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-47",
         "page": 1,
-        "image": "med/lecture-pages/lecture-47-page-01.webp",
+        "image": "med/lecture-pages/lecture-47-page-01.avif",
         "title": "第47讲第1页：内科 系统性血管炎",
         "description": "本题组对应第47讲第1页讲义。"
       }
@@ -26111,7 +26111,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 1,
-        "image": "med/lecture-pages/lecture-48-page-01.webp",
+        "image": "med/lecture-pages/lecture-48-page-01.avif",
         "title": "第48讲第1页：内科 中毒",
         "description": "本题组对应第48讲第1页讲义。"
       }
@@ -26263,7 +26263,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 1,
-        "image": "med/lecture-pages/lecture-48-page-01.webp",
+        "image": "med/lecture-pages/lecture-48-page-01.avif",
         "title": "第48讲第1页：内科 中毒",
         "description": "本题组对应第48讲第1页讲义。"
       }
@@ -26353,7 +26353,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 1,
-        "image": "med/lecture-pages/lecture-48-page-01.webp",
+        "image": "med/lecture-pages/lecture-48-page-01.avif",
         "title": "第48讲第1页：内科 中毒",
         "description": "本题组对应第48讲第1页讲义。"
       }
@@ -26537,7 +26537,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 1,
-        "image": "med/lecture-pages/lecture-48-page-01.webp",
+        "image": "med/lecture-pages/lecture-48-page-01.avif",
         "title": "第48讲第1页：内科 中毒",
         "description": "本题组对应第48讲第1页讲义。"
       }
@@ -26665,7 +26665,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 2,
-        "image": "med/lecture-pages/lecture-48-page-02.webp",
+        "image": "med/lecture-pages/lecture-48-page-02.avif",
         "title": "第48讲第2页：内科 中毒",
         "description": "本题组对应第48讲第2页讲义。"
       }
@@ -26930,7 +26930,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 2,
-        "image": "med/lecture-pages/lecture-48-page-02.webp",
+        "image": "med/lecture-pages/lecture-48-page-02.avif",
         "title": "第48讲第2页：内科 中毒",
         "description": "本题组对应第48讲第2页讲义。"
       }
@@ -27048,7 +27048,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 3,
-        "image": "med/lecture-pages/lecture-48-page-03.webp",
+        "image": "med/lecture-pages/lecture-48-page-03.avif",
         "title": "第48讲第3页：内科 中毒",
         "description": "本题组对应第48讲第3页讲义。"
       }
@@ -27144,7 +27144,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 3,
-        "image": "med/lecture-pages/lecture-48-page-03.webp",
+        "image": "med/lecture-pages/lecture-48-page-03.avif",
         "title": "第48讲第3页：内科 中毒",
         "description": "本题组对应第48讲第3页讲义。"
       }
@@ -27235,7 +27235,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 4,
-        "image": "med/lecture-pages/lecture-48-page-04.webp",
+        "image": "med/lecture-pages/lecture-48-page-04.avif",
         "title": "第48讲第4页：内科 中毒",
         "description": "本题组对应第48讲第4页讲义。"
       },
@@ -27372,7 +27372,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-48",
         "page": 4,
-        "image": "med/lecture-pages/lecture-48-page-04.webp",
+        "image": "med/lecture-pages/lecture-48-page-04.avif",
         "title": "第48讲第4页：内科 中毒",
         "description": "本题组对应第48讲第4页讲义。"
       }
@@ -27535,7 +27535,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-49",
         "page": 1,
-        "image": "med/lecture-pages/lecture-49-page-01.webp",
+        "image": "med/lecture-pages/lecture-49-page-01.avif",
         "title": "第49讲第1页：内科 心肌疾病",
         "description": "本题组对应第49讲第1页讲义。"
       }
@@ -27623,7 +27623,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-49",
         "page": 2,
-        "image": "med/lecture-pages/lecture-49-page-02.webp",
+        "image": "med/lecture-pages/lecture-49-page-02.avif",
         "title": "第49讲第2页：内科 心肌疾病",
         "description": "本题组对应第49讲第2页讲义。"
       }
@@ -27714,7 +27714,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-49",
         "page": 3,
-        "image": "med/lecture-pages/lecture-49-page-03.webp",
+        "image": "med/lecture-pages/lecture-49-page-03.avif",
         "title": "第49讲第3页：内科 心肌疾病",
         "description": "本题组对应第49讲第3页讲义。"
       }
@@ -27804,7 +27804,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-50",
         "page": 1,
-        "image": "med/lecture-pages/lecture-50-page-01.webp",
+        "image": "med/lecture-pages/lecture-50-page-01.avif",
         "title": "第50讲第1页：内科含诊断 心包疾病",
         "description": "本题组对应第50讲第1页讲义。"
       }
@@ -28068,7 +28068,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-50",
         "page": 3,
-        "image": "med/lecture-pages/lecture-50-page-03.webp",
+        "image": "med/lecture-pages/lecture-50-page-03.avif",
         "title": "第50讲第3页：内科含诊断 心包疾病",
         "description": "本题组对应第50讲第3页讲义。"
       },
@@ -28161,7 +28161,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-50",
         "page": 3,
-        "image": "med/lecture-pages/lecture-50-page-03.webp",
+        "image": "med/lecture-pages/lecture-50-page-03.avif",
         "title": "第50讲第3页：内科含诊断 心包疾病",
         "description": "本题组对应第50讲第3页讲义。"
       }
@@ -28275,7 +28275,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-51",
         "page": 1,
-        "image": "med/lecture-pages/lecture-51-page-01.webp",
+        "image": "med/lecture-pages/lecture-51-page-01.avif",
         "title": "第51讲第1页：内科 感染性心内膜炎",
         "description": "本题组对应第51讲第1页讲义。"
       }
@@ -28399,7 +28399,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-51",
         "page": 2,
-        "image": "med/lecture-pages/lecture-51-page-02.webp",
+        "image": "med/lecture-pages/lecture-51-page-02.avif",
         "title": "第51讲第2页：内科 感染性心内膜炎",
         "description": "本题组对应第51讲第2页讲义。"
       }
@@ -28479,7 +28479,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-51",
         "page": 2,
-        "image": "med/lecture-pages/lecture-51-page-02.webp",
+        "image": "med/lecture-pages/lecture-51-page-02.avif",
         "title": "第51讲第2页：内科 感染性心内膜炎",
         "description": "本题组对应第51讲第2页讲义。"
       }
@@ -28635,7 +28635,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-51",
         "page": 2,
-        "image": "med/lecture-pages/lecture-51-page-02.webp",
+        "image": "med/lecture-pages/lecture-51-page-02.avif",
         "title": "第51讲第2页：内科 感染性心内膜炎",
         "description": "本题组对应第51讲第2页讲义。"
       }
@@ -28711,7 +28711,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-51",
         "page": 3,
-        "image": "med/lecture-pages/lecture-51-page-03.webp",
+        "image": "med/lecture-pages/lecture-51-page-03.avif",
         "title": "第51讲第3页：内科 感染性心内膜炎",
         "description": "本题组对应第51讲第3页讲义。"
       }
@@ -28777,7 +28777,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 5,
-        "image": "med/lecture-pages/lecture-52-page-05.webp",
+        "image": "med/lecture-pages/lecture-52-page-05.avif",
         "title": "第52讲第5页：内科含诊断 高血压",
         "description": "本题组对应第52讲第5页讲义。"
       }
@@ -28857,7 +28857,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 1,
-        "image": "med/lecture-pages/lecture-52-page-01.webp",
+        "image": "med/lecture-pages/lecture-52-page-01.avif",
         "title": "第52讲第1页：内科含诊断 高血压",
         "description": "本题组对应第52讲第1页讲义。"
       }
@@ -28922,7 +28922,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 2,
-        "image": "med/lecture-pages/lecture-52-page-02.webp",
+        "image": "med/lecture-pages/lecture-52-page-02.avif",
         "title": "第52讲第2页：内科含诊断 高血压",
         "description": "本题组对应第52讲第2页讲义。"
       }
@@ -28988,7 +28988,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 2,
-        "image": "med/lecture-pages/lecture-52-page-02.webp",
+        "image": "med/lecture-pages/lecture-52-page-02.avif",
         "title": "第52讲第2页：内科含诊断 高血压",
         "description": "本题组对应第52讲第2页讲义。"
       }
@@ -29082,7 +29082,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 2,
-        "image": "med/lecture-pages/lecture-52-page-02.webp",
+        "image": "med/lecture-pages/lecture-52-page-02.avif",
         "title": "第52讲第2页：内科含诊断 高血压",
         "description": "本题组对应第52讲第2页讲义。"
       }
@@ -29194,7 +29194,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 3,
-        "image": "med/lecture-pages/lecture-52-page-03.webp",
+        "image": "med/lecture-pages/lecture-52-page-03.avif",
         "title": "第52讲第3页：内科含诊断 高血压",
         "description": "本题组对应第52讲第3页讲义。"
       }
@@ -29351,7 +29351,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 4,
-        "image": "med/lecture-pages/lecture-52-page-04.webp",
+        "image": "med/lecture-pages/lecture-52-page-04.avif",
         "title": "第52讲第4页：内科含诊断 高血压",
         "description": "本题组对应第52讲第4页讲义。"
       }
@@ -29674,7 +29674,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-52",
         "page": 7,
-        "image": "med/lecture-pages/lecture-52-page-07.webp",
+        "image": "med/lecture-pages/lecture-52-page-07.avif",
         "title": "第52讲第7页：内科含诊断 高血压",
         "description": "本题组对应第52讲第7页讲义。"
       }
@@ -29778,7 +29778,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 1,
-        "image": "med/lecture-pages/lecture-53-page-01.webp",
+        "image": "med/lecture-pages/lecture-53-page-01.avif",
         "title": "第53讲第1页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第1页讲义。"
       }
@@ -29910,7 +29910,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 2,
-        "image": "med/lecture-pages/lecture-53-page-02.webp",
+        "image": "med/lecture-pages/lecture-53-page-02.avif",
         "title": "第53讲第2页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第2页讲义。"
       }
@@ -30008,7 +30008,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 2,
-        "image": "med/lecture-pages/lecture-53-page-02.webp",
+        "image": "med/lecture-pages/lecture-53-page-02.avif",
         "title": "第53讲第2页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第2页讲义。"
       }
@@ -30110,7 +30110,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 2,
-        "image": "med/lecture-pages/lecture-53-page-02.webp",
+        "image": "med/lecture-pages/lecture-53-page-02.avif",
         "title": "第53讲第2页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第2页讲义。"
       }
@@ -30186,7 +30186,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 2,
-        "image": "med/lecture-pages/lecture-53-page-02.webp",
+        "image": "med/lecture-pages/lecture-53-page-02.avif",
         "title": "第53讲第2页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第2页讲义。"
       }
@@ -30355,7 +30355,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 2,
-        "image": "med/lecture-pages/lecture-53-page-02.webp",
+        "image": "med/lecture-pages/lecture-53-page-02.avif",
         "title": "第53讲第2页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第2页讲义。"
       }
@@ -30479,7 +30479,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 3,
-        "image": "med/lecture-pages/lecture-53-page-03.webp",
+        "image": "med/lecture-pages/lecture-53-page-03.avif",
         "title": "第53讲第3页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第3页讲义。"
       }
@@ -30573,7 +30573,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 3,
-        "image": "med/lecture-pages/lecture-53-page-03.webp",
+        "image": "med/lecture-pages/lecture-53-page-03.avif",
         "title": "第53讲第3页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第3页讲义。"
       }
@@ -30649,7 +30649,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 3,
-        "image": "med/lecture-pages/lecture-53-page-03.webp",
+        "image": "med/lecture-pages/lecture-53-page-03.avif",
         "title": "第53讲第3页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第3页讲义。"
       }
@@ -30813,7 +30813,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 4,
-        "image": "med/lecture-pages/lecture-53-page-04.webp",
+        "image": "med/lecture-pages/lecture-53-page-04.avif",
         "title": "第53讲第4页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第4页讲义。"
       }
@@ -30918,7 +30918,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 4,
-        "image": "med/lecture-pages/lecture-53-page-04.webp",
+        "image": "med/lecture-pages/lecture-53-page-04.avif",
         "title": "第53讲第4页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第4页讲义。"
       }
@@ -31048,7 +31048,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 4,
-        "image": "med/lecture-pages/lecture-53-page-04.webp",
+        "image": "med/lecture-pages/lecture-53-page-04.avif",
         "title": "第53讲第4页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第4页讲义。"
       }
@@ -31194,7 +31194,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 4,
-        "image": "med/lecture-pages/lecture-53-page-04.webp",
+        "image": "med/lecture-pages/lecture-53-page-04.avif",
         "title": "第53讲第4页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第4页讲义。"
       }
@@ -31344,7 +31344,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 10,
-        "image": "med/lecture-pages/lecture-53-page-10.webp",
+        "image": "med/lecture-pages/lecture-53-page-10.avif",
         "title": "第53讲第10页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第10页讲义。"
       }
@@ -31480,7 +31480,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 11,
-        "image": "med/lecture-pages/lecture-53-page-11.webp",
+        "image": "med/lecture-pages/lecture-53-page-11.avif",
         "title": "第53讲第11页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第11页讲义。"
       }
@@ -31568,7 +31568,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 11,
-        "image": "med/lecture-pages/lecture-53-page-11.webp",
+        "image": "med/lecture-pages/lecture-53-page-11.avif",
         "title": "第53讲第11页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第11页讲义。"
       }
@@ -31674,7 +31674,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 10,
-        "image": "med/lecture-pages/lecture-53-page-10.webp",
+        "image": "med/lecture-pages/lecture-53-page-10.avif",
         "title": "第53讲第10页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第10页讲义。"
       }
@@ -32071,7 +32071,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-53",
         "page": 13,
-        "image": "med/lecture-pages/lecture-53-page-13.webp",
+        "image": "med/lecture-pages/lecture-53-page-13.avif",
         "title": "第53讲第13页：内科含诊断 心瓣膜病",
         "description": "本题组对应第53讲第13页讲义。"
       }
@@ -32153,7 +32153,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 1,
-        "image": "med/lecture-pages/lecture-54-page-01.webp",
+        "image": "med/lecture-pages/lecture-54-page-01.avif",
         "title": "第54讲第1页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第1页讲义。"
       }
@@ -32229,7 +32229,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 2,
-        "image": "med/lecture-pages/lecture-54-page-02.webp",
+        "image": "med/lecture-pages/lecture-54-page-02.avif",
         "title": "第54讲第2页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第2页讲义。"
       }
@@ -32323,7 +32323,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 4,
-        "image": "med/lecture-pages/lecture-54-page-04.jpg",
+        "image": "med/lecture-pages/lecture-54-page-04.avif",
         "title": "第54讲第4页：内科含诊断 冠心病",
         "description": "CCB作用对照表。"
       }
@@ -32468,7 +32468,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 5,
-        "image": "med/lecture-pages/lecture-54-page-05.webp",
+        "image": "med/lecture-pages/lecture-54-page-05.avif",
         "title": "第54讲第5页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第5页讲义。"
       }
@@ -32579,7 +32579,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 7,
-        "image": "med/lecture-pages/lecture-54-page-07.webp",
+        "image": "med/lecture-pages/lecture-54-page-07.avif",
         "title": "第54讲第7页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第7页讲义。"
       }
@@ -32659,7 +32659,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 7,
-        "image": "med/lecture-pages/lecture-54-page-07.webp",
+        "image": "med/lecture-pages/lecture-54-page-07.avif",
         "title": "第54讲第7页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第7页讲义。"
       }
@@ -32846,7 +32846,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 8,
-        "image": "med/lecture-pages/lecture-54-page-08.webp",
+        "image": "med/lecture-pages/lecture-54-page-08.avif",
         "title": "第54讲第8页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第8页讲义。"
       }
@@ -32929,7 +32929,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 8,
-        "image": "med/lecture-pages/lecture-54-page-08.webp",
+        "image": "med/lecture-pages/lecture-54-page-08.avif",
         "title": "第54讲第8页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第8页讲义。"
       }
@@ -33041,7 +33041,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 8,
-        "image": "med/lecture-pages/lecture-54-page-08.webp",
+        "image": "med/lecture-pages/lecture-54-page-08.avif",
         "title": "第54讲第8页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第8页讲义。"
       }
@@ -33121,7 +33121,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 7,
-        "image": "med/lecture-pages/lecture-54-page-07.webp",
+        "image": "med/lecture-pages/lecture-54-page-07.avif",
         "title": "第54讲第7页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第7页讲义。"
       }
@@ -33201,7 +33201,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 7,
-        "image": "med/lecture-pages/lecture-54-page-07.webp",
+        "image": "med/lecture-pages/lecture-54-page-07.avif",
         "title": "第54讲第7页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第7页讲义。"
       }
@@ -33327,7 +33327,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 13,
-        "image": "med/lecture-pages/lecture-54-page-13.webp",
+        "image": "med/lecture-pages/lecture-54-page-13.avif",
         "title": "第54讲第13页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第13页讲义。"
       }
@@ -33407,7 +33407,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 15,
-        "image": "med/lecture-pages/lecture-54-page-15.webp",
+        "image": "med/lecture-pages/lecture-54-page-15.avif",
         "title": "第54讲第15页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第15页讲义。"
       }
@@ -33527,7 +33527,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 18,
-        "image": "med/lecture-pages/lecture-54-page-18.webp",
+        "image": "med/lecture-pages/lecture-54-page-18.avif",
         "title": "第54讲第18页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第18页讲义。"
       }
@@ -33646,7 +33646,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 8,
-        "image": "med/lecture-pages/lecture-54-page-08.webp",
+        "image": "med/lecture-pages/lecture-54-page-08.avif",
         "title": "第54讲第8页：内科含诊断 冠心病",
         "description": "第54讲第8页：心绞痛的ST段改变、NSTEMI与STEMI的闭塞程度、坏死标志物和典型心电图；变异型心绞痛的缺血损伤亦见第7页。"
       }
@@ -33771,7 +33771,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 18,
-        "image": "med/lecture-pages/lecture-54-page-18.webp",
+        "image": "med/lecture-pages/lecture-54-page-18.avif",
         "title": "第54讲第18页：内科含诊断 冠心病 · 治疗小结",
         "description": "对应讲义“七、全部小结—（二）治疗小结—2.药物（注意禁忌症）”原表；变异型按本讲ACS分类理解，不泛化为所有单纯冠脉痉挛均需抗凝。"
       }
@@ -33929,7 +33929,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 16,
-        "image": "med/lecture-pages/lecture-54-page-16.webp",
+        "image": "med/lecture-pages/lecture-54-page-16.avif",
         "title": "第54讲第16页：冠心病心电图定位",
         "description": "对应第54讲第16页讲义。"
       }
@@ -34009,7 +34009,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 1,
-        "image": "med/lecture-pages/lecture-55-page-01.webp",
+        "image": "med/lecture-pages/lecture-55-page-01.avif",
         "title": "第55讲第1页：内科含诊断 收缩性心衰",
         "description": "本题组对应第55讲第1页讲义。"
       }
@@ -34095,7 +34095,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 1,
-        "image": "med/lecture-pages/lecture-55-page-01.webp",
+        "image": "med/lecture-pages/lecture-55-page-01.avif",
         "title": "第55讲第1页：内科含诊断 收缩性心衰",
         "description": "本题组对应第55讲第1页讲义。"
       }
@@ -34161,7 +34161,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-54",
         "page": 7,
-        "image": "med/lecture-pages/lecture-54-page-07.webp",
+        "image": "med/lecture-pages/lecture-54-page-07.avif",
         "title": "第54讲第7页：内科含诊断 冠心病",
         "description": "本题组对应第54讲第7页讲义。"
       }
@@ -34323,7 +34323,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 3,
-        "image": "med/lecture-pages/lecture-55-page-03.webp",
+        "image": "med/lecture-pages/lecture-55-page-03.avif",
         "title": "第55讲第3页：内科含诊断 收缩性心衰",
         "description": "本题组对应第55讲第3页讲义。"
       }
@@ -34424,7 +34424,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 3,
-        "image": "med/lecture-pages/lecture-55-page-03.webp",
+        "image": "med/lecture-pages/lecture-55-page-03.avif",
         "title": "第55讲第3页：内科含诊断 收缩性心衰",
         "description": "本题组对应第55讲第3页讲义。"
       }
@@ -34559,7 +34559,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 5,
-        "image": "med/lecture-pages/lecture-55-page-05.webp",
+        "image": "med/lecture-pages/lecture-55-page-05.avif",
         "title": "第55讲第5页：内科含诊断 收缩性心衰",
         "description": "本题组对应第55讲第5页讲义。"
       }
@@ -34699,7 +34699,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 5,
-        "image": "med/lecture-pages/lecture-55-page-05.webp",
+        "image": "med/lecture-pages/lecture-55-page-05.avif",
         "title": "第55讲第5页：内科含诊断 收缩性心衰",
         "description": "本题组对应第55讲第5页讲义。"
       }
@@ -34821,7 +34821,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 6,
-        "image": "med/lecture-pages/lecture-55-page-06.webp",
+        "image": "med/lecture-pages/lecture-55-page-06.avif",
         "title": "第55讲第6页：内科含诊断 收缩性心衰",
         "description": "本题组对应第55讲第6页讲义。"
       }
@@ -35159,7 +35159,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 7,
-        "image": "med/lecture-pages/lecture-55-page-07.jpg",
+        "image": "med/lecture-pages/lecture-55-page-07.avif",
         "title": "第55讲第7页：内科含诊断 收缩性心衰",
         "description": "依据讲义原页核对。"
       }
@@ -35250,7 +35250,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-55",
         "page": 7,
-        "image": "med/lecture-pages/lecture-55-page-07.jpg",
+        "image": "med/lecture-pages/lecture-55-page-07.avif",
         "title": "第55讲第7页：内科含诊断 收缩性心衰",
         "description": "依据讲义原页核对。"
       }
@@ -35358,7 +35358,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 2,
-        "image": "med/lecture-pages/lecture-56-page-02.webp",
+        "image": "med/lecture-pages/lecture-56-page-02.avif",
         "title": "第56讲第2页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第2页讲义。"
       }
@@ -35428,7 +35428,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 3,
-        "image": "med/lecture-pages/lecture-56-page-03.webp",
+        "image": "med/lecture-pages/lecture-56-page-03.avif",
         "title": "第56讲第3页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第3页讲义。"
       }
@@ -35609,7 +35609,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 3,
-        "image": "med/lecture-pages/lecture-56-page-03.webp",
+        "image": "med/lecture-pages/lecture-56-page-03.avif",
         "title": "第56讲第3页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第3页讲义。"
       }
@@ -35693,7 +35693,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 4,
-        "image": "med/lecture-pages/lecture-56-page-04.webp",
+        "image": "med/lecture-pages/lecture-56-page-04.avif",
         "title": "第56讲第4页：心律失常",
         "description": "对应第56讲第4页讲义。"
       }
@@ -35745,7 +35745,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 4,
-        "image": "med/lecture-pages/lecture-56-page-04.webp",
+        "image": "med/lecture-pages/lecture-56-page-04.avif",
         "title": "第56讲第4页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第4页讲义。"
       }
@@ -35879,7 +35879,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 8,
-        "image": "med/lecture-pages/lecture-56-page-08.webp",
+        "image": "med/lecture-pages/lecture-56-page-08.avif",
         "title": "第56讲第8页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第8页讲义。"
       }
@@ -36025,7 +36025,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 17,
-        "image": "med/lecture-pages/lecture-56-page-17.webp",
+        "image": "med/lecture-pages/lecture-56-page-17.avif",
         "title": "第56讲第17页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第17页讲义。"
       }
@@ -36108,7 +36108,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 14,
-        "image": "med/lecture-pages/lecture-56-page-14.webp",
+        "image": "med/lecture-pages/lecture-56-page-14.avif",
         "title": "第56讲第14页：心律失常",
         "description": "对应第56讲第14页讲义。"
       }
@@ -36236,7 +36236,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 4,
-        "image": "med/lecture-pages/lecture-56-page-04.webp",
+        "image": "med/lecture-pages/lecture-56-page-04.avif",
         "title": "第56讲第4页：心律失常",
         "description": "对应第56讲第4页讲义。"
       }
@@ -36329,7 +36329,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 12,
-        "image": "med/lecture-pages/lecture-56-page-12.webp",
+        "image": "med/lecture-pages/lecture-56-page-12.avif",
         "title": "第56讲第12页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第12页讲义。"
       }
@@ -36488,7 +36488,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 18,
-        "image": "med/lecture-pages/lecture-56-page-18.webp",
+        "image": "med/lecture-pages/lecture-56-page-18.avif",
         "title": "第56讲第18页：心律失常",
         "description": "对应第56讲第18页讲义。"
       }
@@ -36570,7 +36570,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 21,
-        "image": "med/lecture-pages/lecture-56-page-21.webp",
+        "image": "med/lecture-pages/lecture-56-page-21.avif",
         "title": "第56讲第21页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第21页讲义。"
       }
@@ -36637,7 +36637,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 20,
-        "image": "med/lecture-pages/lecture-56-page-20.webp",
+        "image": "med/lecture-pages/lecture-56-page-20.avif",
         "title": "第56讲第20页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第20页讲义。"
       }
@@ -36718,7 +36718,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 23,
-        "image": "med/lecture-pages/lecture-56-page-23.webp",
+        "image": "med/lecture-pages/lecture-56-page-23.avif",
         "title": "第56讲第23页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第23页讲义。"
       }
@@ -36788,7 +36788,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 21,
-        "image": "med/lecture-pages/lecture-56-page-21.webp",
+        "image": "med/lecture-pages/lecture-56-page-21.avif",
         "title": "第56讲第21页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第21页讲义。"
       }
@@ -36941,7 +36941,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 10,
-        "image": "med/lecture-pages/lecture-56-page-10.webp",
+        "image": "med/lecture-pages/lecture-56-page-10.avif",
         "title": "第56讲第10页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第10页讲义。"
       }
@@ -37059,7 +37059,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 10,
-        "image": "med/lecture-pages/lecture-56-page-10.webp",
+        "image": "med/lecture-pages/lecture-56-page-10.avif",
         "title": "第56讲第10页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第10页讲义。"
       }
@@ -37175,7 +37175,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 6,
-        "image": "med/lecture-pages/lecture-56-page-06.webp",
+        "image": "med/lecture-pages/lecture-56-page-06.avif",
         "title": "第56讲第6页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第6页讲义。"
       }
@@ -37237,7 +37237,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 14,
-        "image": "med/lecture-pages/lecture-56-page-14.webp",
+        "image": "med/lecture-pages/lecture-56-page-14.avif",
         "title": "第56讲第14页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第14页讲义。"
       }
@@ -37322,7 +37322,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 14,
-        "image": "med/lecture-pages/lecture-56-page-14.webp",
+        "image": "med/lecture-pages/lecture-56-page-14.avif",
         "title": "第56讲第14页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第14页讲义。"
       }
@@ -37546,7 +37546,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 25,
-        "image": "med/lecture-pages/lecture-56-page-25.webp",
+        "image": "med/lecture-pages/lecture-56-page-25.avif",
         "title": "第56讲第25页：心律失常",
         "description": "对应第56讲第25页讲义。"
       }
@@ -37686,7 +37686,7 @@
       "lectureEvidence": {
         "lectureId": "lecture-56",
         "page": 26,
-        "image": "med/lecture-pages/lecture-56-page-26.webp",
+        "image": "med/lecture-pages/lecture-56-page-26.avif",
         "title": "第56讲第26页：内科含诊断 心律失常",
         "description": "本题组对应第56讲第26页讲义。"
       }
@@ -37823,7 +37823,7 @@
       "stems": [
         {
           "text": "",
-          "image": "med/ecg/sinus-tachycardia.png",
+          "image": "med/figures/ecg/sinus-tachycardia.avif",
           "imageAlt": "II导联心电图题干",
           "answer": [
             "B"
@@ -37834,7 +37834,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/sinus-bradycardia.png",
+          "image": "med/figures/ecg/sinus-bradycardia.avif",
           "imageAlt": "II导联心电图题干",
           "answer": [
             "I"
@@ -37845,7 +37845,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/sinus-arrhythmia.png",
+          "image": "med/figures/ecg/sinus-arrhythmia.avif",
           "imageAlt": "II导联心电图题干",
           "answer": [
             "E"
@@ -37856,7 +37856,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/atrial-premature-beat.png",
+          "image": "med/figures/ecg/atrial-premature-beat.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "G"
@@ -37867,7 +37867,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/junctional-premature-beat.png",
+          "image": "med/figures/ecg/junctional-premature-beat.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "M"
@@ -37878,7 +37878,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/psvt.png",
+          "image": "med/figures/ecg/psvt.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "A"
@@ -37889,7 +37889,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/atrial-flutter.png",
+          "image": "med/figures/ecg/atrial-flutter.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "Q"
@@ -37900,7 +37900,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/atrial-fibrillation.png",
+          "image": "med/figures/ecg/atrial-fibrillation.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "D"
@@ -37911,7 +37911,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/ventricular-premature-beat.png",
+          "image": "med/figures/ecg/ventricular-premature-beat.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "T"
@@ -37922,7 +37922,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/ventricular-bigeminy.png",
+          "image": "med/figures/ecg/ventricular-bigeminy.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "V"
@@ -37933,7 +37933,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/ventricular-trigeminy.png",
+          "image": "med/figures/ecg/ventricular-trigeminy.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "O"
@@ -37944,7 +37944,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/coupled-ventricular-premature-beats.png",
+          "image": "med/figures/ecg/coupled-ventricular-premature-beats.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "H"
@@ -37955,7 +37955,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/multiform-ventricular-premature-beats.png",
+          "image": "med/figures/ecg/multiform-ventricular-premature-beats.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "R"
@@ -37966,7 +37966,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/ventricular-tachycardia.png",
+          "image": "med/figures/ecg/ventricular-tachycardia.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "K"
@@ -37977,7 +37977,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/torsades-de-pointes.png",
+          "image": "med/figures/ecg/torsades-de-pointes.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "F"
@@ -37988,7 +37988,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/r-on-t-pvc.png",
+          "image": "med/figures/ecg/r-on-t-pvc.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "X"
@@ -37999,7 +37999,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/first-degree-av-block.png",
+          "image": "med/figures/ecg/first-degree-av-block.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "P"
@@ -38010,7 +38010,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/second-degree-av-block-mobitz-i.png",
+          "image": "med/figures/ecg/second-degree-av-block-mobitz-i.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "L"
@@ -38021,7 +38021,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/second-degree-av-block-mobitz-ii.png",
+          "image": "med/figures/ecg/second-degree-av-block-mobitz-ii.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "S"
@@ -38032,7 +38032,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/third-degree-av-block.png",
+          "image": "med/figures/ecg/third-degree-av-block.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "U"
@@ -38043,7 +38043,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/second-degree-sa-block-mobitz-i.png",
+          "image": "med/figures/ecg/second-degree-sa-block-mobitz-i.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "W"
@@ -38054,7 +38054,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/second-degree-sa-block-mobitz-ii.png",
+          "image": "med/figures/ecg/second-degree-sa-block-mobitz-ii.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "N"
@@ -38065,7 +38065,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/complete-rbbb.png",
+          "image": "med/figures/ecg/complete-rbbb.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "C"
@@ -38076,7 +38076,7 @@
         },
         {
           "text": "",
-          "image": "med/ecg/complete-lbbb.png",
+          "image": "med/figures/ecg/complete-lbbb.avif",
           "imageAlt": "心电图题干",
           "answer": [
             "J"

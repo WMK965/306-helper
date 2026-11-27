@@ -12,11 +12,12 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import subprocess
 import unicodedata
 from pathlib import Path
 
 from pypdf import PdfReader
+
+from site_image_utils import render_pdf_page_avif
 
 
 PUNCTUATION = re.compile(r"[\s\u3000，。；、：:（）()【】\[\]《》<>“”‘’'\"！？!?…·—–_\-/,.;]+")
@@ -111,14 +112,13 @@ def candidate_lecture_ids(group: dict, lecture_by_id: dict[str, dict]) -> list[s
 
 
 def render_page(pdf_path: Path, output_path: Path, page_number: int, pdftoppm: str) -> None:
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    prefix = output_path.with_suffix("")
-    subprocess.run(
-        [pdftoppm, "-r", "120", "-png", "-f", str(page_number), "-l", str(page_number), "-singlefile", str(pdf_path), str(prefix)],
-        check=True,
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.PIPE,
-        text=True,
+    render_pdf_page_avif(
+        pdf_path,
+        page_number,
+        output_path,
+        pdftoppm=pdftoppm,
+        dpi=120,
+        crf=30,
     )
 
 
@@ -126,11 +126,8 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--lecture-dir", type=Path, required=True)
     parser.add_argument("--data", type=Path, default=Path("src/data/med-data.json"))
-    parser.add_argument("--output-dir", type=Path, default=Path("public/med/lecture-pages"))
-    parser.add_argument(
-        "--pdftoppm",
-        default="/Users/ray/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/poppler/bin/pdftoppm",
-    )
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "public/med/lecture-pages")
+    parser.add_argument("--pdftoppm", default="pdftoppm")
     args = parser.parse_args()
 
     content = json.loads(args.data.read_text(encoding="utf-8"))
@@ -179,7 +176,7 @@ def main() -> None:
         if score < 4:
             lecture_id, page_number = candidates[0][0], 1
         lecture = lecture_by_id[lecture_id]
-        image_name = f"med/lecture-pages/{lecture_id}-page-{page_number:02d}.webp"
+        image_name = f"med/lecture-pages/{lecture_id}-page-{page_number:02d}.avif"
         group["lectureEvidence"] = {
             "lectureId": lecture_id,
             "page": page_number,
@@ -193,7 +190,7 @@ def main() -> None:
 
     for lecture_id, page_number in sorted(rendered):
         lecture = lecture_by_id[lecture_id]
-        output_path = args.output_dir / f"{lecture_id}-page-{page_number:02d}.webp"
+        output_path = args.output_dir / f"{lecture_id}-page-{page_number:02d}.avif"
         if not output_path.exists():
             render_page(args.lecture_dir / lecture["file"], output_path, page_number, args.pdftoppm)
 

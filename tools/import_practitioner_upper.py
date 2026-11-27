@@ -12,6 +12,7 @@ import json
 import re
 from pypdf import PdfReader
 from practitioner_upper_lectures import attach_lectures
+from site_image_utils import convert_to_avif, practitioner_reference, public_path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_NAME = '精选执业医师内、外科真题（上） 天天师兄27考研 个性化复习！.pdf'
@@ -340,7 +341,7 @@ def build():
             'pendingQuestions':sorted(PENDING & assignment.keys()),
             'explanationNote':'逐题复习解析及易混点为补充整理，非原卷官方解析；部分争议及版本差异附外部依据。'},
             'groups':groups,'pages':[{'page':p,'sourceKey':KEY,
-                'image':f'shared/{KEY}/page-{p:02d}.webp'} for p in range(1,40)]}
+                'image':practitioner_reference(KEY, f'page-{p:02d}.avif')} for p in range(1,40)]}
     attach_lectures(result)
     return result
 
@@ -352,12 +353,9 @@ def main():
     args = parser.parse_args()
     data = build()
     if args.images:
-        from PIL import Image
-        dest = ROOT/'public/shared'/KEY
-        dest.mkdir(parents=True,exist_ok=True)
         for p in range(1,40):
-            with Image.open(args.images/f'page-{p:02d}.png') as im:
-                im.convert('RGB').save(dest/f'page-{p:02d}.webp',quality=88)
+            target = public_path(practitioner_reference(KEY, f'page-{p:02d}.avif'))
+            convert_to_avif(args.images/f'page-{p:02d}.png', target, crf=30)
     for subject,content in data.items():
         target = ROOT/f'src/data/{subject}-practitioner-upper-data.json'
         if args.check:

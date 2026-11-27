@@ -24,7 +24,9 @@ pnpm run dev --host 0.0.0.0 --port 4173
 
 - 内容生产、审计、媒体和构建工具统一位于 `tools/`，入口见 `tools/README.md`。
 - 历史审计与修复报告归档在 `docs/reports/`。
-- 运行时前端仍位于 `src/`，静态资源位于 `public/`，Sites 外壳位于 `app/` 与 `worker/`。
+- 运行时前端仍位于 `src/`；`public/` 只放站点实际引用且统一为 AVIF 的图片；未引用、工具专用和历史格式图片归档在根目录 `resources/`；Sites 外壳位于 `app/` 与 `worker/`。
+- 图片按 `biochemistry`、`pathology`、`physiology`、`med`、`surgery`、`politics`、`tests` 分类。专科测试位于 `public/tests/`，测试类未引用文件位于 `resources/tests/`。
+- 同源打包与外部 CDN 由 `src/data/asset-delivery.json` 的 `bundledPrefixes` 统一声明，前端和 Sites 构建共用该清单。
 
 ## 五科口诀库
 

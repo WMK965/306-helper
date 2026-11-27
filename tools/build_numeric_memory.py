@@ -8,11 +8,11 @@ import argparse
 import hashlib
 import json
 import re
-import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from pypdf import PdfReader
-from PIL import Image
+
+from site_image_utils import numeric_memory_reference, public_path, render_pdf_page_avif
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT = Path('/Users/ray/Desktop/📚 考研备考/🩺 西综/306')
@@ -154,23 +154,25 @@ def main():
     for item in items:
         images = []
         for page in item['source']['pages']:
-            relative = f"{item['subject']}/lecture-pages/lecture-{item['source']['lecture']:02d}-page-{page:02d}.webp"
-            if not (ROOT/'public'/relative).exists():
-                relative = f"shared/numeric-memory/{item['subject']}-{item['source']['lecture']:02d}-page-{page:02d}.webp"
+            relative = f"{item['subject']}/lecture-pages/lecture-{item['source']['lecture']:02d}-page-{page:02d}.avif"
+            if not public_path(relative).exists():
+                relative = numeric_memory_reference(item['subject'], f"{item['subject']}-{item['source']['lecture']:02d}-page-{page:02d}.avif")
                 tasks[relative] = (args.source/('内科' if item['subject']=='med' else '外科')/'讲义'/item['source']['file'], page)
             images.append(relative)
         item['source']['images'] = images
     if args.render:
         def render(task):
             relative, (pdf, page) = task
-            target = ROOT/'public'/relative
+            target = public_path(relative)
             if target.exists(): return
-            target.parent.mkdir(parents=True, exist_ok=True)
-            temporary = ROOT/'tmp/numeric-memory'/target.stem
-            temporary.parent.mkdir(parents=True, exist_ok=True)
-            subprocess.run(['/Users/ray/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/poppler/bin/pdftoppm', '-f',str(page),'-l',str(page),'-singlefile','-scale-to','1600','-png',str(pdf),str(temporary)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
-            with Image.open(str(temporary)+'.png') as im: im.convert('RGB').save(target,'WEBP',quality=85)
-            Path(str(temporary)+'.png').unlink()
+            render_pdf_page_avif(
+                pdf,
+                page,
+                target,
+                pdftoppm='pdftoppm',
+                scale_to=1600,
+                crf=30,
+            )
         with ThreadPoolExecutor(max_workers=4) as pool: list(pool.map(render,tasks.items()))
     payload = dict(version=1, sourcePolicy='桌面2027分章讲义的核心精讲、专题串联、易错小结、考点补充文字及人工对照原页核实的图片表格；保留条件与单位；真题选项和思维导图不入库', sources=sources, items=items,
         reviewNotes=[dict(file='35 27考研：外科 围术期 核心-真题-串联-导图 天天师兄.pdf', page=2, issue='原文术后1.4天、2.7天含义有疑义，保留核验提示，不生成答案。'),dict(file='6 27考研：外科 腹腔感染 核心-真题-串联-导图 天天师兄.pdf',page=1,issue='腹膜面积原页仅写约1.5，缺少单位；不推测单位、不生成答案。')])

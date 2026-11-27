@@ -12,11 +12,16 @@
   not use a `gh-pages` source branch. It also serves the repository's public
   teaching images at `https://rray1228.github.io/neike-306-tiku/`.
 - Sites production uses that GitHub Pages URL as its single external asset
-  base. The Sites build deliberately does not copy `public/` into `dist`, while
-  local development and the GitHub Pages build continue to use the same source
-  images from `public/`.
-- Numeric-memory pages under `shared/numeric-memory/` ship with the Site and
-  use its own origin. Existing images keep their current CDN addresses.
+  base. The Sites build deliberately does not copy all of `public/` into
+  `dist`, while local development and the GitHub Pages build continue to use
+  the same source images from `public/`.
+- `src/data/asset-delivery.json` is the single delivery manifest. Only paths
+  under its `bundledPrefixes` ship with the Site and resolve against its own
+  origin. Other `public/` paths resolve against the GitHub Pages asset base.
+- `resources/` contains unreferenced and tool-only source images. It is not
+  copied to either publication and must never be referenced by runtime data.
+- All site-referenced images under `public/` use AVIF. Numeric-memory pages are
+  split into `med/numeric-memory/` and `surgery/numeric-memory/`.
 
 Never create an orphan commit, initialize a temporary repository, replay a
 patch on a snapshot, or force-push a generated tree during normal deployment.

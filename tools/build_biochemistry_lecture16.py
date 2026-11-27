@@ -12,7 +12,8 @@ import tempfile
 from pathlib import Path
 
 from docx import Document
-from PIL import Image
+
+from site_image_utils import convert_to_avif, stack_vertically
 
 from biochemistry_fill_questions import make_fill_groups, parse_fill_questions
 
@@ -132,30 +133,28 @@ def render_pdf_page(page_number: int, output: Path):
     )
 
 
-def save_webp(image: Image.Image, output: Path):
-    output.parent.mkdir(parents=True, exist_ok=True)
-    image.convert("RGB").save(output, "WEBP", quality=88, method=6, exact=True)
-
-
 def build_lecture_images():
     """Keep only mapped lecture pages; group 1 requires both pages 1 and 2."""
     with tempfile.TemporaryDirectory(prefix="bio-lecture16-") as temporary_directory:
         temporary = Path(temporary_directory)
-        pages = {}
+        rendered = {}
         for page_number in (1, 2, 3, 4, 5, 8, 9, 10, 11):
-            rendered = temporary / f"page-{page_number:02d}.png"
-            render_pdf_page(page_number, rendered)
-            pages[page_number] = Image.open(rendered).convert("RGB")
+            png = temporary / f"page-{page_number:02d}.png"
+            render_pdf_page(page_number, png)
+            rendered[page_number] = png
 
-        width = max(pages[1].width, pages[2].width)
-        gap = 24
-        combined = Image.new("RGB", (width, pages[1].height + gap + pages[2].height), "white")
-        combined.paste(pages[1], ((width - pages[1].width) // 2, 0))
-        combined.paste(pages[2], ((width - pages[2].width) // 2, pages[1].height + gap))
-        save_webp(combined, IMAGE_DIR / "lecture-16-page-01-02.webp")
-
+        stack_vertically(
+            [rendered[1], rendered[2]],
+            IMAGE_DIR / "lecture-16-page-01-02.avif",
+            gap=24,
+            max_width=2200,
+        )
         for page_number in (3, 4, 5, 8, 9, 10, 11):
-            save_webp(pages[page_number], IMAGE_DIR / f"lecture-16-page-{page_number:02d}.webp")
+            convert_to_avif(
+                rendered[page_number],
+                IMAGE_DIR / f"lecture-16-page-{page_number:02d}.avif",
+                max_width=2200,
+            )
 
 
 def evidence(source_group):
@@ -180,7 +179,7 @@ def evidence(source_group):
         "lectureNumber": LECTURE_NUMBER,
         "lectureTitle": TITLE,
         "page": source_group,
-        "image": f"biochemistry/lecture-pages/lecture-16-page-{image_page}.webp",
+        "image": f"biochemistry/lecture-pages/lecture-16-page-{image_page}.avif",
         "title": f"第 16 讲《{TITLE}》· {page_title}",
         "description": f"{description} 点击可查看讲义原页。",
         "method": "按第 16 讲《DNA 的合成》原始讲义逐项复核。",

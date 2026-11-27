@@ -7,14 +7,12 @@ import argparse
 import concurrent.futures
 import json
 import re
-import subprocess
 from pathlib import Path
-
-from PIL import Image
 
 from build_mock_exam_error_book import ROWS, extract_exam
 from review_foundation_jaundice import review_foundation_jaundice
 from apply_reviewed_mock_notes import apply_reviewed_notes
+from site_image_utils import lecture_reference, public_path, render_pdf_page_avif
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -207,9 +205,7 @@ def main() -> None:
                 q = int(number)
                 if 1 <= q <= 165: page_map[q] = page_no
 
-    render_jobs: dict[tuple[str, int], tuple[dict, str]] = {}
-    output_dir = ROOT / "public/exams" / KEY
-    output_dir.mkdir(parents=True, exist_ok=True)
+    render_jobs: dict[tuple[str, int], tuple[dict, str, str]] = {}
     data = {s: {"meta": {"title": f"基础强化摸底考试·{label}", "sourceName": args.source.name, "sourcePages": 28, "answerNote": "答案依据用户提供的答案图；每题附解析、讲义要点和对应讲义原页。"}, "groups": [], "pages": [], "lectures": [], "topics": []} for s, label in SUBJECT_LABELS.items()}
     lecture_meta: dict[str, dict[str, dict]] = {s: {} for s in SUBJECT_LABELS}
 
@@ -234,14 +230,15 @@ def main() -> None:
             scored = [(len(terms & tokens(text)), page_no, text) for page_no, text in enumerate(entry["pages"], 1) if not re.search(r"\n\s*真题解析[·・]", text)]
             _, selected_page, page_text = max(scored, key=lambda item: item[0])
             lecture_title = re.sub(r"^0?\d+\s+27考研：", "", entry["name"]).replace(" 核心-真题-串联-导图 天天师兄.pdf", "")
-            filename = f"lecture-{evidence_subject}-{lecture_no:02d}-p{selected_page:02d}.webp"
+            filename = f"lecture-{evidence_subject}-{lecture_no:02d}-p{selected_page:02d}.avif"
+            image_reference = lecture_reference(evidence_subject, filename)
             token = (entry["path"], selected_page)
-            render_jobs.setdefault(token, (entry, filename))
+            render_jobs.setdefault(token, (entry, filename, image_reference))
             excerpt = clean_excerpt(page_text, terms)
             evidence = {
                 "lectureId": lecture_id, "sourceSubject": evidence_subject, "sourceFile": Path(entry["path"]).name,
                 "page": selected_page, "pageLabel": f"PDF第{selected_page}页", "title": f"{lecture_title} · 第{selected_page}页",
-                "image": f"exams/{KEY}/{filename}", "description": f"基础强化摸底考试第{q}题对应讲义原页。",
+                "image": image_reference, "description": f"基础强化摸底考试第{q}题对应讲义原页。",
                 "knowledgePoints": [lecture_title, excerpt or f"答案依据：{answer}. {'；'.join(correct_labels)}"], "questionNumbers": [q],
             }
         reason = reviewed.get(q)
@@ -294,15 +291,19 @@ def main() -> None:
         print(f"{subject}: {len(payload['groups'])} questions")
     (ROOT / "src/data/foundation-mock-exam-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
 
-    pdftoppm = "/Users/ray/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/poppler/bin/pdftoppm"
     def render(item):
-        (pdf_path, page_no), (entry, filename) = item
-        target = output_dir / filename
-        if target.exists(): return
-        prefix = Path("/private/tmp") / (KEY + "-" + filename.removesuffix(".webp"))
-        subprocess.run([pdftoppm, "-f", str(page_no), "-l", str(page_no), "-singlefile", "-scale-to", "1500", "-png", pdf_path, str(prefix)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-        image = Image.open(str(prefix) + ".png").convert("RGB")
-        image.save(target, quality=82, method=4)
+        (pdf_path, page_no), (_entry, _filename, image_reference) = item
+        target = public_path(image_reference)
+        if target.exists():
+            return
+        render_pdf_page_avif(
+            pdf_path,
+            page_no,
+            target,
+            pdftoppm="pdftoppm",
+            scale_to=1500,
+            crf=30,
+        )
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         list(pool.map(render, render_jobs.items()))
     print(f"rendered lecture pages: {len(render_jobs)}")

@@ -33,7 +33,7 @@ function evidence(lectureNumber, page, description) {
   return {
     lectureId: lecture.id,
     page,
-    image: `surgery/lecture-pages/lecture-${lectureNumber}-page-${String(page).padStart(2, '0')}.webp`,
+    image: `surgery/lecture-pages/lecture-${lectureNumber}-page-${String(page).padStart(2, '0')}.avif`,
     title: `${lecture.title}第${page}页`,
     description,
   }

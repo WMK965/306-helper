@@ -11,6 +11,8 @@ import json
 import re
 from pypdf import PdfReader
 
+from site_image_utils import convert_to_avif, probe_image, public_path, stage_exam_reference
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_NAME = '【内科含诊断】阶段考试 天天师兄27考研 带动复习！.pdf'
 SOURCE = Path('/Users/ray/Downloads') / SOURCE_NAME
@@ -162,14 +164,14 @@ def build():
             if context:
                 s['optionCategory'] = category
             if n == 30:
-                s.update(image=f'med/{KEY}/q030-ecg.webp', imageAlt='阶段考试第30题原始心电图')
+                s.update(image=stage_exam_reference('med', KEY, 'q030-ecg.avif'), imageAlt='阶段考试第30题原始心电图')
             g['stems'].append(s)
         groups.append(g)
         number = end+1
     return {'meta':{'title':'内科含诊断·阶段考试','sourceName':SOURCE_NAME,'sourcePages':21,
                     'groupCount':len(groups),'stemCount':116,'answerRows':ANSWER_ROWS,
                     'answerNote':'按用户提供的答案图逐题对应，不代表已进行讲义答案勘误。'},
-            'groups':groups,'pages':[{'page':n,'sourceKey':KEY,'image':f'med/{KEY}/page-{n:02d}.webp'} for n in range(1,22)]}
+            'groups':groups,'pages':[{'page':n,'sourceKey':KEY,'image':stage_exam_reference('med', KEY, f'page-{n:02d}.avif')} for n in range(1,22)]}
 
 
 def main():
@@ -179,18 +181,17 @@ def main():
     args = parser.parse_args()
     data = build()
     if args.images:
-        from PIL import Image
-        dest = ROOT / 'public/med' / KEY
-        dest.mkdir(parents=True, exist_ok=True)
         for n in range(1,22):
-            im = Image.open(args.images/f'page-{n:02d}.png').convert('RGB')
-            im.save(dest/f'page-{n:02d}.webp', quality=90)
+            source = args.images/f'page-{n:02d}.png'
+            target = public_path(stage_exam_reference('med', KEY, f'page-{n:02d}.avif'))
+            convert_to_avif(source, target)
             if n == 6:
-                scale = im.width/595.32
+                scale = probe_image(source)['width']/595.32
                 # Original embedded ECG bounds from PDF page 6; no redrawing.
                 box = tuple(round(v*scale) for v in (89,403,506,693))
-                im.crop(box).save(dest/'q030-ecg.webp', quality=95)
-        print('21 source pages and question30 ECG rendered.')
+                ecg_target = public_path(stage_exam_reference('med', KEY, 'q030-ecg.avif'))
+                convert_to_avif(source, ecg_target, crop=box)
+        print('21 source pages and question30 ECG rendered as AVIF.')
     elif args.check:
         assert json.loads(TARGET.read_text()) == data
         print('116 questions, 6 shared cases, 108 groups, all answers and chapter assignments: PASS')

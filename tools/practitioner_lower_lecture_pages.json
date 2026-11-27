@@ -9,7 +9,7 @@
       "wordPage": 6,
       "collectionPage": 6,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-006.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-006.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -20,7 +20,7 @@
       "wordPage": 5,
       "collectionPage": 5,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-005.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-005.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -31,7 +31,7 @@
       "wordPage": 50,
       "collectionPage": 59,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-059.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-059.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -42,7 +42,7 @@
       "wordPage": 30,
       "collectionPage": 35,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-035.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-035.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -53,7 +53,7 @@
       "wordPage": 33,
       "collectionPage": 39,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-039.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-039.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -64,7 +64,7 @@
       "wordPage": 36,
       "collectionPage": 43,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-043.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-043.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -75,7 +75,7 @@
       "wordPage": 33,
       "collectionPage": 39,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-039.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-039.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -86,7 +86,7 @@
       "wordPage": null,
       "collectionPage": 43,
       "textSimilarity": null,
-      "image": "site-assets/med-review-20261022-avif/page-043.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-043.avif",
       "scope": "chapter-background",
       "notice": "本页补充肺炎病原学检查；合集未直接覆盖移植后巨细胞病毒肺炎的更昔洛韦治疗。"
     },
@@ -97,7 +97,7 @@
       "wordPage": 33,
       "collectionPage": 39,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-039.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-039.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -108,7 +108,7 @@
       "wordPage": 43,
       "collectionPage": 51,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-051.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-051.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -119,7 +119,7 @@
       "wordPage": 42,
       "collectionPage": 50,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-050.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-050.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -130,7 +130,7 @@
       "wordPage": 20,
       "collectionPage": 23,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-023.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-023.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -141,7 +141,7 @@
       "wordPage": 21,
       "collectionPage": 24,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-024.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-024.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -152,7 +152,7 @@
       "wordPage": 19,
       "collectionPage": 22,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-022.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-022.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -163,7 +163,7 @@
       "wordPage": 76,
       "collectionPage": 90,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-090.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-090.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -174,7 +174,7 @@
       "wordPage": 72,
       "collectionPage": 86,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-086.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-086.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -185,7 +185,7 @@
       "wordPage": 72,
       "collectionPage": 86,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-086.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-086.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -196,7 +196,7 @@
       "wordPage": 57,
       "collectionPage": 67,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-067.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-067.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -207,7 +207,7 @@
       "wordPage": null,
       "collectionPage": 71,
       "textSimilarity": null,
-      "image": "site-assets/med-review-20261022-avif/page-071.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-071.avif",
       "scope": "chapter-background",
       "notice": "本页补充呼吸衰竭分类与氧疗；合集未直接比较各吸氧装置的氧浓度稳定性。"
     },
@@ -218,7 +218,7 @@
       "wordPage": 354,
       "collectionPage": 432,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-432.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-432.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -229,7 +229,7 @@
       "wordPage": 354,
       "collectionPage": 432,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-432.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-432.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -240,7 +240,7 @@
       "wordPage": 368,
       "collectionPage": 449,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-449.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-449.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -251,7 +251,7 @@
       "wordPage": 388,
       "collectionPage": 469,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-469.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-469.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -262,7 +262,7 @@
       "wordPage": 316,
       "collectionPage": 389,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-389.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-389.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -273,7 +273,7 @@
       "wordPage": 382,
       "collectionPage": 463,
       "textSimilarity": 0.9988,
-      "image": "site-assets/med-review-20261022-avif/page-463.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-463.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -284,7 +284,7 @@
       "wordPage": 373,
       "collectionPage": 454,
       "textSimilarity": 0.9979,
-      "image": "site-assets/med-review-20261022-avif/page-454.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-454.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -295,7 +295,7 @@
       "wordPage": 367,
       "collectionPage": 448,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-448.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-448.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -306,7 +306,7 @@
       "wordPage": 381,
       "collectionPage": 462,
       "textSimilarity": 0.9874,
-      "image": "site-assets/med-review-20261022-avif/page-462.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-462.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -317,7 +317,7 @@
       "wordPage": 381,
       "collectionPage": 462,
       "textSimilarity": 0.9874,
-      "image": "site-assets/med-review-20261022-avif/page-462.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-462.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -328,7 +328,7 @@
       "wordPage": 388,
       "collectionPage": 469,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-469.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-469.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -339,7 +339,7 @@
       "wordPage": 337,
       "collectionPage": 412,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-412.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-412.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -350,7 +350,7 @@
       "wordPage": 334,
       "collectionPage": 409,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-409.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-409.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -361,7 +361,7 @@
       "wordPage": 337,
       "collectionPage": 412,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-412.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-412.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -372,7 +372,7 @@
       "wordPage": 339,
       "collectionPage": 414,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-414.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-414.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -383,7 +383,7 @@
       "wordPage": 337,
       "collectionPage": 412,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-412.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-412.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -394,7 +394,7 @@
       "wordPage": 396,
       "collectionPage": 480,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-480.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-480.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -405,7 +405,7 @@
       "wordPage": 340,
       "collectionPage": 415,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-415.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-415.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -416,7 +416,7 @@
       "wordPage": 354,
       "collectionPage": 432,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-432.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-432.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -427,7 +427,7 @@
       "wordPage": 313,
       "collectionPage": 386,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-386.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-386.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -438,7 +438,7 @@
       "wordPage": 312,
       "collectionPage": 385,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-385.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-385.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -449,7 +449,7 @@
       "wordPage": 295,
       "collectionPage": 365,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-365.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-365.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -460,7 +460,7 @@
       "wordPage": 296,
       "collectionPage": 366,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-366.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-366.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -471,7 +471,7 @@
       "wordPage": 296,
       "collectionPage": 366,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-366.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-366.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -482,7 +482,7 @@
       "wordPage": 327,
       "collectionPage": 401,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-401.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-401.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -493,7 +493,7 @@
       "wordPage": 322,
       "collectionPage": 396,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-396.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-396.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -504,7 +504,7 @@
       "wordPage": 297,
       "collectionPage": 367,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-367.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-367.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -515,7 +515,7 @@
       "wordPage": 307,
       "collectionPage": 379,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-379.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-379.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -526,7 +526,7 @@
       "wordPage": 83,
       "collectionPage": 99,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-099.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-099.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -537,7 +537,7 @@
       "wordPage": null,
       "collectionPage": 102,
       "textSimilarity": null,
-      "image": "site-assets/med-review-20261022-avif/page-102.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-102.avif",
       "scope": "chapter-background",
       "notice": "本页补充萎缩性胃炎的胃镜与病理表现；合集未直接给出本题胃蛋白酶原Ⅰ/Ⅱ的选项依据。"
     },
@@ -548,7 +548,7 @@
       "wordPage": 85,
       "collectionPage": 102,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-102.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-102.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -559,7 +559,7 @@
       "wordPage": 85,
       "collectionPage": 102,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-102.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-102.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -570,7 +570,7 @@
       "wordPage": 86,
       "collectionPage": 103,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-103.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-103.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -581,7 +581,7 @@
       "wordPage": 91,
       "collectionPage": 109,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-109.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-109.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -592,7 +592,7 @@
       "wordPage": 90,
       "collectionPage": 108,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-108.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-108.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -603,7 +603,7 @@
       "wordPage": 90,
       "collectionPage": 108,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-108.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-108.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -614,7 +614,7 @@
       "wordPage": 89,
       "collectionPage": 107,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-107.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-107.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -625,7 +625,7 @@
       "wordPage": 100,
       "collectionPage": 121,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-121.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-121.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -636,7 +636,7 @@
       "wordPage": 105,
       "collectionPage": 127,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-127.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-127.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -647,7 +647,7 @@
       "wordPage": 110,
       "collectionPage": 133,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-133.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-133.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -658,7 +658,7 @@
       "wordPage": 111,
       "collectionPage": 134,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-134.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-134.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -669,7 +669,7 @@
       "wordPage": 129,
       "collectionPage": 155,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-155.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-155.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -680,7 +680,7 @@
       "wordPage": 113,
       "collectionPage": 137,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-137.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-137.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -691,7 +691,7 @@
       "wordPage": 96,
       "collectionPage": 114,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-114.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-114.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -702,7 +702,7 @@
       "wordPage": 114,
       "collectionPage": 138,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-138.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-138.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -713,7 +713,7 @@
       "wordPage": 136,
       "collectionPage": 164,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-164.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-164.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -724,7 +724,7 @@
       "wordPage": 139,
       "collectionPage": 167,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-167.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-167.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -735,7 +735,7 @@
       "wordPage": 96,
       "collectionPage": 114,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-114.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-114.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -746,7 +746,7 @@
       "wordPage": 96,
       "collectionPage": 114,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-114.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-114.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -757,7 +757,7 @@
       "wordPage": 153,
       "collectionPage": 186,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-186.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-186.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -768,7 +768,7 @@
       "wordPage": 155,
       "collectionPage": 188,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-188.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-188.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -779,7 +779,7 @@
       "wordPage": 159,
       "collectionPage": 194,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-194.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-194.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -790,7 +790,7 @@
       "wordPage": 160,
       "collectionPage": 195,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-195.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-195.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -801,7 +801,7 @@
       "wordPage": 159,
       "collectionPage": 194,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-194.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-194.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -812,7 +812,7 @@
       "wordPage": 164,
       "collectionPage": 199,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-199.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-199.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -823,7 +823,7 @@
       "wordPage": null,
       "collectionPage": 180,
       "textSimilarity": null,
-      "image": "site-assets/med-review-20261023/page-180.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-180.avif",
       "scope": "chapter-background",
       "notice": "本页补充慢性肾盂肾炎的诊断特点；原解析已提示本题血块性血尿、单侧腰痛与所给答案证据不充分。"
     },
@@ -834,7 +834,7 @@
       "wordPage": 148,
       "collectionPage": 179,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-179.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-179.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -845,7 +845,7 @@
       "wordPage": null,
       "collectionPage": 186,
       "textSimilarity": null,
-      "image": "site-assets/med-review-20261023/page-186.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-186.avif",
       "scope": "chapter-background",
       "notice": "本页补充急性肾损伤的病因分类；合集未直接列出本题对比剂相关肾损伤。"
     },
@@ -856,7 +856,7 @@
       "wordPage": 153,
       "collectionPage": 186,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-186.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-186.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -867,7 +867,7 @@
       "wordPage": 154,
       "collectionPage": 187,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-187.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-187.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -878,7 +878,7 @@
       "wordPage": 7,
       "collectionPage": 6,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-007.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-007.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -889,7 +889,7 @@
       "wordPage": 208,
       "collectionPage": 254,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-254.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-254.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -900,7 +900,7 @@
       "wordPage": 214,
       "collectionPage": 261,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-261.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-261.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -911,7 +911,7 @@
       "wordPage": 219,
       "collectionPage": 266,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-266.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-266.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -922,7 +922,7 @@
       "wordPage": 212,
       "collectionPage": 259,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-259.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-259.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -933,7 +933,7 @@
       "wordPage": 212,
       "collectionPage": 259,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-259.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-259.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -944,7 +944,7 @@
       "wordPage": 219,
       "collectionPage": 266,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-266.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-266.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -955,7 +955,7 @@
       "wordPage": 215,
       "collectionPage": 262,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-262.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-262.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -966,7 +966,7 @@
       "wordPage": 212,
       "collectionPage": 259,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-259.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-259.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -977,7 +977,7 @@
       "wordPage": 222,
       "collectionPage": 271,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-271.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-271.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -988,7 +988,7 @@
       "wordPage": 222,
       "collectionPage": 271,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-271.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-271.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -999,7 +999,7 @@
       "wordPage": 234,
       "collectionPage": 287,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-287.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-287.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1010,7 +1010,7 @@
       "wordPage": 235,
       "collectionPage": 288,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-288.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-288.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1021,7 +1021,7 @@
       "wordPage": 244,
       "collectionPage": 300,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-300.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-300.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1032,7 +1032,7 @@
       "wordPage": 253,
       "collectionPage": 312,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-312.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-312.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1043,7 +1043,7 @@
       "wordPage": 253,
       "collectionPage": 312,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-312.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-312.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1054,7 +1054,7 @@
       "wordPage": 258,
       "collectionPage": 318,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-318.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-318.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1065,7 +1065,7 @@
       "wordPage": 261,
       "collectionPage": 321,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-321.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-321.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1076,7 +1076,7 @@
       "wordPage": 262,
       "collectionPage": 322,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-322.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-322.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1087,7 +1087,7 @@
       "wordPage": 256,
       "collectionPage": 316,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-316.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-316.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1098,7 +1098,7 @@
       "wordPage": 257,
       "collectionPage": 317,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-317.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-317.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1109,7 +1109,7 @@
       "wordPage": 279,
       "collectionPage": 344,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-344.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-344.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1120,7 +1120,7 @@
       "wordPage": 274,
       "collectionPage": 338,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-338.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-338.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1131,7 +1131,7 @@
       "wordPage": 274,
       "collectionPage": 338,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-338.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-338.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1142,7 +1142,7 @@
       "wordPage": 271,
       "collectionPage": 334,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-334.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-334.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1153,7 +1153,7 @@
       "wordPage": 289,
       "collectionPage": 357,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-357.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-357.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1164,7 +1164,7 @@
       "wordPage": 289,
       "collectionPage": 357,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-357.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-357.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1175,7 +1175,7 @@
       "wordPage": null,
       "collectionPage": 356,
       "textSimilarity": null,
-      "image": "site-assets/med-review-20261023/page-356.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-356.avif",
       "scope": "chapter-background",
       "notice": "本页仅作中毒章节对照，列举的是硝基苯等中毒；合集未直接覆盖急性苯中毒的中枢神经系统损害，不能与硝基苯混同。"
     },
@@ -1186,7 +1186,7 @@
       "wordPage": null,
       "collectionPage": 356,
       "textSimilarity": null,
-      "image": "site-assets/med-review-20261023/page-356.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-356.avif",
       "scope": "chapter-background",
       "notice": "本页仅作中毒章节对照，列举的是硝基苯等中毒；合集未直接覆盖慢性苯中毒的骨髓造血损害，不能与硝基苯混同。"
     },
@@ -1197,7 +1197,7 @@
       "wordPage": 288,
       "collectionPage": 356,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261023/page-356.avif",
+      "image": "med/lecture-collections/med-review-20261023/page-356.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1208,7 +1208,7 @@
       "wordPage": 283,
       "collectionPage": 230,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-283.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-283.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1219,7 +1219,7 @@
       "wordPage": 237,
       "collectionPage": 193,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-237.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-237.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1230,7 +1230,7 @@
       "wordPage": 239,
       "collectionPage": 195,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-239.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-239.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1241,7 +1241,7 @@
       "wordPage": 263,
       "collectionPage": 214,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-263.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-263.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1252,7 +1252,7 @@
       "wordPage": 283,
       "collectionPage": 230,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-283.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-283.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1263,7 +1263,7 @@
       "wordPage": 244,
       "collectionPage": 199,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-244.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-244.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1274,7 +1274,7 @@
       "wordPage": 253,
       "collectionPage": 206,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-253.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-253.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1285,7 +1285,7 @@
       "wordPage": 253,
       "collectionPage": 206,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-253.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-253.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1296,7 +1296,7 @@
       "wordPage": 253,
       "collectionPage": 206,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-253.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-253.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1307,7 +1307,7 @@
       "wordPage": 248,
       "collectionPage": 202,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-248.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-248.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1318,7 +1318,7 @@
       "wordPage": 250,
       "collectionPage": 204,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-250.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-250.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1329,7 +1329,7 @@
       "wordPage": 5,
       "collectionPage": 4,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-005.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-005.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1340,7 +1340,7 @@
       "wordPage": 6,
       "collectionPage": 5,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-006.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-006.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1351,7 +1351,7 @@
       "wordPage": 5,
       "collectionPage": 4,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-005.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-005.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1362,7 +1362,7 @@
       "wordPage": 24,
       "collectionPage": 20,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-024.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-024.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1373,7 +1373,7 @@
       "wordPage": 23,
       "collectionPage": 19,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-023.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-023.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1384,7 +1384,7 @@
       "wordPage": 63,
       "collectionPage": 75,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-075.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-075.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1395,7 +1395,7 @@
       "wordPage": 64,
       "collectionPage": 76,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-076.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-076.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1406,7 +1406,7 @@
       "wordPage": 65,
       "collectionPage": 77,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-077.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-077.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1417,7 +1417,7 @@
       "wordPage": 93,
       "collectionPage": 111,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-111.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-111.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1428,7 +1428,7 @@
       "wordPage": 34,
       "collectionPage": 27,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-034.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-034.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1439,7 +1439,7 @@
       "wordPage": 93,
       "collectionPage": 111,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-111.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-111.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1450,7 +1450,7 @@
       "wordPage": 264,
       "collectionPage": 215,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-264.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-264.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1461,7 +1461,7 @@
       "wordPage": 93,
       "collectionPage": 111,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-111.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-111.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1472,7 +1472,7 @@
       "wordPage": 33,
       "collectionPage": 26,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-033.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-033.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1483,7 +1483,7 @@
       "wordPage": 38,
       "collectionPage": 30,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-038.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-038.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1494,7 +1494,7 @@
       "wordPage": 38,
       "collectionPage": 30,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-038.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-038.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1505,7 +1505,7 @@
       "wordPage": 76,
       "collectionPage": 61,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-076.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-076.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1516,7 +1516,7 @@
       "wordPage": 140,
       "collectionPage": 168,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/med-page-168.webp",
+      "image": "med/lecture-collections/practitioner-lower-lectures-20261122/med-page-168.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1527,7 +1527,7 @@
       "wordPage": 54,
       "collectionPage": 43,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-054.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-054.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1538,7 +1538,7 @@
       "wordPage": 58,
       "collectionPage": 46,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-058.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-058.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1549,7 +1549,7 @@
       "wordPage": 56,
       "collectionPage": 44,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-056.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-056.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1560,7 +1560,7 @@
       "wordPage": 58,
       "collectionPage": 46,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-058.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-058.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1571,7 +1571,7 @@
       "wordPage": 71,
       "collectionPage": 57,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-071.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-071.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1582,7 +1582,7 @@
       "wordPage": 62,
       "collectionPage": 49,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-062.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-062.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1593,7 +1593,7 @@
       "wordPage": 62,
       "collectionPage": 49,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-062.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-062.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1604,7 +1604,7 @@
       "wordPage": 70,
       "collectionPage": 56,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-070.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-070.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1615,7 +1615,7 @@
       "wordPage": 83,
       "collectionPage": 66,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-083.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-083.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1626,7 +1626,7 @@
       "wordPage": 84,
       "collectionPage": 67,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-084.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-084.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1637,7 +1637,7 @@
       "wordPage": 119,
       "collectionPage": 144,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-144.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-144.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1648,7 +1648,7 @@
       "wordPage": 101,
       "collectionPage": 81,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-101.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-101.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1659,7 +1659,7 @@
       "wordPage": 99,
       "collectionPage": 79,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-099.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-099.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1670,7 +1670,7 @@
       "wordPage": 101,
       "collectionPage": 81,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-101.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-101.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1681,7 +1681,7 @@
       "wordPage": 109,
       "collectionPage": 89,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-109.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-109.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1692,7 +1692,7 @@
       "wordPage": 110,
       "collectionPage": 90,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-110.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-110.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1703,7 +1703,7 @@
       "wordPage": 94,
       "collectionPage": 112,
       "textSimilarity": 1.0,
-      "image": "site-assets/med-review-20261022-avif/page-112.avif",
+      "image": "med/lecture-collections/med-review-20261022/page-112.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1714,7 +1714,7 @@
       "wordPage": 124,
       "collectionPage": 101,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-124.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-124.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1725,7 +1725,7 @@
       "wordPage": 134,
       "collectionPage": 109,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-134.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-134.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1736,7 +1736,7 @@
       "wordPage": 135,
       "collectionPage": 110,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-135.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-135.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1747,7 +1747,7 @@
       "wordPage": 136,
       "collectionPage": 111,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-136.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-136.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1758,7 +1758,7 @@
       "wordPage": 129,
       "collectionPage": 105,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-129.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-129.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1769,7 +1769,7 @@
       "wordPage": 131,
       "collectionPage": 107,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-131.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-131.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1780,7 +1780,7 @@
       "wordPage": null,
       "collectionPage": 64,
       "textSimilarity": null,
-      "image": "site-assets/practitioner-lower-lectures-20261122/surgery-page-064.webp",
+      "image": "surgery/lecture-collections/practitioner-lower-lectures-20261122/surgery-page-064.avif",
       "scope": "chapter-background",
       "notice": "本页补充鞘膜积液与腹外疝的鉴别；合集未直接覆盖成人巨大鞘膜积液的术式选择。"
     },
@@ -1791,7 +1791,7 @@
       "wordPage": 229,
       "collectionPage": 188,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-229.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-229.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1802,7 +1802,7 @@
       "wordPage": 208,
       "collectionPage": 171,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-208.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-208.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1813,7 +1813,7 @@
       "wordPage": 218,
       "collectionPage": 181,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-218.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-218.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1824,7 +1824,7 @@
       "wordPage": 228,
       "collectionPage": 187,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-228.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-228.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1835,7 +1835,7 @@
       "wordPage": 153,
       "collectionPage": 124,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-153.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-153.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1846,7 +1846,7 @@
       "wordPage": 208,
       "collectionPage": 172,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261124/q059-page-172.avif",
+      "image": "surgery/lecture-collections/practitioner-lower-lectures-20261124/q059-page-172.avif",
       "scope": "reviewed-knowledge-point",
       "notice": "肱骨外科颈无移位骨折：NeerⅠ型、轻度移位Ⅱ型采用三角巾悬吊。"
     },
@@ -1857,7 +1857,7 @@
       "wordPage": 212,
       "collectionPage": 175,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-212.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-212.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1868,7 +1868,7 @@
       "wordPage": 228,
       "collectionPage": 187,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-228.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-228.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1879,7 +1879,7 @@
       "wordPage": 228,
       "collectionPage": 187,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-228.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-228.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1890,7 +1890,7 @@
       "wordPage": 216,
       "collectionPage": 179,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-216.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-216.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1901,7 +1901,7 @@
       "wordPage": 217,
       "collectionPage": 180,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261124/q064-page-180.avif",
+      "image": "surgery/lecture-collections/practitioner-lower-lectures-20261124/q064-page-180.avif",
       "scope": "reviewed-knowledge-point",
       "notice": "股骨干下1/3骨折：近折端向前、远折端向后移位。"
     },
@@ -1912,7 +1912,7 @@
       "wordPage": 218,
       "collectionPage": 181,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-218.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-218.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1923,7 +1923,7 @@
       "wordPage": 157,
       "collectionPage": 128,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-157.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-157.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1934,7 +1934,7 @@
       "wordPage": 212,
       "collectionPage": 175,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-212.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-212.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1945,7 +1945,7 @@
       "wordPage": 159,
       "collectionPage": 128,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-157.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-157.avif",
       "scope": "reviewed-knowledge-point",
       "notice": "已按腓总神经损伤对照表复核，替代原Word索引对应的相关真题页。"
     },
@@ -1956,7 +1956,7 @@
       "wordPage": 202,
       "collectionPage": 167,
       "textSimilarity": 1.0,
-      "image": "site-assets/practitioner-lower-lectures-20261122/surgery-page-167.webp",
+      "image": "surgery/lecture-collections/practitioner-lower-lectures-20261122/surgery-page-167.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1967,7 +1967,7 @@
       "wordPage": 190,
       "collectionPage": 156,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-190.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-190.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1978,7 +1978,7 @@
       "wordPage": 165,
       "collectionPage": 134,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-165.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-165.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -1989,7 +1989,7 @@
       "wordPage": 215,
       "collectionPage": 178,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-215.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-215.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2000,7 +2000,7 @@
       "wordPage": 172,
       "collectionPage": 140,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-172.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-172.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2011,7 +2011,7 @@
       "wordPage": 172,
       "collectionPage": 140,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-172.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-172.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2022,7 +2022,7 @@
       "wordPage": 173,
       "collectionPage": 141,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-173.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-173.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2033,7 +2033,7 @@
       "wordPage": 179,
       "collectionPage": 146,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-179.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-179.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2044,7 +2044,7 @@
       "wordPage": 178,
       "collectionPage": 145,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-178.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-178.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2055,7 +2055,7 @@
       "wordPage": 178,
       "collectionPage": 145,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-178.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-178.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2066,7 +2066,7 @@
       "wordPage": 178,
       "collectionPage": 145,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-178.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-178.avif",
       "scope": "word-page-index",
       "notice": ""
     },
@@ -2077,7 +2077,7 @@
       "wordPage": 178,
       "collectionPage": 145,
       "textSimilarity": 1.0,
-      "image": "site-assets/surgery-review-20261023/page-178.avif",
+      "image": "surgery/lecture-collections/surgery-review-20261023/page-178.avif",
       "scope": "word-page-index",
       "notice": ""
     }

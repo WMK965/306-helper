@@ -12,13 +12,13 @@ import string
 import subprocess
 import tempfile
 
-from PIL import Image
+from site_image_utils import convert_to_avif, lecture_reference, public_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW = ROOT / "tools/assets/endocrine-summary-reviewed.json"
 OUTPUT = ROOT / "src/data/physiology-endocrine-summary-data.json"
-IMAGE_DIR = ROOT / "public/physiology/lecture-pages"
+IMAGE_DIR = public_path("physiology/lecture-pages")
 SOURCE_KEY = "physiology-endocrine-summary-2026-10"
 SHUFFLE_VERSION = 1
 
@@ -74,13 +74,16 @@ def main() -> None:
                 str(args.lecture_pdf), str(prefix),
             ], check=True)
             for page in [4, 5, 6]:
-                with Image.open(Path(tmp) / f"page-{page}.png") as image:
-                    image.convert("RGB").save(IMAGE_DIR / f"lecture-40-page-{page:02d}.webp", quality=90, method=6)
+                convert_to_avif(
+                    Path(tmp) / f"page-{page}.png",
+                    IMAGE_DIR / f"lecture-40-page-{page:02d}.avif",
+                    crf=30,
+                )
 
     pages = [{
         "page": number,
         "sourceKey": SOURCE_KEY,
-        "image": f"physiology/lecture-pages/lecture-40-page-{number:02d}.webp",
+        "image": lecture_reference("physiology", f"lecture-40-page-{number:02d}.avif"),
         "topic": "内分泌",
     } for number in [4, 5, 6]]
     for page in pages:
@@ -110,7 +113,7 @@ def main() -> None:
                 "page": primary_page,
                 "pageLabel": "对应第 " + "、".join(map(str, group["sourcePages"])) + " 页",
                 "title": f"第40讲第{primary_page}页：内分泌小结",
-                "image": f"physiology/lecture-pages/lecture-40-page-{primary_page:02d}.webp",
+                "image": lecture_reference("physiology", f"lecture-40-page-{primary_page:02d}.avif"),
                 "method": "2027讲义小结改编，用户确认精简合并版后导入",
             },
         })

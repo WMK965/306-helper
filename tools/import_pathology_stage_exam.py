@@ -12,6 +12,8 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
+from site_image_utils import convert_to_avif, public_path, stage_exam_reference
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_NAME = '【病理】阶段考试 天天师兄27考研 不要焦虑！.pdf'
 SOURCE = Path('/Users/ray/Downloads') / SOURCE_NAME
@@ -117,7 +119,7 @@ def build():
                 'answerNote':'按用户提供的答案图逐题对应，不代表已进行讲义答案勘误。'},
         'topics':['淋巴造血系统','泌尿系统'],
         'groups':groups,
-        'pages':[{'page':n,'sourceKey':KEY,'image':f'pathology/{KEY}/page-{n:02d}.webp'} for n in range(1,9)],
+        'pages':[{'page':n,'sourceKey':KEY,'image':stage_exam_reference('pathology', KEY, f'page-{n:02d}.avif')} for n in range(1,9)],
     }
 
 
@@ -128,13 +130,10 @@ def main():
     args = parser.parse_args()
     data = build()
     if args.images:
-        from PIL import Image
-        dest = ROOT / 'public/pathology' / KEY
-        dest.mkdir(parents=True, exist_ok=True)
         for n in range(1,9):
-            with Image.open(args.images/f'page-{n}.png') as im:
-                im.convert('RGB').save(dest/f'page-{n:02d}.webp', quality=92)
-        print('8 original source pages converted.')
+            target = public_path(stage_exam_reference('pathology', KEY, f'page-{n:02d}.avif'))
+            convert_to_avif(args.images/f'page-{n}.png', target)
+        print('8 original source pages converted to AVIF.')
     elif args.check:
         assert json.loads(TARGET.read_text()) == data
         print('51 questions, 204 choices, 51 screenshot answers, chapter assignments: PASS')

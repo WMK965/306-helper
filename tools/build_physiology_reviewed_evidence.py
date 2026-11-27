@@ -41,7 +41,7 @@ def main():
                 "lectureId": lecture["id"], "lectureNumber": lecture["number"],
                 "pageLabel": f"合集PDF第{number}页 · 第{lecture['number']}讲第{local}页",
                 "title": f"{lecture['title']} · 合集第{number}页",
-                "image": f"physiology/lecture-pages/collection-{review['sourceSha256'][:8]}-page-{number:03}.webp",
+                "image": f"physiology/lecture-collections/collection-{review['sourceSha256'][:8]}/page-{number:03}.avif",
             }
         record = {
             "pages": [page_id(n) for n in all_numbers],

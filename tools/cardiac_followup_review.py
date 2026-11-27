@@ -42,7 +42,7 @@ def repair_cardiac_followup(payload):
         g['lectureIds'] = [lid]
         g['lectureEvidence'] = {
             'lectureId': lid, 'page': page,
-            'image': f'med/lecture-pages/{lid}-page-{page:02d}.webp',
+            'image': f'med/lecture-pages/{lid}-page-{page:02d}.avif',
             'title': f'第{lecture}讲第{page}页：'+('冠心病心电图定位' if lecture == 54 else '心律失常'),
             'description': f'对应第{lecture}讲第{page}页讲义。',
         }

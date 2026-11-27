@@ -61,7 +61,7 @@ test('all split groups retain the corrected antimetabolite table reference', () 
     assert.equal(evidence.sourceBookPage, 65)
     assert.equal(evidence.page, 6)
     assert.match(evidence.pageLabel, /65.*80/)
-    assert.match(evidence.image, /lecture-09-page-06.webp$/)
+    assert.match(evidence.image, /lecture-09-page-06.avif$/)
     assert.ok(existsSync(new URL(`../public/${evidence.image}`, import.meta.url)))
   }
 })
