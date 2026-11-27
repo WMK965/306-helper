@@ -37,9 +37,6 @@ TEXT_SUFFIXES = {
 }
 SKIP_DIRS = {
     ".git",
-    ".next",
-    ".wrangler",
-    "dist",
     "dist-pages",
     "node_modules",
     "refactor",

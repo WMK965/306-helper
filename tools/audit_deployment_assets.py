@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only audit for public images and Sites deployment archives."""
+"""Read-only audit for public/resources images and the Pages build output."""
 
 from __future__ import annotations
 

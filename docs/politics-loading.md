@@ -7,8 +7,8 @@ publications this remained on the loading screen after 20 seconds at 200 KiB/s.
 The six datasets now contain only question text and image paths. The 243 unique
 WebP images were decoded without changing their bytes; their SHA-256 prefixes
 form the public filenames. Proof images load only when the reader opens a
-source-proof control. Both Sites' external image base and the GitHub Pages
-repository subdirectory must remain supported.
+source-proof control. The GitHub Pages repository subdirectory must remain
+supported.
 
 All 149 daily-workbook stems are now text, with numbered blank markers. Original
 question IDs and source-page references remain. Existing matching, judgement,
@@ -37,6 +37,4 @@ path, so refreshing the political module stays in that subject.
 The original political directory also required `Array.prototype.at`, which
 is absent on older iPad browsers. Entry no longer requires that built-in,
 and the migration avoids `Object.hasOwn` for the same compatibility reason.
-The Sites router itself also uses `Object.hasOwn` before the workbench mounts.
-The root document installs that missing built-in before router scripts run;
-production-browser checks disable both APIs to cover the complete entry path.
+Production-browser checks disable both APIs to cover the complete Vite entry path.

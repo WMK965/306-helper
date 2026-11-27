@@ -3,11 +3,7 @@ node_modules/
 .pnpm-store/
 
 # Build Outputs
-dist/
 dist-pages/
-.next/
-.vercel/
-.wrangler/
 
 # Caches
 .cache/

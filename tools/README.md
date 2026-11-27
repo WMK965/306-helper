@@ -9,8 +9,7 @@ tools/
   *.py / *.mjs / *.swift   # 内容导入、生成、审计、修复与 OCR
   site_image_utils.py      # 站点图片路径和 ffmpeg/ffprobe AVIF 工具
   assets/                  # 审核清单和导入输入
-  build/
-    sites-vite-plugin.ts    # OpenAI Sites 构建资源复制插件
+  copy-pages-fallback.mjs  # 为 GitHub Pages 生成 404.html
   pdf/
     build_image_pdf.py      # 将渲染页组成 PDF
     compress_embedded_images.py
@@ -47,7 +46,6 @@ python tools/optimize_site_images.py --dry-run
 python tools/audit_deployment_assets.py --skip-visual-duplicates
 pnpm run audit:content
 pnpm run audit:deployment-assets
-pnpm run check:sites-artifact
 pnpm run build
 pnpm run build:pages
 ```

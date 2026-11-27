@@ -15,7 +15,7 @@ import { chapterLectureIds, organizeChapterPractice, originalQuestionsFirst } fr
 import { matchShortcut, optionShortcut, shortcutCharacter } from './keyboard-shortcuts.js'
 import { fillNavigationTarget } from './fill-navigation.js'
 import { assetPath } from './asset-path.js'
-import { EncouragementDialog, PracticeSettingsDialog, StudySiteNotice, usePracticeEncouragement, VisitorCount } from './StudySupport.jsx'
+import { EncouragementDialog, PracticeSettingsDialog, StudySiteNotice, usePracticeEncouragement } from './StudySupport.jsx'
 import { groupHasResponses } from './study-milestones.js'
 
 const NumericMemory = lazy(() => import('./NumericMemory.jsx'))
@@ -1647,7 +1647,6 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
 
       {showSource && currentPage && <SourceModal group={group} page={currentPage} pages={content.pages} sourceName={group.sourceName || subjectConfig.sourceName} onClose={() => setShowSource(false)} />}
       {showLectureEvidence && <LectureEvidenceModal notice={group.lectureEvidenceNotice} pages={group.lectureEvidencePages} evidence={typeof showLectureEvidence === 'object' ? showLectureEvidence : group.lectureEvidence} onClose={() => setShowLectureEvidence(false)} />}
-      <VisitorCount />
       {showSiteNotice && <StudySiteNotice onClose={dismissSiteNotice} />}
       {showPracticeSettings && <PracticeSettingsDialog enabled={popupsEnabled} onChange={setPopupsEnabled} onClose={() => setShowPracticeSettings(false)} />}
       {encouragement && <EncouragementDialog notice={encouragement} onDismiss={dismissEncouragement} />}

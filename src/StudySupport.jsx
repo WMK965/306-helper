@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { advancePractice, completePracticeGroup, HALF_HOUR, newPractice, NOTICE_GROUP_INTERVAL, NOTICE_TIME_INTERVAL, restorePractice, takePracticeNotice } from './study-milestones.js'
 import { drawEncouragement } from './encouragements.js'
-import { countVisitors, readVisitorCache, writeVisitorCache, visitorDay, LEGACY_VISITOR_CACHE_KEY, VISITOR_START } from './visitor-counts.js'
 
 const SESSION_KEY = 'study-practice-session-v1'
 const MESSAGE_KEY = 'study-encouragement-deck-v3'
@@ -175,64 +174,4 @@ export function EncouragementDialog({ notice, onDismiss }) {
       <div className="encouragement-actions"><button className="ghost-button" onClick={() => onDismiss(true)}>休息一下</button><button className="primary-button" onClick={() => onDismiss(false)}>继续练习 <span aria-hidden="true">→</span></button></div>
     </section>
   </div>
-}
-
-export function VisitorCount() {
-  const [counts, setCounts] = useState(null)
-  const [unavailable, setUnavailable] = useState(false)
-  const [loading, setLoading] = useState(true)
-  const retryNow = useRef(() => {})
-  const [legacySnapshot, setLegacySnapshot] = useState(null)
-  const [recoveryView, setRecoveryView] = useState(false)
-  useEffect(() => {
-    let active = true
-    let retry
-    let failures = 0
-    let running = false
-    try { setLegacySnapshot(readVisitorCache(localStorage, Date.now(), LEGACY_VISITOR_CACHE_KEY)) } catch { /* Keep the original cache untouched. */ }
-    const inspectBackup = new URLSearchParams(location.search).get('recoverStats') === '1'
-    setRecoveryView(inspectBackup)
-    if (inspectBackup) requestAnimationFrame(() => document.getElementById('visitor-statistics')?.scrollIntoView({ block: 'center' }))
-    try { setCounts(readVisitorCache(localStorage)) } catch { /* Storage may be blocked. */ }
-    const refresh = async () => {
-      if (!active || running) return
-      clearTimeout(retry)
-      running = true
-      setLoading(true)
-      try {
-        const value = await countVisitors()
-        if (active) {
-          const updatedAt = Date.now()
-          setCounts({ ...value, updatedAt }); setUnavailable(false); failures = 0
-          try { writeVisitorCache(value, localStorage, updatedAt) } catch { /* Storage may be blocked. */ }
-        }
-      } catch {
-        if (active) {
-          setUnavailable(true)
-          setCounts(previous => previous ? { ...previous } : null)
-          retry = setTimeout(refresh, [2_000, 10_000, 30_000, 60_000][Math.min(failures++, 3)])
-        }
-      } finally { running = false; if (active) setLoading(false) }
-    }
-    retryNow.current = refresh
-    const visible = () => { if (document.visibilityState === 'visible') refresh() }
-    refresh()
-    window.addEventListener('online', refresh)
-    document.addEventListener('visibilitychange', visible)
-    const interval = setInterval(visible, 60_000)
-    return () => {
-      active = false
-      retryNow.current = () => {}
-      clearTimeout(retry)
-      clearInterval(interval)
-      window.removeEventListener('online', refresh)
-      document.removeEventListener('visibilitychange', visible)
-    }
-  }, [])
-  const today = counts && visitorDay(counts.updatedAt) === visitorDay(Date.now()) ? counts.todayVisitors.toLocaleString() : '—'
-  return <footer id="visitor-statistics" className="visitor-count" title={`本期访客统计自 ${VISITOR_START} 起，未并入此前的历史记录。旧数据及备份保留，历史恢复已停止。`}>
-    {counts ? <><span>今日访客 <strong>{today}</strong></span><i aria-hidden="true">·</i><span>本期累计 <strong>{counts.totalVisitors.toLocaleString()}</strong></span><span>10月31日起{unavailable ? ' · 暂未更新' : ''}</span></> : <span>{loading ? '访客统计加载中' : '访客统计暂不可用'}</span>}
-    {unavailable && <button className="visitor-retry" disabled={loading} onClick={() => retryNow.current()}>重试</button>}
-    {recoveryView && <div className="visitor-recovery-backup"><strong>本机原统计备份</strong><p>{legacySnapshot ? '以下是本浏览器保存过的原统计实际回包，未改写原缓存。历史恢复已停止。' : '本浏览器没有可读取的原统计数字备份。历史恢复已停止，已有数据及备份保留。'}</p>{legacySnapshot && <pre>{JSON.stringify({ source: LEGACY_VISITOR_CACHE_KEY, ...legacySnapshot }, null, 2)}</pre>}</div>}
-  </footer>
 }

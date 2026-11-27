@@ -9,7 +9,7 @@ import {
   readSync,
   statSync,
 } from 'node:fs'
-import { extname, join, relative, resolve, sep } from 'node:path'
+import { extname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)))
@@ -38,14 +38,6 @@ function toPosix(path) {
 function isFile(path) {
   try {
     return statSync(path).isFile()
-  } catch {
-    return false
-  }
-}
-
-function isDirectory(path) {
-  try {
-    return statSync(path).isDirectory()
   } catch {
     return false
   }
@@ -180,45 +172,6 @@ test('all public images are AVIF with an AVIF BMFF signature', t => {
   assert.deepEqual(failures, [])
 })
 
-test('asset delivery bundled prefixes exist, are non-empty, and contain only AVIF files', t => {
-  const deliveryFile = join(SRC, 'data', 'asset-delivery.json')
-  assert.ok(isFile(deliveryFile), 'src/data/asset-delivery.json is missing')
-  const delivery = JSON.parse(readFileSync(deliveryFile, 'utf8'))
-  assert.ok(Array.isArray(delivery.bundledPrefixes), 'bundledPrefixes must be an array')
-  assert.ok(delivery.bundledPrefixes.length > 0, 'bundledPrefixes must not be empty')
-  t.diagnostic(`checked ${delivery.bundledPrefixes.length} bundled prefixes`)
-
-  const failures = []
-  for (const rawPrefix of delivery.bundledPrefixes) {
-    if (typeof rawPrefix !== 'string' || !rawPrefix.trim()) {
-      failures.push(`invalid prefix: ${JSON.stringify(rawPrefix)}`)
-      continue
-    }
-
-    const prefix = normalizeAssetReference(rawPrefix).replace(/\/?$/, '/')
-    const directory = resolve(PUBLIC, prefix)
-    if (directory !== PUBLIC && !directory.startsWith(`${PUBLIC}${sep}`)) {
-      failures.push(`prefix escapes public: ${rawPrefix}`)
-      continue
-    }
-    if (!isDirectory(directory)) {
-      failures.push(`bundled directory missing: ${prefix}`)
-      continue
-    }
-
-    const files = walkFiles(directory)
-    if (files.length === 0) {
-      failures.push(`bundled directory is empty: ${prefix}`)
-      continue
-    }
-    for (const file of files) {
-      if (extname(file).toLowerCase() !== '.avif') {
-        failures.push(`non-AVIF bundled file: ${prefix}${toPosix(relative(directory, file))}`)
-      }
-    }
-  }
-  assert.deepEqual(failures, [])
-})
 
 test('runtime image references use none of the retired asset prefixes', () => {
   const failures = []
