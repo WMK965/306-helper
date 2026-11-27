@@ -15,8 +15,8 @@ import { chapterLectureIds, organizeChapterPractice, originalQuestionsFirst } fr
 import { matchShortcut, optionShortcut, shortcutCharacter } from './keyboard-shortcuts.js'
 import { fillNavigationTarget } from './fill-navigation.js'
 import { assetPath } from './asset-path.js'
-import { EncouragementDialog, PracticeSettingsDialog, StudySiteNotice, usePracticeEncouragement } from './StudySupport.jsx'
-import { groupHasResponses } from './study-milestones.js'
+import { StudySiteNotice } from './StudySupport.jsx'
+import { useThemePreference } from './theme.js'
 
 const NumericMemory = lazy(() => import('./NumericMemory.jsx'))
 const MnemonicLibrary = lazy(() => import('./MnemonicLibrary.jsx'))
@@ -44,53 +44,38 @@ const testSourceCategory = group => TEST_SOURCE_CATEGORIES.get(group.id) || (gro
 const SUBJECTS = {
   politics: {
     label: '政治',
-    title: '政治 · 匹配与判断自测',
-    subtitle: '技巧班作业、手册自测与专题练习',
-    sectionLabel: '政治专题',
     defaultTopic: '马原',
     sourceName: '27腿姐《冲刺背诵手册》完整版.pdf',
   },
   med: {
     label: '内科',
-    title: '内科-学成选择题byBi8bo&戒不掉甜食',
-    subtitle: '306 临床医学综合能力（内科）',
-    sectionLabel: '内科章节',
     defaultTopic: '呼吸',
     sourceName: '西综-学成选择题（内科汇总去胶带版）.pdf',
   },
   pathology: {
     label: '病理',
-    title: '病理-学成选择题byBi8bo&戒不掉甜食',
-    subtitle: '306 临床医学综合能力（病理学）',
-    sectionLabel: '病理章节',
     defaultTopic: '消化系统',
     sourceName: '病理学西综-学成选择题（去胶带版）.pdf',
   },
   surgery: {
     label: '外科',
-    title: '外科-学成选择题byBi8bo&戒不掉甜食',
-    subtitle: '306 临床医学综合能力（外科学）',
-    sectionLabel: '外科章节',
     defaultTopic: '颈部疾病',
     sourceName: '外科各论除骨科（去胶带版）.pdf',
   },
   physiology: {
     label: '生理',
-    title: '生理-学成选择题（2027讲义校正版）',
-    subtitle: '306 临床医学综合能力（生理学）',
-    sectionLabel: '生理章节',
     defaultTopic: '绪论',
     sourceName: '天天学成选择题（生理学）.pdf',
   },
   biochemistry: {
     label: '生化',
-    title: '生化-学成选择题（讲义校对版）',
-    subtitle: '生物化学分章题库',
-    sectionLabel: '生化知识目录',
     defaultTopic: '糖代谢',
     sourceName: '生化第一章学成选择题（修订扩充版）.docx',
   },
 }
+
+const SUBJECT_OPTIONS = Object.entries(SUBJECTS).sort(([a], [b]) => (a === 'politics') - (b === 'politics'))
+const TYPE_FILTER_OPTIONS = ['全部题型', 'B型题', '单项选择', '填空题', '排序题', '多项选择', '匹配 / 归类', '判断订正', '思路训练', '画图与简答', '复盘笔记', '原题页核对']
 
 const EMPTY_CONTENT = {
   meta: { lectureCount: 0, sourceLabel: '', sourcePages: 0 },
@@ -578,7 +563,9 @@ function Icon({ name, size = 20, stroke = 'currentColor' }) {
     book: <><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z" /><path d="M4 5.5v16M8 7h7M8 11h7" /></>,
     search: <><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></>,
     sliders: <><path d="M4 6h16M4 12h16M4 18h16" /><circle cx="9" cy="6" r="2" fill="white" /><circle cx="15" cy="12" r="2" fill="white" /><circle cx="11" cy="18" r="2" fill="white" /></>,
-    settings: <><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4" /><circle cx="12" cy="12" r="4" /></>,
+    sun: <><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></>,
+    moon: <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z" />,
+
     arrow: <><path d="M5 12h13" /><path d="m13 6 6 6-6 6" /></>,
     chevron: <path d="m7 9 5 5 5-5" />,
     chevronUp: <path d="m7 15 5-5 5 5" />,
@@ -602,7 +589,6 @@ function Icon({ name, size = 20, stroke = 'currentColor' }) {
     grid: <><rect x="4" y="4" width="6" height="6" rx="1" /><rect x="14" y="4" width="6" height="6" rx="1" /><rect x="4" y="14" width="6" height="6" rx="1" /><rect x="14" y="14" width="6" height="6" rx="1" /></>,
     alert: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5M12 16h.01" /></>,
     close: <><path d="m6 6 12 12M18 6 6 18" /></>,
-    redo: <><path d="M4 8V4m0 0h4M4 4l3.1 3.1A7 7 0 1 1 5 15" /><path d="M4 4 2.8 5.2" /></>,
   }
   return <svg {...common}>{paths[name] || paths.grid}</svg>
 }
@@ -639,6 +625,8 @@ function normalizeSelection(selection) {
 function isUnresolvedStem(stem) {
   return stem.answerState === '待补答案' || stem.answerState === '待原题页核对' || stem.answerMode === '待核对' || answerLetters(stem).length === 0
 }
+
+
 
 function sameAnswer(a, b, ordered = false) {
   if (ordered) return JSON.stringify(unique((a || []).map((item) => String(item)))) === JSON.stringify(unique((b || []).map((item) => String(item))))
@@ -694,6 +682,80 @@ function omitStudyRecords(records, storageIds) {
     }
   }
   return changed ? next : records
+}
+
+const LONG_PRESS_MS = 1000
+const LONG_PRESS_START_MS = 400
+const LONG_PRESS_MOVE_TOLERANCE = 10
+
+function useLongPress({ onLongPress, onStart, onCancel, startDelay = LONG_PRESS_START_MS }, delay = LONG_PRESS_MS) {
+  const timer = useRef(null)
+  const startTimer = useRef(null)
+  const origin = useRef(null)
+  const target = useRef(null)
+  const fired = useRef(false)
+
+  const clear = useCallback(() => {
+    if (timer.current !== null) {
+      window.clearTimeout(timer.current)
+      timer.current = null
+    }
+    if (startTimer.current !== null) {
+      window.clearTimeout(startTimer.current)
+      startTimer.current = null
+    }
+    origin.current = null
+  }, [])
+
+  const onPointerDown = useCallback((event) => {
+    if (event.button !== 0) return
+    clear()
+    fired.current = false
+    target.current = event.currentTarget
+    origin.current = { x: event.clientX, y: event.clientY }
+    startTimer.current = window.setTimeout(() => {
+      startTimer.current = null
+      if (target.current) onStart?.(target.current)
+    }, startDelay)
+    timer.current = window.setTimeout(() => {
+      timer.current = null
+      fired.current = true
+      if (target.current) onLongPress(target.current)
+    }, delay)
+  }, [clear, delay, onLongPress, onStart, startDelay])
+
+  const cancel = useCallback(() => {
+    clear()
+    target.current = null
+    if (!fired.current) onCancel?.()
+  }, [clear, onCancel])
+
+  const onPointerMove = useCallback((event) => {
+    if (!origin.current) return
+    if (Math.hypot(event.clientX - origin.current.x, event.clientY - origin.current.y) > LONG_PRESS_MOVE_TOLERANCE) cancel()
+  }, [cancel])
+
+  const onClickCapture = useCallback((event) => {
+    if (!fired.current) return
+    fired.current = false
+    if (event.detail === 0) return
+    event.preventDefault()
+    event.stopPropagation()
+  }, [])
+
+  const onContextMenu = useCallback((event) => {
+    if (timer.current !== null || fired.current) event.preventDefault()
+  }, [])
+
+  return {
+    onPointerDown,
+    onPointerMove,
+    onPointerUp: cancel,
+    onPointerLeave: cancel,
+    onPointerCancel: cancel,
+    onClickCapture,
+    onContextMenu,
+  }
 }
 
 function readFavorites() {
@@ -777,9 +839,6 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
   const counts = useMemo(() => topicCounts(content.groups), [content])
   const chapterTree = useMemo(() => lectureChapterTree(content, subject), [content, subject])
   const [topic, setTopic] = useState(testPaper ? '全部' : SUBJECTS.med.defaultTopic)
-  const showContentWatermark = subject !== 'politics' && subject !== 'physiology'
-    && subject !== 'biochemistry'
-    && !(subject === 'surgery' && (topic === '骨科' || topic === '外科总论'))
   const [chapterId, setChapterId] = useState('')
   const [search, setSearch] = useState('')
   const navigationByView = useRef({})
@@ -808,20 +867,26 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
   const [showSource, setShowSource] = useState(false)
   const [showLectureEvidence, setShowLectureEvidence] = useState(false)
   const [showNote, setShowNote] = useState(false)
-  const [showPracticeSettings, setShowPracticeSettings] = useState(false)
   const [showSiteNotice, setShowSiteNotice] = useState(false)
-  const studyDialogOpen = showPracticeSettings || showSiteNotice
   const [mobileEvidence, setMobileEvidence] = useState(false)
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
   const [evidenceCollapsed, setEvidenceCollapsed] = useState(false)
   const [topbarCollapsed, setTopbarCollapsed] = useState(false)
   const [keyboardStem, setKeyboardStem] = useState(null)
-  const { notice: encouragement, recordCompletion, dismiss: dismissEncouragement, popupsEnabled, setPopupsEnabled } = usePracticeEncouragement(
-    storageReady && !isReferenceView && !isLoadingContent,
-    Boolean(showSource || showLectureEvidence || mobileEvidence || studyDialogOpen),
-  )
+  const [subjectMenuOpen, setSubjectMenuOpen] = useState(false)
+  const [longPressKey, setLongPressKey] = useState(null)
+  const [redoDialog, setRedoDialog] = useState(null)
+  const { theme, toggleTheme } = useThemePreference()
+  const subjectPickerRef = useRef(null)
+  const subjectTriggerRef = useRef(null)
+  const subjectMenuRef = useRef(null)
   const questionCardRef = useRef(null)
   const pendingOptionRef = useRef(null)
+  const longPressHandlers = useLongPress({
+    onStart: (element) => setLongPressKey(element.dataset.longPressKey),
+    onCancel: () => setLongPressKey(null),
+    onLongPress: handleLongPress,
+  })
   const flushPendingOption = useCallback(() => {
     const button = pendingOptionRef.current
     pendingOptionRef.current = null
@@ -860,6 +925,29 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     setStorageReady(true)
   }, [])
 
+  useEffect(() => {
+    if (!subjectMenuOpen) return undefined
+    function closeOnPointerDown(event) {
+      if (!subjectPickerRef.current?.contains(event.target)) setSubjectMenuOpen(false)
+    }
+    function closeOnEscape(event) {
+      if (event.key !== 'Escape') return
+      setSubjectMenuOpen(false)
+      subjectTriggerRef.current?.focus()
+    }
+    window.addEventListener('pointerdown', closeOnPointerDown, true)
+    window.addEventListener('keydown', closeOnEscape)
+    return () => {
+      window.removeEventListener('pointerdown', closeOnPointerDown, true)
+      window.removeEventListener('keydown', closeOnEscape)
+    }
+  }, [subjectMenuOpen])
+
+  useEffect(() => {
+    if (!subjectMenuOpen) return
+    subjectMenuRef.current?.querySelector('[aria-selected="true"]')?.focus()
+  }, [subjectMenuOpen])
+
   function dismissSiteNotice() {
     setShowSiteNotice(false)
     try { window.localStorage.setItem(STUDY_SITE_NOTICE_KEY, 'true') } catch { /* The notice can still close if storage is unavailable. */ }
@@ -894,7 +982,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
 
   useEffect(() => {
     function focusSearch(event) {
-      if (studyDialogOpen) return
+      if (showSiteNotice) return
       if ((event.metaKey || event.ctrlKey) && !event.altKey && !event.isComposing && event.key.toLowerCase() === 'k') {
         event.preventDefault()
         setTopbarCollapsed(false)
@@ -903,7 +991,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     }
     window.addEventListener('keydown', focusSearch)
     return () => window.removeEventListener('keydown', focusSearch)
-  }, [studyDialogOpen])
+  }, [showSiteNotice])
 
   useEffect(() => {
     if (!isReferenceView) return
@@ -1101,19 +1189,6 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     ? Math.min(keyboardStem.index, Math.max(0, group.stems.length - 1)) : 0
   const currentPage = content.pages.find((item) => item.page === group.page && item.sourceKey === group.sourceKey)
   const favorite = favorites.includes(groupStorageId)
-  const activeSystem = group.topic || topic
-  const systemStorageIds = useMemo(() => new Set(
-    content.groups
-      .filter((item) => item.topic === activeSystem)
-      .map((item) => groupAnswerStorageKey(subject, item)),
-  ), [activeSystem, content, subject])
-  const systemAttemptedGroups = useMemo(() => {
-    let total = 0
-    for (const storageId of systemStorageIds) {
-      if (selections[storageId] || submitted[storageId]) total += 1
-    }
-    return total
-  }, [selections, submitted, systemStorageIds])
 
   function updateSelection(stemIndex, key) {
     if (isSubmitted) return
@@ -1144,9 +1219,8 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
   }
 
   const submitGroup = useCallback(() => {
-    if (!isSubmitted && groupHasResponses(group, currentSelections)) recordCompletion(answerStorageId)
     setSubmitted((previous) => ({ ...previous, [answerStorageId]: true }))
-  }, [answerStorageId, currentSelections, group, isSubmitted, recordCompletion])
+  }, [answerStorageId])
 
   const redoGroup = useCallback(() => {
     setSubmitted((previous) => {
@@ -1165,16 +1239,84 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     setShowNote(false)
   }, [answerStorageId, waitingForAnswers, group.selfReview])
 
-  function redoSystem() {
-    if (!activeSystem || activeSystem === '全部' || !systemStorageIds.size) return
-    if (typeof window !== 'undefined') {
-      const confirmed = window.confirm(`确认重做“${activeSystem}”系统？\n\n将清空该系统 ${systemStorageIds.size} 个题组的选择和提交记录；收藏与笔记会保留。`)
-      if (!confirmed) return
-    }
-    setSelections((previous) => omitStudyRecords(previous, systemStorageIds))
-    setSubmitted((previous) => omitStudyRecords(previous, systemStorageIds))
-    selectTopic(activeSystem)
+  function redoPracticeScope(label, groups, afterClear) {
+    const storageIds = new Set(groups.map((item) => groupAnswerStorageKey(subject, item)))
+    if (!storageIds.size) return
+    const attempted = [...storageIds].filter((id) => selections[id] || submitted[id]).length
+    setRedoDialog({ label, attempted, total: storageIds.size, storageIds, afterClear })
+  }
+
+  function closeRedoDialog() {
+    setRedoDialog(null)
+    setLongPressKey(null)
+  }
+
+  function confirmRedoDialog() {
+    if (!redoDialog) return
+    const { storageIds, afterClear } = redoDialog
+    setSelections((previous) => omitStudyRecords(previous, storageIds))
+    setSubmitted((previous) => omitStudyRecords(previous, storageIds))
+    setKeyboardStem(null)
     setMobileEvidence(false)
+    setRedoDialog(null)
+    setLongPressKey(null)
+    afterClear()
+  }
+
+  function redoSubjectScope() {
+    setSubjectMenuOpen(false)
+    redoPracticeScope(subjectConfig.label, content.groups, () => selectTopic('全部'))
+  }
+
+  function redoTopicScope(nextTopic) {
+    if (!nextTopic || nextTopic === '全部') return
+    redoPracticeScope(nextTopic, content.groups.filter((item) => item.topic === nextTopic), () => selectTopic(nextTopic))
+  }
+
+  function redoChapterScope(nextChapterId) {
+    const chapter = chapterTree.flatMap((item) => item.chapters).find((item) => item.id === nextChapterId)
+    if (!chapter) return
+    const groupIds = new Set(chapter.groupIds || [])
+    redoPracticeScope(chapter.title, content.groups.filter((item) => groupIds.has(item.id)), () => selectChapter(chapter.id))
+  }
+
+  function handleLongPress(element) {
+    const scope = element.dataset.redoScope
+    if (scope === 'subject') redoSubjectScope()
+    else if (scope === 'topic') redoTopicScope(element.dataset.redoValue)
+    else if (scope === 'chapter') redoChapterScope(element.dataset.redoValue)
+  }
+
+  function chooseSubject(nextSubject) {
+    switchSubject(nextSubject)
+    setSubjectMenuOpen(false)
+    subjectTriggerRef.current?.focus()
+  }
+
+  function handleSubjectTriggerKeyDown(event) {
+    if (!['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(event.key)) return
+    event.preventDefault()
+    setSubjectMenuOpen(true)
+  }
+
+  function handleSubjectMenuKeyDown(event) {
+    const items = [...event.currentTarget.querySelectorAll('[role="option"]')]
+    if (!items.length) return
+    const index = items.indexOf(document.activeElement)
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault()
+      const nextIndex = index < 0 ? 0 : (index + (event.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length
+      items[nextIndex].focus()
+    } else if (event.key === 'Home' || event.key === 'End') {
+      event.preventDefault()
+      items[event.key === 'Home' ? 0 : items.length - 1].focus()
+    } else if (event.key === 'Escape') {
+      event.preventDefault()
+      setSubjectMenuOpen(false)
+      subjectTriggerRef.current?.focus()
+    } else if (event.key === 'Tab') {
+      setSubjectMenuOpen(false)
+    }
   }
 
   const goTo = useCallback((offset) => {
@@ -1199,8 +1341,8 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     let shiftTap = null
 
     function canUseLectureShortcut(event) {
-      if (studyDialogOpen) return false
-      if (isReferenceView || encouragement) return false
+      if (showSiteNotice) return false
+      if (isReferenceView) return false
       if (event.defaultPrevented || event.isComposing || event.keyCode === 229
         || event.altKey || event.ctrlKey || event.metaKey) return false
       const target = event.target instanceof Element ? event.target : null
@@ -1254,10 +1396,10 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       window.removeEventListener('blur', cancelShiftTap)
       window.removeEventListener('pointerdown', cancelShiftTap, true)
     }
-  }, [activeStemIndex, encouragement, filteredGroups.length, group, isLoadingContent, showLectureEvidence, showSource, studyDialogOpen, viewMode])
+  }, [activeStemIndex, filteredGroups.length, group, isLoadingContent, showLectureEvidence, showSource, showSiteNotice, viewMode])
 
   useEffect(() => {
-    if (isReferenceView || isLoadingContent || !filteredGroups.length || showSource || showLectureEvidence || mobileEvidence || encouragement || studyDialogOpen) return undefined
+    if (isReferenceView || isLoadingContent || !filteredGroups.length || showSource || showLectureEvidence || mobileEvidence || showSiteNotice) return undefined
     let sequence = ''
     let timer
 
@@ -1370,7 +1512,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       window.removeEventListener('blur', clearSequence)
       clearSequence()
     }
-  }, [activeStemIndex, answerStorageId, encouragement, filteredGroups.length, flushPendingOption, goTo, isLoadingContent, isSubmitted, mobileEvidence, redoGroup, showLectureEvidence, showSource, studyDialogOpen, submitGroup, viewMode])
+  }, [activeStemIndex, answerStorageId, filteredGroups.length, flushPendingOption, goTo, isLoadingContent, isSubmitted, mobileEvidence, redoGroup, showLectureEvidence, showSource, showSiteNotice, submitGroup, viewMode])
 
   function jumpTo(index) {
     if (!filteredGroups.length) return
@@ -1391,7 +1533,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     function allowed(event) {
       const target = event.target instanceof Element ? event.target : null
       return !isReferenceView && !isLoadingContent && filteredGroups.length > 0
-        && !showSource && !showLectureEvidence && !encouragement && !studyDialogOpen
+        && !showSource && !showLectureEvidence && !showSiteNotice
         && !event.defaultPrevented && !event.isComposing && event.keyCode !== 229
         && !event.ctrlKey && !event.metaKey && !event.shiftKey
         && !event.getModifierState?.('AltGraph')
@@ -1421,7 +1563,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       window.removeEventListener('blur', cancel)
       window.removeEventListener('pointerdown', cancel, true)
     }
-  }, [encouragement, filteredGroups.length, groupStorageId, isLoadingContent, showLectureEvidence, showSource, studyDialogOpen, viewMode])
+  }, [filteredGroups.length, groupStorageId, isLoadingContent, showLectureEvidence, showSource, showSiteNotice, viewMode])
 
   function toggleFavoriteNotebook() {
     setFavoritesOnly((value) => !value)
@@ -1513,10 +1655,6 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     if (typeof window !== 'undefined' && window.innerWidth > 720) setSidebarCollapsed(false)
   }
 
-  function openPracticeSettings() {
-    setShowPracticeSettings(true)
-  }
-
   if (isLoadingContent && !isReferenceView) {
     return (
       <main className="app-loading" aria-live="polite">
@@ -1529,7 +1667,8 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           window.history.replaceState(null, '', url)
           window.location.reload()
         }}>刷新重试 <Icon name="right" size={16} /></button>}
-        <div className="subject-switch" aria-label="加载时切换科目">{Object.entries(SUBJECTS).sort(([a], [b]) => (a === 'politics') - (b === 'politics')).map(([key, item]) => <button key={key} className={subject === key ? 'active' : ''} onClick={() => switchSubject(key)}>{item.label}</button>)}</div>
+
+
       </main>
     )
   }
@@ -1540,12 +1679,9 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
         <header id="study-topbar" className="topbar" hidden={topbarCollapsed}>
           <div className="brand-lockup">
             <div className="brand-mark"><Icon name="book" size={23} stroke="white" /></div>
-            <div className="brand-copy"><strong>{testPaper ? testPaper.title : viewMode === 'tests' ? `${subjectConfig.label} · 补充测试` : viewMode === 'numbers' ? '内外科 · 数字填空' : viewMode === 'mnemonics' ? '西综速记库' : subjectConfig.title}</strong><span>{isReferenceView ? '口诀 · 数字 · 对应知识点' : subjectConfig.subtitle}</span></div>
+            <div className="brand-copy"><strong>306 临床医学综合能力</strong></div>
           </div>
           <div className="study-mode-switch" aria-label="学习内容">{testPaper ? <><button onClick={onReturnToQuestions}>题库</button><button className="active" onClick={onExitTest}>全部测试</button></> : <><button className={viewMode === 'questions' ? 'active' : ''} aria-pressed={viewMode === 'questions'} onClick={() => selectView('questions')}>题库</button><button className={viewMode === 'mnemonics' ? 'active' : ''} aria-pressed={viewMode === 'mnemonics'} onClick={() => selectView('mnemonics')}>速记</button><button className={viewMode === 'numbers' ? 'active' : ''} aria-pressed={viewMode === 'numbers'} onClick={() => selectView('numbers')}>数字填空</button><button className={viewMode === 'tests' ? 'active' : ''} aria-pressed={viewMode === 'tests'} onClick={() => selectView('tests')}>补充测试</button></>}</div>
-          {!testPaper && !isNumericView && <div className="subject-switch" aria-label="选择科目">
-            {viewMode === 'mnemonics' ? <><button className={mnemonicSubject === 'all' ? 'active' : ''} aria-pressed={mnemonicSubject === 'all'} onClick={() => { setMnemonicSubject('all'); setMnemonicChapter('') }}>五科</button>{Object.entries(MNEMONIC_SUBJECTS).map(([key, label]) => <button key={key} className={mnemonicSubject === key ? 'active' : ''} aria-pressed={mnemonicSubject === key} onClick={() => { setMnemonicSubject(key); setMnemonicChapter('') }}>{label}</button>)}</> : Object.entries(SUBJECTS).sort(([a], [b]) => (a === 'politics') - (b === 'politics')).map(([key, item]) => <button key={key} className={subject === key ? 'active' : ''} onClick={() => switchSubject(key)}>{item.label}</button>)}
-          </div>}
           {!isReferenceView ? <div className="progress-strip">
             <span>本轮进度</span><strong>{filteredGroups.length ? `${Math.min(groupIndex + 1, filteredGroups.length)} / ${filteredGroups.length} 组` : '暂无匹配题组'}</strong>
             <div className="progress-bar"><i style={{ width: `${filteredGroups.length ? ((groupIndex + 1) / filteredGroups.length) * 100 : 0}%` }} /></div>
@@ -1553,8 +1689,10 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           </div> : null}
           <div className="top-actions">
             <label className="search-box"><Icon name="search" size={18} /><input ref={searchInputRef} value={isReferenceView ? mnemonicSearch : search} onChange={(event) => { if (isReferenceView) setMnemonicSearch(event.target.value); else { setSearch(event.target.value); setJumpGroupId(''); setGroupIndex(0) } }} placeholder={isReferenceView ? '搜索口诀 / 数字 / 疾病 / 知识点' : '搜索题目 / 关键词'} aria-label={isReferenceView ? '搜索速记与数字' : '搜索题目'} />{(isReferenceView ? mnemonicSearch : search) ? <button className="search-clear" aria-label="清空搜索" type="button" onClick={() => { if (isReferenceView) setMnemonicSearch(''); else { setSearch(''); setGroupIndex(0) } searchInputRef.current?.focus() }}>×</button> : <kbd>⌘ K</kbd>}</label>
-            {!isNumericView && (viewMode === 'mnemonics' ? <label className="filter-box"><Icon name="sliders" size={17} /><select aria-label="筛选口诀章节" value={mnemonicChapter} onChange={event => setMnemonicChapter(event.target.value)}><option value="">全部章节</option>{mnemonicChapters.map(([id, title]) => <option key={id} value={id}>{title}</option>)}</select><Icon name="chevron" size={15} /></label> : <><label className="filter-box"><Icon name="sliders" size={17} /><select value={typeFilter} onChange={(event) => { setTypeFilter(event.target.value); setJumpGroupId(''); setGroupIndex(0) }}><option>全部题型</option><option>B型题</option><option>单项选择</option><option>填空题</option><option>排序题</option><option>多项选择</option><option>匹配 / 归类</option><option>判断订正</option><option>思路训练</option><option>画图与简答</option><option>复盘笔记</option><option>原题页核对</option></select><Icon name="chevron" size={15} /></label></>)}
-            <button type="button" className="icon-button practice-settings-trigger" aria-label="设置" title="学习设置" aria-haspopup="dialog" onClick={openPracticeSettings}><Icon name="settings" size={19} /></button>
+            {!isNumericView && (viewMode === 'mnemonics'
+              ? <FilterSelect key="mnemonic-chapter" ariaLabel="筛选口诀章节" value={mnemonicChapter} options={[{ value: '', label: '全部章节' }, ...mnemonicChapters.map(([id, title]) => ({ value: id, label: title }))]} onChange={setMnemonicChapter} />
+              : <FilterSelect key="question-type" ariaLabel="筛选题型" value={typeFilter} options={TYPE_FILTER_OPTIONS} onChange={(next) => { setTypeFilter(next); setJumpGroupId(''); setGroupIndex(0) }} />)}
+            <button type="button" className="icon-button theme-toggle" aria-label={`切换为${theme === 'dark' ? '浅色' : '深色'}模式`} title={theme === 'dark' ? '切换到浅色模式' : '切换到深色模式'} onClick={toggleTheme}><Icon name={theme === 'dark' ? 'sun' : 'moon'} size={18} /></button>
           </div>
         </header>
         <button className="topbar-toggle" onClick={() => setTopbarCollapsed((value) => !value)} aria-controls="study-topbar study-chapter-controls" aria-expanded={!topbarCollapsed} aria-label={topbarCollapsed ? '展开顶部栏' : '收起顶部栏'} title={topbarCollapsed ? '展开顶部栏' : '收起顶部栏'}>
@@ -1566,7 +1704,31 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       {viewMode === 'mnemonics' && <div className="memory-tabs" aria-label="速记内容"><button className={memoryKind === 'mnemonics' ? 'active' : ''} aria-pressed={memoryKind === 'mnemonics'} onClick={() => selectMemoryKind('mnemonics')}>口诀</button><button className={memoryKind === 'numbers' ? 'active' : ''} aria-pressed={memoryKind === 'numbers'} onClick={() => selectMemoryKind('numbers')}>数字</button></div>}
       {isNumericView ? <Suspense fallback={<main className="mnemonic-library" role="status">正在加载讲义数字…</main>}><NumericMemory query={mnemonicSearch} onQueryChange={setMnemonicSearch} key={viewMode} mode={viewMode === 'numbers' ? 'practice' : 'read'} targetId={numericTargetId} onPractice={id => { setNumericTargetId(id || ''); selectView('numbers') }} onRead={id => { setNumericTargetId(id || ''); setMemoryKind('numbers'); selectView('mnemonics'); const url = new URL(window.location.href); url.searchParams.set('memory', 'numbers'); window.history.replaceState(null, '', url) }} /></Suspense> : viewMode === 'mnemonics' ? <Suspense fallback={<main className="mnemonic-library"><p role="status">正在加载口诀库…</p></main>}><MnemonicLibrary data={mnemonicData} query={mnemonicSearch} subject={mnemonicSubject} chapter={mnemonicChapter} favorites={mnemonicFavorites} onFavorite={toggleMnemonicFavorite} onNavigate={(nextSubject, nextChapter) => { setMnemonicSubject(nextSubject); setMnemonicChapter(nextChapter); setMnemonicSearch(''); window.scrollTo({ top: 0 }) }} onClear={() => { setMnemonicSearch(''); setMnemonicSubject('all'); setMnemonicChapter('') }} error={mnemonicLoadError} onRetry={() => setMnemonicLoadAttempt(value => value + 1)} /></Suspense> : <div className={`workspace ${sidebarCollapsed ? 'sidebar-collapsed' : ''} ${evidenceCollapsed ? 'evidence-collapsed' : ''}`}>
         <aside className="sidebar">
-          <div className="sidebar-heading"><div className="sidebar-title">{subjectConfig.sectionLabel}</div><button className="sidebar-toggle" onClick={() => setSidebarCollapsed((value) => !value)} aria-label={sidebarCollapsed ? '展开章节目录' : '收起章节目录'}><Icon name={sidebarCollapsed ? 'right' : 'left'} size={17} /></button></div>
+          <div className="sidebar-heading">
+            <div className={`sidebar-subject-picker ${subjectMenuOpen ? 'is-open' : ''}`} ref={subjectPickerRef}>
+              <button
+                ref={subjectTriggerRef}
+                type="button"
+                className={`sidebar-subject-trigger ${longPressKey === 'subject' ? 'is-long-pressing' : ''}`}
+                aria-haspopup="listbox"
+                aria-expanded={subjectMenuOpen}
+                aria-label={`当前科目：${subjectConfig.label}。点击切换科目，长按 1 秒重做本学科题目`}
+                title="点击切换科目；长按 1 秒重做本学科题目"
+                data-long-press-key="subject"
+                data-redo-scope="subject"
+                {...longPressHandlers}
+                onClick={() => setSubjectMenuOpen((value) => !value)}
+                onKeyDown={handleSubjectTriggerKeyDown}
+              >
+                <span>{subjectConfig.label}</span>
+                <Icon name="chevron" size={15} />
+              </button>
+              {subjectMenuOpen && <div ref={subjectMenuRef} className="sidebar-subject-menu" role="listbox" aria-label="选择科目" onKeyDown={handleSubjectMenuKeyDown}>
+                {SUBJECT_OPTIONS.map(([key, item]) => <button key={key} type="button" role="option" tabIndex={-1} aria-selected={subject === key} className={subject === key ? 'active' : ''} onClick={() => chooseSubject(key)}><span>{item.label}</span>{subject === key ? <Icon name="check" size={15} /> : null}</button>)}
+              </div>}
+            </div>
+            <button className="sidebar-toggle" onClick={() => setSidebarCollapsed((value) => !value)} aria-label={sidebarCollapsed ? '展开章节目录' : '收起章节目录'}><Icon name={sidebarCollapsed ? 'right' : 'left'} size={17} /></button>
+          </div>
           <nav className="topic-nav">
             <button className={`favorite-notebook-link ${favoritesOnly ? 'active' : ''}`} onClick={toggleFavoriteNotebook} aria-pressed={favoritesOnly} title={`${notebookName}，共 ${currentFavoriteCount} 个题组`}>
               <span className="topic-icon"><Icon name={favoritesOnly ? 'bookmarkFill' : 'bookmark'} size={21} /></span><span>{notebookName}</span><em>{currentFavoriteCount}</em>
@@ -1574,19 +1736,15 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
             <div className="topic-nav-label">系统 / 讲义章节</div>
             {chapterTree.map(({ topic: system, chapters }) => (
               <div className="topic-tree" key={system}>
-                <button className={`topic-link ${topic === system && !chapterId ? 'active' : ''}`} onClick={() => selectTopic(system)} aria-expanded={topic === system}>
+                <button className={`topic-link ${topic === system && !chapterId ? 'active' : ''} ${longPressKey === 'topic:' + system ? 'is-long-pressing' : ''}`} title={`${system} · 点击跳转；长按 1 秒重做本系统题目`} data-long-press-key={'topic:' + system} data-redo-scope="topic" data-redo-value={system} {...longPressHandlers} onClick={() => selectTopic(system)} aria-expanded={topic === system}>
                   <span className="topic-icon"><Icon name={TOPIC_ICONS[system]} size={22} /></span><span>{system}</span><span className="topic-counts"><em>{counts[system] || 0}</em>{favoriteCounts.byTopic[system] ? <small title={`${favoriteCounts.byTopic[system]} 个收藏题组`}><Icon name="bookmarkFill" size={10} />{favoriteCounts.byTopic[system]}</small> : null}</span>
                 </button>
                 {topic === system && chapters.length > 0 && <div className="chapter-nav" aria-label={`${system}讲义章节`}>
-                  {chapters.map((chapter) => <button key={chapter.id} className={`chapter-link ${chapterId === chapter.id ? 'active' : ''}`} onClick={() => selectChapter(chapter.id)} title={`跳转到${chapter.title}首题`} aria-label={`跳转到${chapter.title}首题`}><span className="chapter-marker" /><span title={chapter.title}>{chapter.title}</span><em>{chapter.stemCount}</em></button>)}
+                  {chapters.map((chapter) => <button key={chapter.id} className={`chapter-link ${chapterId === chapter.id ? 'active' : ''} ${longPressKey === 'chapter:' + chapter.id ? 'is-long-pressing' : ''}`} data-long-press-key={'chapter:' + chapter.id} data-redo-scope="chapter" data-redo-value={chapter.id} {...longPressHandlers} onClick={() => selectChapter(chapter.id)} title={`跳转到${chapter.title}首题；长按 1 秒重做本章节`} aria-label={`跳转到${chapter.title}首题；长按1秒重做本章节`}><span className="chapter-marker" /><span title={chapter.title}>{chapter.title}</span><em>{chapter.stemCount}</em></button>)}
                 </div>}
               </div>
             ))}
           </nav>
-          <div className="sidebar-footer">
-            <div className="source-stat"><span>题库来源</span><strong>{content.meta.sourceLabel || '学成选择题（题目数据版）'}</strong><small>{content.groups.length} 个题组 · {content.groups.reduce((sum, item) => sum + item.stems.length, 0)} 个题干</small></div>
-            <div className="lecture-stat"><span>{content.meta.lectureCollectionTitle ? `讲义依据 · ${content.meta.lectureCount} 讲` : '讲义依据'}</span><strong>{content.meta.lectureCollectionTitle ?? (subject === 'politics' ? `${content.meta.groupCount} 组 · ${content.meta.stemCount} 个小题` : `${subjectConfig.label}讲义 PDF 共 ${content.meta.lectureCount} 份`)}</strong><Icon name="file" size={18} /></div>
-          </div>
         </aside>
 
         <main className="main-content">
@@ -1594,21 +1752,9 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           <div id="study-chapter-controls" hidden={topbarCollapsed}>
             <div className="mobile-topic-row">
               <button className="text-button directory-button" onClick={() => setSidebarCollapsed((value) => !value)}><Icon name={sidebarCollapsed ? 'right' : 'left'} size={16} />{sidebarCollapsed ? '章节' : '收起目录'}</button>
-              <select value={topic} onChange={(event) => selectTopic(event.target.value)} aria-label="选择系统">{content.topics.map((item) => <option key={item}>{item}</option>)}</select>
-              <select value={chapterId} onChange={(event) => event.target.value ? selectChapter(event.target.value) : selectTopic(topic)} aria-label="选择讲义章节"><option value="">全部讲义章节</option>{chapterTree.map(({ topic: system, chapters }) => chapters.length > 0 ? <optgroup key={system} label={system}>{chapters.map((chapter) => <option key={chapter.id} value={chapter.id}>{chapter.title}</option>)}</optgroup> : null)}</select>
               {viewMode === 'tests' && <TestSourceFilter key={subject} categories={testSourceCategories} selected={selectedTestSources} onChange={changeTestSources} />}
               <button className={`text-button mobile-favorite-button ${favoritesOnly ? 'selected' : ''}`} onClick={toggleFavoriteNotebook} aria-pressed={favoritesOnly}><Icon name={favoritesOnly ? 'bookmarkFill' : 'bookmark'} size={16} />收藏本 {currentFavoriteCount}</button>
               <button className="text-button" onClick={() => setMobileEvidence((value) => !value)}>{mobileEvidence ? '隐藏讲义' : '显示讲义'} <Icon name="file" size={16} /></button>
-              {filteredGroups.length > 0 && activeSystem !== '全部' ? <button className="text-button system-redo-button" onClick={redoSystem} title={`清空${activeSystem}系统全部作答，收藏和笔记保留`} aria-label={`重做${activeSystem}系统，清空全部作答`}><Icon name="redo" size={16} />重做{activeSystem}{systemAttemptedGroups ? ` · ${systemAttemptedGroups}` : ''}</button> : null}
-            </div>
-            <div className="desktop-chapter-jump">
-              <span>章节快速跳转</span>
-              <select value={chapterId} onChange={(event) => event.target.value ? selectChapter(event.target.value) : selectTopic(topic)} aria-label="章节快速跳转">
-                <option value="">{topic === '全部' ? '全部章节' : `${topic} · 全部章节`}</option>
-                {chapterTree.map(({ topic: system, chapters }) => chapters.length > 0 ? <optgroup key={system} label={system}>{chapters.map((chapter) => <option key={chapter.id} value={chapter.id}>{chapter.title}</option>)}</optgroup> : null)}
-              </select>
-              {viewMode === 'tests' && <TestSourceFilter key={subject} categories={testSourceCategories} selected={selectedTestSources} onChange={changeTestSources} />}
-              {filteredGroups.length > 0 && activeSystem !== '全部' ? <button className="system-redo-button" onClick={redoSystem} title={`清空${activeSystem}系统全部作答，收藏和笔记保留`} aria-label={`重做${activeSystem}系统，清空全部作答`}><Icon name="redo" size={15} />重做{activeSystem}{systemAttemptedGroups ? ` · ${systemAttemptedGroups}` : ''}</button> : null}
             </div>
           </div>
           {!filteredGroups.length && <div className="empty-state"><div className="empty-state-icon"><Icon name={favoritesOnly ? 'bookmark' : 'search'} size={22} /></div><h1>{favoritesOnly ? `${notebookName}暂无题组` : '当前筛选下没有题组'}</h1><p>{favoritesOnly ? '点击题组右上角的“收藏”后，它会自动进入当前科目与章节的收藏本。' : '请尝试清除搜索词、切换章节或选择其他题型。'}</p><button className="primary-button" onClick={favoritesOnly ? showAllGroupsInChapter : () => { setTopic('全部'); setChapterId(''); setJumpGroupId(''); setSearch(''); setTypeFilter('全部题型'); setSelectedTestSources([]); setGroupIndex(0) }}>{favoritesOnly ? '返回本章全部题组' : '显示全部题库'} <Icon name="arrow" size={17} /></button></div>}
@@ -1617,7 +1763,8 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           <div className="breadcrumb"><span>{group.topic || '综合'}</span>{currentChapter ? <><Icon name="chevron" size={13} /><span>{currentChapter.title}</span></> : null}<Icon name="chevron" size={13} /><span>{viewMode === 'tests' ? testSourceCategory(group) || '补充练习' : group.questionAuthor ? group.kindLabel : group.supplement ? '教师补充' : group.kindLabel}</span>{group.hideSource ? null : <><Icon name="chevron" size={13} /><strong>原题第 {group.page} 页</strong></>}</div>
           <div className="content-heading">
             <div><h1>{group.title || '题库原题'}</h1>{groupNotice && <p>{groupNotice}</p>}</div>
-            <div className="heading-actions"><button className={`ghost-button ${favorite ? 'selected' : ''}`} onClick={toggleFavorite} aria-pressed={favorite} title={`${favorite ? `从${group.topic}收藏本移除` : `收藏到${group.topic}收藏本`} · Option（⌥）收藏 / 取消收藏`}><Icon name={favorite ? 'bookmarkFill' : 'bookmark'} size={17} />{favorite ? '已收藏' : '收藏'}</button><button className="ghost-button" onClick={() => setShowNote((value) => !value)}><Icon name="note" size={17} />笔记</button></div>
+            <div className="heading-actions">{viewMode === 'tests' && <TestSourceFilter key={subject} categories={testSourceCategories} selected={selectedTestSources} onChange={changeTestSources} />}<button className={`ghost-button ${favorite ? 'selected' : ''}`} onClick={toggleFavorite} aria-pressed={favorite} title={`${favorite ? `从${group.topic}收藏本移除` : `收藏到${group.topic}收藏本`} · Option（⌥）收藏 / 取消收藏`}><Icon name={favorite ? 'bookmarkFill' : 'bookmark'} size={17} />{favorite ? '已收藏' : '收藏'}</button><button className="ghost-button" onClick={() => setShowNote((value) => !value)}><Icon name="note" size={17} />笔记</button></div>
+
           </div>
 
           {showNote && <div className="note-strip"><Icon name="note" size={17} /><input value={notes[groupStorageId] || ''} onChange={(event) => setNotes((previous) => ({ ...previous, [groupStorageId]: event.target.value }))} placeholder="写下你的易错点或记忆口诀…" /></div>}
@@ -1648,14 +1795,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       {showSource && currentPage && <SourceModal group={group} page={currentPage} pages={content.pages} sourceName={group.sourceName || subjectConfig.sourceName} onClose={() => setShowSource(false)} />}
       {showLectureEvidence && <LectureEvidenceModal notice={group.lectureEvidenceNotice} pages={group.lectureEvidencePages} evidence={typeof showLectureEvidence === 'object' ? showLectureEvidence : group.lectureEvidence} onClose={() => setShowLectureEvidence(false)} />}
       {showSiteNotice && <StudySiteNotice onClose={dismissSiteNotice} />}
-      {showPracticeSettings && <PracticeSettingsDialog enabled={popupsEnabled} onChange={setPopupsEnabled} onClose={() => setShowPracticeSettings(false)} />}
-      {encouragement && <EncouragementDialog notice={encouragement} onDismiss={dismissEncouragement} />}
-      <div className="site-watermark" aria-hidden="true">
-        {!isReferenceView && filteredGroups.length > 0 && group.questionAuthor
-          ? <span className="question-author-watermark">出题人：{group.questionAuthor}</span>
-          : !isReferenceView && showContentWatermark ? <span>内容制作byBi8bo</span> : null}
-        <span>网站制作by戒不掉甜食</span>
-      </div>
+      {redoDialog && <RedoConfirmDialog label={redoDialog.label} attempted={redoDialog.attempted} total={redoDialog.total} onCancel={closeRedoDialog} onConfirm={confirmRedoDialog} />}
     </div>
   )
 }
@@ -1942,6 +2082,128 @@ function EvidencePanel({ subject, content, group, page, sourceName, submitted, s
 
 function EmptyEvidence({ subjectConfig, evidenceCollapsed, setEvidenceCollapsed }) {
   return <aside className={`evidence-panel empty-evidence ${evidenceCollapsed ? 'is-collapsed' : ''}`}><div className="evidence-rail"><button className="evidence-toggle" onClick={() => setEvidenceCollapsed(false)} aria-label="展开讲义栏" aria-expanded="false" title="展开讲义栏"><Icon name="left" size={17} /></button><span className="evidence-rail-icon"><Icon name="file" size={18} /></span><span className="evidence-rail-label">讲义</span></div><div className="evidence-panel-content"><div className="evidence-section"><div className="evidence-title"><span className="evidence-icon"><Icon name="file" size={18} /></span><div><h2>暂无讲义匹配</h2><p>当前筛选没有题组</p></div><button className="evidence-toggle desktop-evidence-toggle" onClick={() => setEvidenceCollapsed(true)} aria-label="收起讲义栏" aria-expanded="true" title="收起讲义栏"><Icon name="right" size={17} /></button></div><div className="empty-evidence-body">切换章节或清除筛选后，这里会显示对应的{subjectConfig.label}讲义依据。</div></div></div></aside>
+}
+
+function FilterSelect({ ariaLabel, value, options, onChange }) {
+  const [open, setOpen] = useState(false)
+  const pickerRef = useRef(null)
+  const triggerRef = useRef(null)
+  const menuRef = useRef(null)
+  const entries = options.map((option) => typeof option === 'string' ? { value: option, label: option } : option)
+  const selected = entries.find((option) => option.value === value) || entries[0]
+
+  useEffect(() => {
+    if (!open) return undefined
+    function closeOnPointerDown(event) {
+      if (!pickerRef.current?.contains(event.target)) setOpen(false)
+    }
+    function closeOnEscape(event) {
+      if (event.key !== 'Escape') return
+      setOpen(false)
+      triggerRef.current?.focus()
+    }
+    window.addEventListener('pointerdown', closeOnPointerDown, true)
+    window.addEventListener('keydown', closeOnEscape)
+    return () => {
+      window.removeEventListener('pointerdown', closeOnPointerDown, true)
+      window.removeEventListener('keydown', closeOnEscape)
+    }
+  }, [open])
+
+  useEffect(() => {
+    if (!open) return
+    menuRef.current?.querySelector('[aria-selected="true"]')?.focus()
+  }, [open])
+
+  function choose(nextValue) {
+    onChange(nextValue)
+    setOpen(false)
+    triggerRef.current?.focus()
+  }
+
+  function handleTriggerKeyDown(event) {
+    if (!['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(event.key)) return
+    event.preventDefault()
+    setOpen(true)
+  }
+
+  function handleMenuKeyDown(event) {
+    const items = [...event.currentTarget.querySelectorAll('[role="option"]')]
+    if (!items.length) return
+    const index = items.indexOf(document.activeElement)
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault()
+      const nextIndex = index < 0 ? 0 : (index + (event.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length
+      items[nextIndex].focus()
+    } else if (event.key === 'Home' || event.key === 'End') {
+      event.preventDefault()
+      items[event.key === 'Home' ? 0 : items.length - 1].focus()
+    } else if (event.key === 'Escape') {
+      event.preventDefault()
+      setOpen(false)
+      triggerRef.current?.focus()
+    } else if (event.key === 'Tab') {
+      setOpen(false)
+    }
+  }
+
+  return <div ref={pickerRef} className={`filter-picker ${open ? 'is-open' : ''}`}>
+    <button ref={triggerRef} type="button" className="filter-box filter-trigger" aria-haspopup="listbox" aria-expanded={open} aria-label={`${ariaLabel}：${selected?.label ?? ''}`} title={selected?.label} onClick={() => setOpen((value) => !value)} onKeyDown={handleTriggerKeyDown}>
+      <Icon name="sliders" size={17} />
+      <span className="filter-value">{selected?.label}</span>
+      <Icon name="chevron" size={15} />
+    </button>
+    {open && <div ref={menuRef} className="filter-menu" role="listbox" aria-label={ariaLabel} onKeyDown={handleMenuKeyDown}>
+      {entries.map((option) => <button key={option.value} type="button" role="option" tabIndex={-1} aria-selected={option.value === value} className={option.value === value ? 'active' : ''} onClick={() => choose(option.value)}><span>{option.label}</span>{option.value === value ? <Icon name="check" size={15} /> : null}</button>)}
+    </div>}
+  </div>
+}
+
+function RedoConfirmDialog({ label, attempted, total, onConfirm, onCancel }) {
+  const dialogRef = useRef(null)
+  const backdropDown = useRef(false)
+  const cancelRef = useRef(onCancel)
+  cancelRef.current = onCancel
+  useEffect(() => {
+    const previous = document.activeElement
+    dialogRef.current?.querySelector('button')?.focus({ preventScroll: true })
+    function keydown(event) {
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        cancelRef.current()
+        return
+      }
+      if (event.key !== 'Tab') return
+      const buttons = [...dialogRef.current.querySelectorAll('button:not(:disabled)')]
+      const first = buttons[0]
+      const last = buttons.at(-1)
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault()
+        last?.focus()
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault()
+        first?.focus()
+      }
+    }
+    window.addEventListener('keydown', keydown, true)
+    return () => {
+      window.removeEventListener('keydown', keydown, true)
+      if (previous?.isConnected) previous.focus({ preventScroll: true })
+    }
+  }, [])
+  const empty = attempted === 0
+  return <div className="modal-backdrop redo-confirm-backdrop" onPointerDown={(event) => { backdropDown.current = event.target === event.currentTarget }} onClick={(event) => { if (backdropDown.current && event.target === event.currentTarget) onCancel() }}>
+    <div ref={dialogRef} className="redo-confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="redo-confirm-title" aria-describedby="redo-confirm-description" tabIndex={-1}>
+      <span className="redo-confirm-icon"><Icon name="alert" size={22} /></span>
+      <h2 id="redo-confirm-title">{empty ? '暂无可重做的作答' : `确认重做“${label}”？`}</h2>
+      <p id="redo-confirm-description">{empty ? `“${label}”范围内还没有作答记录。` : <>将清空该范围 <strong>{attempted}</strong> 个题组的作答记录（共 {total} 个题组）；收藏与笔记会保留。</>}</p>
+      <div className="redo-confirm-actions">
+        {empty
+          ? <button type="button" className="primary-button" onClick={onCancel}>知道了</button>
+          : <><button type="button" className="ghost-button" onClick={onCancel}>取消</button><button type="button" className="primary-button redo-confirm-submit" onClick={onConfirm}>确认重做</button></>}
+      </div>
+    </div>
+  </div>
 }
 
 function SourceModal({ group, page, pages = [], sourceName, onClose }) {
