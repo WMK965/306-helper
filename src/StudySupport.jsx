@@ -4,6 +4,7 @@ export function StudySiteNotice({ onClose }) {
   const dialog = useRef(null)
   useEffect(() => {
     const node = dialog.current
+    if (!node) return undefined
     node.showModal()
     return () => { if (node.open) node.close() }
   }, [])

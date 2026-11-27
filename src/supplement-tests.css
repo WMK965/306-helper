@@ -1,5 +1,3 @@
-.study-mode-switch a { display: inline-flex; align-items: center; justify-content: center; padding: 7px 10px; border-radius: 8px; font-size: 12px; font-weight: 700; white-space: nowrap; color: #61718c; text-decoration: none; }
-.study-mode-switch a:hover { background: #edf3ff; color: #2162d5; }
 .supplement-tests { max-width: 1120px; margin: 0 auto; padding: 28px 32px 64px; color: #1c2d48; }
 .tests-page-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .tests-page-header a { text-decoration: none; }
