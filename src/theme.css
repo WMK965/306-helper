@@ -106,10 +106,10 @@ body {
 .icon-button,
 .search-box,
 .filter-box,
+.reference-mode-toggle,
 .sidebar-toggle,
 .evidence-toggle,
 .group-jump,
-.memory-tabs button,
 .numeric-overview-toolbar button,
 .numeric-filter button,
 .test-source-filter summary,
@@ -120,7 +120,6 @@ body {
   color: var(--muted);
 }
 
-.memory-tabs button:hover,
 .numeric-filter button:hover {
   background: var(--blue-soft);
   color: var(--blue);
@@ -677,12 +676,6 @@ textarea::placeholder {
   color: var(--muted);
 }
 
-.memory-tabs button {
-  background: var(--surface-raised);
-  color: var(--muted);
-}
-
-.memory-tabs button.active,
 .numeric-filter button.active {
   border-color: #466895;
   background: var(--blue-soft);

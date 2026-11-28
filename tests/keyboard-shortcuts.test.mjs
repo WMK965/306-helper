@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { matchShortcut, optionShortcut, shortcutCharacter } from '../src/keyboard-shortcuts.js'
+import { matchShortcut, optionShortcut, pageNavigationDirection, shortcutCharacter } from '../src/keyboard-shortcuts.js'
 
 test('unmodified letters select uppercase choices while Command selects lowercase choices', () => {
   assert.equal(shortcutCharacter({ key: 'a' }), 'A')
@@ -13,6 +13,16 @@ test('unmodified letters select uppercase choices while Command selects lowercas
   assert.equal(shortcutCharacter({ key: 'a', metaKey: true, shiftKey: true }), '')
   assert.equal(shortcutCharacter({ key: '3' }), '3')
   assert.equal(shortcutCharacter({ key: '3', metaKey: true }), '')
+})
+
+test('PageUp and PageDown page through groups only without modifiers', () => {
+  assert.equal(pageNavigationDirection({ key: 'PageUp' }), -1)
+  assert.equal(pageNavigationDirection({ key: 'PageDown' }), 1)
+  assert.equal(pageNavigationDirection({ key: 'ArrowRight' }), 0)
+  for (const modifier of ['altKey', 'ctrlKey', 'metaKey', 'shiftKey', 'isComposing', 'defaultPrevented']) {
+    assert.equal(pageNavigationDirection({ key: 'PageDown', [modifier]: true }), 0)
+  }
+  assert.equal(pageNavigationDirection({ key: 'PageUp', keyCode: 229 }), 0)
 })
 
 test('displayed numeric labels normalize without losing case or multi-character labels', () => {

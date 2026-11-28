@@ -4,6 +4,14 @@ export function optionShortcut(label) {
   return /^(?:[A-Za-z]+|[0-9]+)$/.test(normalized) ? normalized : ''
 }
 
+export function pageNavigationDirection(event) {
+  if (event.defaultPrevented || event.isComposing || event.keyCode === 229) return 0
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return 0
+  if (event.key === 'PageUp') return -1
+  if (event.key === 'PageDown') return 1
+  return 0
+}
+
 export function shortcutCharacter(event) {
   if (event.altKey || event.ctrlKey || event.isComposing || event.keyCode === 229) return ''
   if (/^[a-z]$/i.test(event.key)) {

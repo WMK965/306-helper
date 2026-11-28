@@ -130,8 +130,8 @@ test('stage questions load into real tested chapters, alongside existing lecture
   for (const [n, lecture] of [[1, 8], [3, 3], [7, 2], [10, 9], [11, 10], [14, 20], [16, 16], [17, 17], [18, 18], [19, 19], [21, 14], [25, 14]]) {
     assert.deepEqual(q(n).lectureIds, [`lecture-${String(lecture).padStart(2, '0')}`])
   }
-  const app = readFileSync(new URL('../src/App.jsx', import.meta.url), 'utf8')
-  assert.match(app, /loadJson\(\(\) => import\('\.\/data\/biochemistry-stage-exam-data\.json'\)\)/)
+  const app = readFileSync(new URL('../src/lib/study-data.js', import.meta.url), 'utf8')
+  assert.match(app, /loadJson\(\(\) => import\('\.\.\/data\/biochemistry-stage-exam-data\.json'\)\)/)
   assert.match(app, /groups: \[\.\.\.biochemistryTeacherContent\.groups, \.\.\.biochemistryExamContent\.groups(?:,|\])/)
   assert.match(app, /pages: \[\.\.\.biochemistryTeacherContent\.pages, \.\.\.biochemistryExamContent\.pages(?:,|\])/)
 })
