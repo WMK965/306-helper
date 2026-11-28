@@ -349,19 +349,14 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
 
   const favoriteCounts = useMemo(() => {
     const byTopic = {}
-    const byChapter = {}
-    let total = 0
     for (const group of content.groups) {
       if (!favorites.includes(groupStorageKey(subject, group.id))) continue
       byTopic[group.topic] = (byTopic[group.topic] || 0) + 1
-      for (const lectureId of navigationLectureIds(subject, group)) byChapter[lectureId] = (byChapter[lectureId] || 0) + 1
-      total += 1
     }
-    return { byTopic, byChapter, total }
+    return { byTopic }
   }, [content, favorites, subject])
   const currentChapter = chapterTree.flatMap((item) => item.chapters).find((chapter) => chapter.id === chapterId)
-  const currentFavoriteCount = chapterId ? (favoriteCounts.byChapter[chapterId] || 0) : (topic === '全部' ? favoriteCounts.total : (favoriteCounts.byTopic[topic] || 0))
-  const notebookName = currentChapter ? `${currentChapter.title}收藏本` : (topic === '全部' ? `${subjectConfig.label}收藏本` : `${topic}收藏本`)
+  const currentFavoriteCount = favorites.length
 
   const filteredGroups = useMemo(() => {
     const query = search.trim().toLowerCase()
@@ -417,6 +412,11 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     () => globalSearchIndex && globalSearchQuery.length >= 2 ? searchGlobalCourse(globalSearchIndex, globalSearchQuery) : [],
     [globalSearchIndex, globalSearchQuery],
   )
+  const favoriteItems = useMemo(() => {
+    if (!globalSearchIndex || !favorites.length) return []
+    const byKey = new Map(globalSearchIndex.map((item) => [item.subject === 'med' ? item.id : `${item.subject}:${item.id}`, item]))
+    return favorites.map((key) => byKey.get(key)).filter(Boolean).reverse()
+  }, [favorites, globalSearchIndex])
 
   useEffect(() => {
     if (globalSearchQuery.length < 2) setGlobalSearchOpen(false)
@@ -449,6 +449,25 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       })
     return () => { cancelled = true }
   }, [canGlobalSearch, globalSearchIndex, globalSearchQuery])
+
+  useEffect(() => {
+    if (!favoritesOnly || !favorites.length || globalSearchIndex || globalSearchError) return undefined
+    let cancelled = false
+    setGlobalSearchLoading(true)
+    setGlobalSearchError(false)
+    loadGlobalSearchIndex()
+      .then((index) => {
+        if (cancelled) return
+        setGlobalSearchIndex(index)
+        setGlobalSearchLoading(false)
+      })
+      .catch(() => {
+        if (cancelled) return
+        setGlobalSearchError(true)
+        setGlobalSearchLoading(false)
+      })
+    return () => { cancelled = true }
+  }, [favoritesOnly, favorites.length, globalSearchIndex, globalSearchError])
 
   function updateSelection(stemIndex, key) {
     if (isSubmitted) return
@@ -601,7 +620,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     let shiftTap = null
 
     function canUseLectureShortcut(event) {
-      if (isReferenceView) return false
+      if (isReferenceView || favoritesOnly) return false
       if (event.defaultPrevented || event.isComposing || event.keyCode === 229
         || event.altKey || event.ctrlKey || event.metaKey) return false
       const target = event.target instanceof Element ? event.target : null
@@ -655,10 +674,10 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       window.removeEventListener('blur', cancelShiftTap)
       window.removeEventListener('pointerdown', cancelShiftTap, true)
     }
-  }, [activeStemIndex, filteredGroups.length, group, isLoadingContent, showLectureEvidence, showSource, viewMode])
+  }, [activeStemIndex, favoritesOnly, filteredGroups.length, group, isLoadingContent, showLectureEvidence, showSource, viewMode])
 
   useEffect(() => {
-    if (isReferenceView || isLoadingContent || !filteredGroups.length || showSource || showLectureEvidence || mobileEvidence) return undefined
+    if (isReferenceView || favoritesOnly || isLoadingContent || !filteredGroups.length || showSource || showLectureEvidence || mobileEvidence) return undefined
     let sequence = ''
     let timer
 
@@ -773,7 +792,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       window.removeEventListener('blur', clearSequence)
       clearSequence()
     }
-  }, [activeStemIndex, answerStorageId, filteredGroups.length, flushPendingOption, goTo, isLoadingContent, isSubmitted, mobileEvidence, redoGroup, showLectureEvidence, showSource, submitGroup, viewMode])
+  }, [activeStemIndex, answerStorageId, favoritesOnly, filteredGroups.length, flushPendingOption, goTo, isLoadingContent, isSubmitted, mobileEvidence, redoGroup, showLectureEvidence, showSource, submitGroup, viewMode])
 
   function jumpTo(index) {
     if (!filteredGroups.length) return
@@ -793,7 +812,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     const cancel = () => { optionTap = null }
     function allowed(event) {
       const target = event.target instanceof Element ? event.target : null
-      return !isReferenceView && !isLoadingContent && filteredGroups.length > 0
+      return !isReferenceView && !favoritesOnly && !isLoadingContent && filteredGroups.length > 0
         && !showSource && !showLectureEvidence
         && !event.defaultPrevented && !event.isComposing && event.keyCode !== 229
         && !event.ctrlKey && !event.metaKey && !event.shiftKey
@@ -824,23 +843,18 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
       window.removeEventListener('blur', cancel)
       window.removeEventListener('pointerdown', cancel, true)
     }
-  }, [filteredGroups.length, groupStorageId, isLoadingContent, showLectureEvidence, showSource, viewMode])
+  }, [favoritesOnly, filteredGroups.length, groupStorageId, isLoadingContent, showLectureEvidence, showSource, viewMode])
 
   function toggleFavoriteNotebook() {
-    setFavoritesOnly((value) => !value)
+    const next = !favoritesOnly
+    setFavoritesOnly(next)
+    if (next) setChapterId('')
     setJumpGroupId('')
     setGroupIndex(0)
+    setGlobalSearchOpen(false)
     setShowSource(false)
     setShowLectureEvidence(false)
     setShowNote(false)
-  }
-
-  function showAllGroupsInChapter() {
-    setFavoritesOnly(false)
-    setJumpGroupId('')
-    setSearch('')
-    setTypeFilter('全部题型')
-    setGroupIndex(0)
   }
 
   function resetStudyFilters() {
@@ -1003,6 +1017,18 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
     window.scrollTo({ top: 0 })
   }
 
+  function openFavorite(item) {
+    if (!item) return
+    setFavoritesOnly(false)
+    openGlobalSearchResult(item)
+  }
+
+  function retryFavorites() {
+    setGlobalSearchError(false)
+    setGlobalSearchLoading(false)
+    setGlobalSearchIndex(null)
+  }
+
   if (isLoadingContent && !isReferenceView) {
     return (
       <main className="app-loading" aria-live="polite">
@@ -1053,7 +1079,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
         onModeChange={handleModeChange}
       />
 
-      {isNumericView ? <Suspense fallback={<main className="mnemonic-library" role="status">正在加载讲义数字…</main>}><NumericMemory query={mnemonicSearch} onQueryChange={setMnemonicSearch} key={viewMode} mode={viewMode === 'numbers' ? 'practice' : 'read'} targetId={numericTargetId} onPractice={id => { setNumericTargetId(id || ''); selectView('numbers') }} onRead={id => { setNumericTargetId(id || ''); setMemoryKind('numbers'); selectView('mnemonics'); const url = new URL(window.location.href); url.searchParams.set('memory', 'numbers'); window.history.replaceState(null, '', url) }} /></Suspense> : viewMode === 'mnemonics' ? <Suspense fallback={<main className="mnemonic-library"><p role="status">正在加载口诀库…</p></main>}><MnemonicLibrary data={mnemonicData} query={mnemonicSearch} subject={mnemonicSubject} chapter={mnemonicChapter} favorites={mnemonicFavorites} onFavorite={toggleMnemonicFavorite} onNavigate={(nextSubject, nextChapter) => { setMnemonicSubject(nextSubject); setMnemonicChapter(nextChapter); setMnemonicSearch(''); window.scrollTo({ top: 0 }) }} onClear={() => { setMnemonicSearch(''); setMnemonicSubject('all'); setMnemonicChapter('') }} error={mnemonicLoadError} onRetry={() => setMnemonicLoadAttempt(value => value + 1)} /></Suspense> : <div className={`workspace ${sidebarCollapsed ? 'sidebar-collapsed' : ''} ${evidenceCollapsed ? 'evidence-collapsed' : ''}`}>
+      {isNumericView ? <Suspense fallback={<main className="mnemonic-library" role="status">正在加载讲义数字…</main>}><NumericMemory query={mnemonicSearch} onQueryChange={setMnemonicSearch} key={viewMode} mode={viewMode === 'numbers' ? 'practice' : 'read'} targetId={numericTargetId} onPractice={id => { setNumericTargetId(id || ''); selectView('numbers') }} onRead={id => { setNumericTargetId(id || ''); setMemoryKind('numbers'); selectView('mnemonics'); const url = new URL(window.location.href); url.searchParams.set('memory', 'numbers'); window.history.replaceState(null, '', url) }} /></Suspense> : viewMode === 'mnemonics' ? <Suspense fallback={<main className="mnemonic-library"><p role="status">正在加载口诀库…</p></main>}><MnemonicLibrary data={mnemonicData} query={mnemonicSearch} subject={mnemonicSubject} chapter={mnemonicChapter} favorites={mnemonicFavorites} onFavorite={toggleMnemonicFavorite} onNavigate={(nextSubject, nextChapter) => { setMnemonicSubject(nextSubject); setMnemonicChapter(nextChapter); setMnemonicSearch(''); window.scrollTo({ top: 0 }) }} onClear={() => { setMnemonicSearch(''); setMnemonicSubject('all'); setMnemonicChapter('') }} error={mnemonicLoadError} onRetry={() => setMnemonicLoadAttempt(value => value + 1)} /></Suspense> : <div className={`workspace ${sidebarCollapsed ? 'sidebar-collapsed' : ''} ${!favoritesOnly && evidenceCollapsed ? 'evidence-collapsed' : ''} ${favoritesOnly ? 'favorites-view' : ''}`}>
         <Sidebar
           subject={subject}
           subjectConfig={subjectConfig}
@@ -1074,7 +1100,6 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           chapterId={chapterId}
           onSelectTopic={selectTopic}
           onSelectChapter={selectChapter}
-          notebookName={notebookName}
           favoritesOnly={favoritesOnly}
           onToggleFavoriteNotebook={toggleFavoriteNotebook}
           currentFavoriteCount={currentFavoriteCount}
@@ -1094,9 +1119,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           mobileEvidence={mobileEvidence}
           onToggleMobileEvidence={() => setMobileEvidence((value) => !value)}
           list={{ groups: filteredGroups, index: groupIndex }}
-          favoritesOnly={favoritesOnly}
-          notebookName={notebookName}
-          onShowAllGroupsInChapter={showAllGroupsInChapter}
+          favorites={{ open: favoritesOnly, items: favoriteItems, loading: favoritesOnly && favorites.length > 0 && !globalSearchIndex && globalSearchLoading, error: favoritesOnly && globalSearchError, total: favorites.length, onSelect: openFavorite, onRetry: retryFavorites, onClose: () => setFavoritesOnly(false) }}
           onResetFilters={resetStudyFilters}
           group={group}
           groupIndex={groupIndex}
@@ -1109,7 +1132,7 @@ function App({ testPaper = null, onExitTest, onReturnToQuestions, initialView = 
           navigation={{ onPrev: () => goTo(-1), onNext: () => goTo(1), onJump: jumpTo }}
         />
 
-        {filteredGroups.length ? <EvidencePanel subject={subject} content={content} group={group} page={currentPage} sourceName={group.sourceName || subjectConfig.sourceName} submitted={isSubmitted} setShowSource={setShowSource} setShowLectureEvidence={setShowLectureEvidence} mobileEvidence={mobileEvidence} setMobileEvidence={setMobileEvidence} evidenceCollapsed={evidenceCollapsed} setEvidenceCollapsed={setEvidenceCollapsed} /> : <EmptyEvidence subjectConfig={subjectConfig} evidenceCollapsed={evidenceCollapsed} setEvidenceCollapsed={setEvidenceCollapsed} />}
+        {!favoritesOnly && (filteredGroups.length ? <EvidencePanel subject={subject} content={content} group={group} page={currentPage} sourceName={group.sourceName || subjectConfig.sourceName} submitted={isSubmitted} setShowSource={setShowSource} setShowLectureEvidence={setShowLectureEvidence} mobileEvidence={mobileEvidence} setMobileEvidence={setMobileEvidence} evidenceCollapsed={evidenceCollapsed} setEvidenceCollapsed={setEvidenceCollapsed} /> : <EmptyEvidence subjectConfig={subjectConfig} evidenceCollapsed={evidenceCollapsed} setEvidenceCollapsed={setEvidenceCollapsed} />)}
       </div>}
 
       {showSource && currentPage && <SourceModal group={group} page={currentPage} pages={content.pages} sourceName={group.sourceName || subjectConfig.sourceName} onClose={() => setShowSource(false)} />}

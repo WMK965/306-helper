@@ -30,7 +30,7 @@ function CategorizedAnswerTable({ group, selections, submitted, onSelect, active
                   <tr>
                     <th className="answer-table-number">题号</th>
                     <th className="answer-table-stem">题干</th>
-                    {options.map((option) => <th key={option.key} className="answer-table-option" title={option.label}>{option.displayKey || option.key}</th>)}
+                    {options.map((option) => <th key={option.key} className="answer-table-option">{option.displayKey || option.key}</th>)}
                   </tr>
                 </thead>
                 <tbody>

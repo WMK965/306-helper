@@ -1,6 +1,13 @@
 import { unique } from './study-answers.js'
 import { chapterLectureIds } from '../chapter-practice.js'
 
+const SUBJECT_TITLE_PREFIX = /^(?:内科|生理|病理|外科|生化|生物化学)(?:[^\s]*)?\s+/
+
+export function chapterDisplayTitle(title) {
+  const value = String(title || '')
+  return value.replace(SUBJECT_TITLE_PREFIX, '') || value
+}
+
 export const MED_LECTURE_TOPIC_RANGES = {
   呼吸: [1, 13],
   消化: [14, 23],
@@ -164,7 +171,7 @@ export function lectureChapterTree(content, subject) {
     }
     const chapters = lectures
       .filter((lecture) => chapterStats.has(lecture.id))
-      .map((lecture) => ({ ...lecture, ...chapterStats.get(lecture.id) }))
+      .map((lecture) => ({ ...lecture, ...chapterStats.get(lecture.id), title: chapterDisplayTitle(lecture.title) }))
     if (unassignedStemCount) chapters.push({ id: `unassigned:${topic}`, title: '未关联讲义', groupCount: 0, stemCount: unassignedStemCount, groupIds: unassignedGroupIds, unassigned: true })
     return { topic, chapters }
   })

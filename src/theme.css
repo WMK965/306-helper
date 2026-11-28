@@ -109,7 +109,6 @@ body {
 .reference-mode-toggle,
 .sidebar-toggle,
 .evidence-toggle,
-.group-jump,
 .numeric-overview-toolbar button,
 .numeric-filter button,
 .test-source-filter summary,
@@ -127,7 +126,6 @@ body {
 
 .search-box input,
 .filter-value,
-.group-jump input,
 .numeric-controls input,
 .numeric-controls select,
 .numeric-pager select,
@@ -346,6 +344,7 @@ textarea::placeholder {
 .answer-table-section + .answer-table-section,
 .question-card-top,
 .question-card-bottom,
+.stem-row,
 .evidence-title,
 .lecture-item,
 .answer-table th,
@@ -506,7 +505,6 @@ textarea::placeholder {
 
 .fill-answers input,
 .review-draft textarea,
-.group-jump input,
 .numeric-blank input,
 .lecture-page-picker select {
   border-color: #3c4d64;
@@ -561,8 +559,8 @@ textarea::placeholder {
   color: var(--blue);
 }
 
-.group-jump {
-  background: var(--surface-raised);
+.group-jump-trigger {
+  color: #9aa9bc;
 }
 
 .evidence-panel {

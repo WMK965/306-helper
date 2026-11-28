@@ -2,6 +2,7 @@ import { AdaptiveStudyGrid } from '../../AdaptiveStudyGrid.jsx'
 import { QuestionList } from '../questions/QuestionContent.jsx'
 import { OptionBank } from '../questions/OptionBank.jsx'
 import { Icon } from '../Icon.jsx'
+import { FavoritesPanel } from '../ui/FavoritesPanel.jsx'
 import { GroupJump } from '../ui/GroupJump.jsx'
 import { StudyProgress } from '../ui/StudyProgress.jsx'
 import { TestSourceFilter } from '../ui/TestSourceFilter.jsx'
@@ -20,9 +21,7 @@ export function MainPane({
   mobileEvidence,
   onToggleMobileEvidence,
   list,
-  favoritesOnly,
-  notebookName,
-  onShowAllGroupsInChapter,
+  favorites,
   onResetFilters,
   group,
   groupIndex,
@@ -34,6 +33,10 @@ export function MainPane({
   answers,
   navigation,
 }) {
+  if (favorites?.open) {
+    return <main className="main-content favorites-main"><FavoritesPanel {...favorites} /></main>
+  }
+
   const total = list.groups.length
 
   return (
@@ -47,13 +50,12 @@ export function MainPane({
           <button className="text-button" onClick={onToggleMobileEvidence}>{mobileEvidence ? '隐藏讲义' : '显示讲义'} <Icon name="file" size={16} /></button>
         </div>
       </div>
-      {!total && <div className="empty-state"><div className="empty-state-icon"><Icon name={favoritesOnly ? 'bookmark' : 'search'} size={22} /></div><h1>{favoritesOnly ? `${notebookName}暂无题组` : '当前筛选下没有题组'}</h1><p>{favoritesOnly ? '点击题组右上角的“收藏”后，它会自动进入当前科目与章节的收藏本。' : '请尝试清除搜索词、切换章节或选择其他题型。'}</p><button className="primary-button" onClick={favoritesOnly ? onShowAllGroupsInChapter : onResetFilters}>{favoritesOnly ? '返回本章全部题组' : '显示全部题库'} <Icon name="arrow" size={17} /></button></div>}
+      {!total && <div className="empty-state"><div className="empty-state-icon"><Icon name="search" size={22} /></div><h1>当前筛选下没有题组</h1><p>请尝试清除搜索词、切换章节或选择其他题型。</p><button className="primary-button" onClick={onResetFilters}>显示全部题库 <Icon name="arrow" size={17} /></button></div>}
       {total > 0 && <div className={`study-content ${group.originalMatching ? 'original-matching' : ''}`} data-study-content>
-        {favoritesOnly && <div className="favorite-notebook-banner"><span className="favorite-notebook-icon"><Icon name="bookmarkFill" size={18} /></span><div><strong>{notebookName}</strong><small>正在复习已收藏题组 · 共 {total} 组</small></div><button onClick={onShowAllGroupsInChapter}>退出收藏本</button></div>}
         <div className="breadcrumb"><span>{group.topic || '综合'}</span>{currentChapter ? <><Icon name="chevron" size={13} /><span>{currentChapter.title}</span></> : null}<Icon name="chevron" size={13} /><span>{viewMode === 'tests' ? testSourceCategory(group) || '补充练习' : group.questionAuthor ? group.kindLabel : group.supplement ? '教师补充' : group.kindLabel}</span>{group.hideSource ? null : <><Icon name="chevron" size={13} /><strong>原题第 {group.page} 页</strong></>}</div>
         <div className="content-heading">
           <div><h1>{group.title || '题库原题'}</h1>{groupNotice && <p>{groupNotice}</p>}</div>
-          <div className="heading-actions">{viewMode === 'tests' && <TestSourceFilter key={subject} categories={testSources.categories} selected={testSources.selected} onChange={testSources.onChange} />}<button className={`ghost-button ${favorite ? 'selected' : ''}`} onClick={onToggleFavorite} aria-pressed={favorite} title={`${favorite ? `从${group.topic}收藏本移除` : `收藏到${group.topic}收藏本`} · Option（⌥）收藏 / 取消收藏`}><Icon name={favorite ? 'bookmarkFill' : 'bookmark'} size={17} />{favorite ? '已收藏' : '收藏'}</button><button className="ghost-button" onClick={note.onToggle}><Icon name="note" size={17} />笔记</button></div>
+          <div className="heading-actions">{viewMode === 'tests' && <TestSourceFilter key={subject} categories={testSources.categories} selected={testSources.selected} onChange={testSources.onChange} />}<button className={`ghost-button ${favorite ? 'selected' : ''}`} onClick={onToggleFavorite} aria-pressed={favorite} title={`${favorite ? '从收藏夹移除' : '收藏到收藏夹'} · Option（⌥）收藏 / 取消收藏`}><Icon name={favorite ? 'bookmarkFill' : 'bookmark'} size={17} />{favorite ? '已收藏' : '收藏'}</button><button className="ghost-button" onClick={note.onToggle}><Icon name="note" size={17} />笔记</button></div>
 
         </div>
 
@@ -72,10 +74,10 @@ export function MainPane({
                 <button className={`primary-button ${answers.isSubmitted ? 'redo-button' : ''}`} onClick={answers.isSubmitted ? answers.onRedo : answers.onSubmit}>{group.selfReview ? (answers.isSubmitted ? '继续修改草稿' : '保存并查看参考') : answers.waitingForAnswers ? (answers.isSubmitted ? '修改本组作答' : '保存本组作答') : (answers.isSubmitted ? '重新作答' : '提交本题组')}<Icon name={answers.isSubmitted ? 'right' : 'arrow'} size={17} /></button>
               </div>
             </section>
-
-            <div className="bottom-nav"><button className="pager-button" onClick={navigation.onPrev} title="上一组（← / PageUp）"><Icon name="left" size={18} />上一组</button><GroupJump key={`${subject}-${groupIndex}-${total}`} current={groupIndex + 1} total={total} onJump={navigation.onJump} /><button className="pager-button" onClick={navigation.onNext} title="下一组（→ / PageDown）">下一组<Icon name="right" size={18} /></button></div>
           </div>
         </AdaptiveStudyGrid>
+
+        <div className="bottom-nav"><button className="pager-button" onClick={navigation.onPrev} title="上一组（← / PageUp）"><Icon name="left" size={18} />上一组</button><GroupJump key={`${subject}-${groupIndex}-${total}`} current={groupIndex + 1} total={total} onJump={navigation.onJump} /><button className="pager-button" onClick={navigation.onNext} title="下一组（→ / PageDown）">下一组<Icon name="right" size={18} /></button></div>
       </div>}
     </main>
   )

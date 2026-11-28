@@ -52,12 +52,12 @@ export function OptionBank({ group, submitted, selections }) {
 
   function renderOption(option) {
     const crossedOut = crossedOptions.has(option.key) || (autoExclude && !submitted && autoCrossedKeys.has(option.key))
-    return <button type="button" className={`shared-option ${crossedOut ? 'is-crossed-out' : ''}`} key={option.key} aria-pressed={crossedOut} title={crossedOut ? '取消划掉这个选项' : '划掉这个选项'} onClick={() => toggleOption(option.key)}><b>{option.displayKey || option.key}</b><span>{option.label}</span></button>
+    return <button type="button" className={`shared-option ${crossedOut ? 'is-crossed-out' : ''}`} key={option.key} aria-pressed={crossedOut} onClick={() => toggleOption(option.key)}><b>{option.displayKey || option.key}</b><span>{option.label}</span></button>
   }
 
   return (
     <aside className={`option-bank option-rail ${categorized ? 'categorized-option-bank' : ''}`}>
-      <div className="section-label"><span>{group.sharedStem ? '各题选项' : '共用选项'}</span><span className="option-bank-meta"><label className="auto-exclude-toggle" title="勾选后，选择答案时自动划掉对应选项"><input type="checkbox" checked={autoExclude} onChange={toggleAutoExclude} aria-label="自动排除已选选项" /><span>自动排除</span></label><em>{group.kindLabel}</em></span></div>
+      <div className="section-label"><span>{group.sharedStem ? '各题选项' : '共用选项'}</span><span className="option-bank-meta"><label className="auto-exclude-toggle"><input type="checkbox" checked={autoExclude} onChange={toggleAutoExclude} aria-label="自动排除已选选项" /><span>自动排除</span></label><em>{group.kindLabel}</em></span></div>
       {categorized ? <div className="option-category-list">{sections.map((section) => <section className="option-category" key={section.title}><h3>{section.title}</h3><div className="option-grid">{section.options.map(renderOption)}</div></section>)}</div> : <div className="option-grid">{group.options.map(renderOption)}</div>}
     </aside>
   )

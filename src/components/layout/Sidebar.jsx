@@ -21,7 +21,6 @@ export function Sidebar({
   chapterId,
   onSelectTopic,
   onSelectChapter,
-  notebookName,
   favoritesOnly,
   onToggleFavoriteNotebook,
   currentFavoriteCount,
@@ -56,17 +55,17 @@ export function Sidebar({
         <button className="sidebar-toggle" onClick={onToggleSidebar} aria-label={sidebarCollapsed ? '展开章节目录' : '收起章节目录'}><Icon name={sidebarCollapsed ? 'right' : 'left'} size={17} /></button>
       </div>
       <nav className="topic-nav">
-        <button className={`favorite-notebook-link ${favoritesOnly ? 'active' : ''}`} onClick={onToggleFavoriteNotebook} aria-pressed={favoritesOnly} title={`${notebookName}，共 ${currentFavoriteCount} 个题组`}>
-          <span className="topic-icon"><Icon name={favoritesOnly ? 'bookmarkFill' : 'bookmark'} size={21} /></span><span>{notebookName}</span><em>{currentFavoriteCount}</em>
+        <button className={`favorite-notebook-link ${favoritesOnly ? 'active' : ''}`} onClick={onToggleFavoriteNotebook} aria-pressed={favoritesOnly} title={`收藏夹，共 ${currentFavoriteCount} 个题组`}>
+          <span className="topic-icon"><Icon name={favoritesOnly ? 'bookmarkFill' : 'bookmark'} size={21} /></span><span>收藏夹</span><em>{currentFavoriteCount}</em>
         </button>
         <div className="topic-nav-label">系统 / 讲义章节</div>
         {chapterTree.map(({ topic: system, chapters }) => (
           <div className="topic-tree" key={system}>
-            <button className={`topic-link ${topic === system && !chapterId ? 'active' : ''} ${longPressKey === 'topic:' + system ? 'is-long-pressing' : ''}`} title={`${system} · 点击跳转；长按 1 秒重做本系统题目`} data-long-press-key={'topic:' + system} data-redo-scope="topic" data-redo-value={system} {...longPressHandlers} onClick={() => onSelectTopic(system)} aria-expanded={topic === system}>
-              <span className="topic-icon"><Icon name={TOPIC_ICONS[system]} size={22} /></span><span>{system}</span><span className="topic-counts"><em>{counts[system] || 0}</em>{favoriteCounts.byTopic[system] ? <small title={`${favoriteCounts.byTopic[system]} 个收藏题组`}><Icon name="bookmarkFill" size={10} />{favoriteCounts.byTopic[system]}</small> : null}</span>
+            <button className={`topic-link ${!favoritesOnly && topic === system && !chapterId ? 'active' : ''} ${longPressKey === 'topic:' + system ? 'is-long-pressing' : ''}`} data-long-press-key={'topic:' + system} data-redo-scope="topic" data-redo-value={system} {...longPressHandlers} onClick={() => onSelectTopic(system)} aria-expanded={topic === system}>
+              <span className="topic-icon"><Icon name={TOPIC_ICONS[system]} size={22} /></span><span>{system}</span><span className="topic-counts"><em>{counts[system] || 0}</em>{favoriteCounts.byTopic[system] ? <small><Icon name="bookmarkFill" size={10} />{favoriteCounts.byTopic[system]}</small> : null}</span>
             </button>
             {topic === system && chapters.length > 0 && <div className="chapter-nav" aria-label={`${system}讲义章节`}>
-              {chapters.map((chapter) => <button key={chapter.id} className={`chapter-link ${chapterId === chapter.id ? 'active' : ''} ${longPressKey === 'chapter:' + chapter.id ? 'is-long-pressing' : ''}`} data-long-press-key={'chapter:' + chapter.id} data-redo-scope="chapter" data-redo-value={chapter.id} {...longPressHandlers} onClick={() => onSelectChapter(chapter.id)} title={`跳转到${chapter.title}首题；长按 1 秒重做本章节`} aria-label={`跳转到${chapter.title}首题；长按1秒重做本章节`}><span className="chapter-marker" /><span title={chapter.title}>{chapter.title}</span><em>{chapter.stemCount}</em></button>)}
+              {chapters.map((chapter) => <button key={chapter.id} className={`chapter-link ${!favoritesOnly && chapterId === chapter.id ? 'active' : ''} ${longPressKey === 'chapter:' + chapter.id ? 'is-long-pressing' : ''}`} data-long-press-key={'chapter:' + chapter.id} data-redo-scope="chapter" data-redo-value={chapter.id} {...longPressHandlers} onClick={() => onSelectChapter(chapter.id)} aria-label={`跳转到${chapter.title}首题；长按1秒重做本章节`}><span className="chapter-marker" /><span>{chapter.title}</span><em>{chapter.stemCount}</em></button>)}
             </div>}
           </div>
         ))}
